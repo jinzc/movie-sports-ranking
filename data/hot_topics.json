@@ -1,23 +1,28 @@
 {
-  "update_time": "2026-12-02 02:01:02",
-  "total": 29,
-  "sports_count": 16,
-  "movie_count": 13,
+  "update_time": "2026-12-02 03:00:54",
+  "total": 26,
+  "sports_count": 14,
+  "movie_count": 12,
   "all": [
     {
-      "title": "U17世界杯国少2:4塞尔维亚",
+      "title": "U17国足2比4塞尔维亚",
       "category": "体育",
       "sources": [
+        "微博",
+        "微博",
+        "百度",
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 13322683,
+      "hot_value": 11368983,
       "urls": {
+        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17",
+        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B32%E6%AF%944%E4%B8%8D%E6%95%8C%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A+%E6%97%A0%E7%BC%9816%E5%BC%BA&sa=fyb_news",
         "抖音": "https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912%3A4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=U17%E5%9B%BD%E8%B6%B32-4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E9%81%AD%E6%B7%98%E6%B1%B0"
       },
       "raw_titles": [
-        "U17世界杯国少2:4塞尔维亚"
+        "U17国足2比4塞尔维亚"
       ],
       "rank": 1,
       "sports_rank": 1
@@ -28,7 +33,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 8709364,
+      "hot_value": 8871860,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD110%3A105%E6%88%98%E8%83%9C%E6%B9%96%E4%BA%BA"
       },
@@ -39,36 +44,20 @@
       "sports_rank": 2
     },
     {
-      "title": "张杰跨年演唱会官宣",
-      "category": "影视",
+      "title": "丁俊晖谈下一轮对阵吴宜泽",
+      "category": "体育",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7986059,
+      "hot_value": 8717127,
       "urls": {
-        "抖音": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%AE%98%E5%AE%A3"
+        "抖音": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E8%B0%88%E4%B8%8B%E4%B8%80%E8%BD%AE%E5%AF%B9%E9%98%B5%E5%90%B4%E5%AE%9C%E6%B3%BD"
       },
       "raw_titles": [
-        "张杰跨年演唱会官宣"
+        "丁俊晖谈下一轮对阵吴宜泽"
       ],
       "rank": 3,
-      "movie_rank": 1
-    },
-    {
-      "title": "十万狂花入梦来大结局",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 7755939,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E5%8D%81%E4%B8%87%E7%8B%82%E8%8A%B1%E5%85%A5%E6%A2%A6%E6%9D%A5%E5%A4%A7%E7%BB%93%E5%B1%80"
-      },
-      "raw_titles": [
-        "十万狂花入梦来大结局"
-      ],
-      "rank": 4,
-      "movie_rank": 2
+      "sports_rank": 3
     },
     {
       "title": "丁俊晖击败卡特进16强",
@@ -76,15 +65,31 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7746359,
+      "hot_value": 7867418,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA"
       },
       "raw_titles": [
         "丁俊晖击败卡特进16强"
       ],
+      "rank": 4,
+      "sports_rank": 4
+    },
+    {
+      "title": "十万狂花入梦来大结局",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7768167,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E5%8D%81%E4%B8%87%E7%8B%82%E8%8A%B1%E5%85%A5%E6%A2%A6%E6%9D%A5%E5%A4%A7%E7%BB%93%E5%B1%80"
+      },
+      "raw_titles": [
+        "十万狂花入梦来大结局"
+      ],
       "rank": 5,
-      "sports_rank": 3
+      "movie_rank": 1
     },
     {
       "title": "云初令定档",
@@ -92,7 +97,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7740791,
+      "hot_value": 7742148,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E5%AE%9A%E6%A1%A3"
       },
@@ -100,7 +105,7 @@
         "云初令定档"
       ],
       "rank": 6,
-      "movie_rank": 3
+      "movie_rank": 2
     },
     {
       "title": "刘德华上海连开九场演唱会",
@@ -108,7 +113,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7649321,
+      "hot_value": 7656935,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%88%98%E5%BE%B7%E5%8D%8E%E4%B8%8A%E6%B5%B7%E8%BF%9E%E5%BC%80%E4%B9%9D%E5%9C%BA%E6%BC%94%E5%94%B1%E4%BC%9A"
       },
@@ -116,39 +121,7 @@
         "刘德华上海连开九场演唱会"
       ],
       "rank": 7,
-      "movie_rank": 4
-    },
-    {
-      "title": "U17国足2比4不敌塞尔维亚 无缘16强",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 369000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B32%E6%AF%944%E4%B8%8D%E6%95%8C%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A+%E6%97%A0%E7%BC%9816%E5%BC%BA&sa=fyb_news"
-      },
-      "raw_titles": [
-        "U17国足2比4不敌塞尔维亚 无缘16强"
-      ],
-      "rank": 8,
-      "sports_rank": 4
-    },
-    {
-      "title": "EDG瓦夺冠阵容谢幕单曲",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 274092,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=EDG%E7%93%A6%E5%A4%BA%E5%86%A0%E9%98%B5%E5%AE%B9%E8%B0%A2%E5%B9%95%E5%8D%95%E6%9B%B2"
-      },
-      "raw_titles": [
-        "EDG瓦夺冠阵容谢幕单曲"
-      ],
-      "rank": 9,
-      "sports_rank": 5
+      "movie_rank": 3
     },
     {
       "title": "RSG夺得烽火世界杯总冠军",
@@ -156,14 +129,30 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262836,
+      "hot_value": 255929,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=RSG%E5%A4%BA%E5%BE%97%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF%E6%80%BB%E5%86%A0%E5%86%9B"
       },
       "raw_titles": [
         "RSG夺得烽火世界杯总冠军"
       ],
-      "rank": 10,
+      "rank": 8,
+      "sports_rank": 5
+    },
+    {
+      "title": "EDG瓦夺冠阵容谢幕单曲",
+      "category": "体育",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 152602,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=EDG%E7%93%A6%E5%A4%BA%E5%86%A0%E9%98%B5%E5%AE%B9%E8%B0%A2%E5%B9%95%E5%8D%95%E6%9B%B2"
+      },
+      "raw_titles": [
+        "EDG瓦夺冠阵容谢幕单曲"
+      ],
+      "rank": 9,
       "sports_rank": 6
     },
     {
@@ -172,15 +161,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262825,
+      "hot_value": 152596,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%8A%B1%E8%B4%B9%E4%B8%8A%E4%B8%87%E7%9A%84%E7%9C%9F%E4%BA%BA%E7%89%88%E5%BC%B9%E4%B8%B8%E8%AE%BA%E7%A0%B4%E5%A4%84%E5%88%91"
       },
       "raw_titles": [
         "花费上万的真人版弹丸论破处刑"
       ],
-      "rank": 11,
-      "movie_rank": 5
+      "rank": 10,
+      "movie_rank": 4
     },
     {
       "title": "罗战2的大结局为什么独特",
@@ -188,12 +177,28 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262824,
+      "hot_value": 152595,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BD%97%E6%88%982%E7%9A%84%E5%A4%A7%E7%BB%93%E5%B1%80%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8B%AC%E7%89%B9"
       },
       "raw_titles": [
         "罗战2的大结局为什么独特"
+      ],
+      "rank": 11,
+      "movie_rank": 5
+    },
+    {
+      "title": "AI狂飙的4年都发生了什么",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 152593,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88"
+      },
+      "raw_titles": [
+        "AI狂飙的4年都发生了什么"
       ],
       "rank": 12,
       "movie_rank": 6
@@ -204,7 +209,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262822,
+      "hot_value": 152592,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%86%9C%E6%9D%91%E7%89%88%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%A4%A7%E7%89%87"
       },
@@ -220,7 +225,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262812,
+      "hot_value": 152589,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%BF%9120%E5%B9%B4TOP100%E7%95%AA%E5%89%A7%E6%8E%A8%E8%8D%90"
       },
@@ -231,52 +236,20 @@
       "movie_rank": 8
     },
     {
-      "title": "英超争议判罚到底有没有证据",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 262810,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E8%B6%85%E4%BA%89%E8%AE%AE%E5%88%A4%E7%BD%9A%E5%88%B0%E5%BA%95%E6%9C%89%E6%B2%A1%E6%9C%89%E8%AF%81%E6%8D%AE"
-      },
-      "raw_titles": [
-        "英超争议判罚到底有没有证据"
-      ],
-      "rank": 15,
-      "sports_rank": 7
-    },
-    {
-      "title": "AI狂飙的4年都发生了什么",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 262385,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88"
-      },
-      "raw_titles": [
-        "AI狂飙的4年都发生了什么"
-      ],
-      "rank": 16,
-      "movie_rank": 9
-    },
-    {
       "title": "TGA玩家之声奖提名名单公布",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 261734,
+      "hot_value": 152572,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=TGA%E7%8E%A9%E5%AE%B6%E4%B9%8B%E5%A3%B0%E5%A5%96%E6%8F%90%E5%90%8D%E5%90%8D%E5%8D%95%E5%85%AC%E5%B8%83"
       },
       "raw_titles": [
         "TGA玩家之声奖提名名单公布"
       ],
-      "rank": 17,
-      "movie_rank": 10
+      "rank": 15,
+      "movie_rank": 9
     },
     {
       "title": "罗永浩和张国伟聊退役前后",
@@ -284,31 +257,31 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 207073,
+      "hot_value": 152570,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BD%97%E6%B0%B8%E6%B5%A9%E5%92%8C%E5%BC%A0%E5%9B%BD%E4%BC%9F%E8%81%8A%E9%80%80%E5%BD%B9%E5%89%8D%E5%90%8E"
       },
       "raw_titles": [
         "罗永浩和张国伟聊退役前后"
       ],
-      "rank": 18,
-      "sports_rank": 8
+      "rank": 16,
+      "sports_rank": 7
     },
     {
-      "title": "U17国足半场1-3",
-      "category": "体育",
+      "title": "沈星回大电影级新日卡PV",
+      "category": "影视",
       "sources": [
-        "百度"
+        "哔哩哔哩"
       ],
-      "hot_value": 162000,
+      "hot_value": 140550,
       "urls": {
-        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B3%E5%8D%8A%E5%9C%BA1-3&sa=fyb_news"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%B2%88%E6%98%9F%E5%9B%9E%E5%A4%A7%E7%94%B5%E5%BD%B1%E7%BA%A7%E6%96%B0%E6%97%A5%E5%8D%A1PV"
       },
       "raw_titles": [
-        "U17国足半场1-3"
+        "沈星回大电影级新日卡PV"
       ],
-      "rank": 19,
-      "sports_rank": 9
+      "rank": 17,
+      "movie_rank": 10
     },
     {
       "title": "这竟然是赵本山家晚饭吃的菜",
@@ -316,31 +289,15 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 141340,
+      "hot_value": 87155,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E8%BF%99%E7%AB%9F%E7%84%B6%E6%98%AF%E8%B5%B5%E6%9C%AC%E5%B1%B1%E5%AE%B6%E6%99%9A%E9%A5%AD%E5%90%83%E7%9A%84%E8%8F%9C"
       },
       "raw_titles": [
         "这竟然是赵本山家晚饭吃的菜"
       ],
-      "rank": 20,
+      "rank": 18,
       "movie_rank": 11
-    },
-    {
-      "title": "长相思曾连夜开会救杨紫梅林戏",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 96317,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E9%95%BF%E7%9B%B8%E6%80%9D%E6%9B%BE%E8%BF%9E%E5%A4%9C%E5%BC%80%E4%BC%9A%E6%95%91%E6%9D%A8%E7%B4%AB%E6%A2%85%E6%9E%97%E6%88%8F"
-      },
-      "raw_titles": [
-        "长相思曾连夜开会救杨紫梅林戏"
-      ],
-      "rank": 21,
-      "movie_rank": 12
     },
     {
       "title": "U17世界杯亚洲仅日本进16强",
@@ -348,15 +305,31 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 93264,
+      "hot_value": 52457,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%9A%E6%B4%B2%E4%BB%85%E6%97%A5%E6%9C%AC%E8%BF%9B16%E5%BC%BA"
       },
       "raw_titles": [
         "U17世界杯亚洲仅日本进16强"
       ],
-      "rank": 22,
-      "sports_rank": 10
+      "rank": 19,
+      "sports_rank": 8
+    },
+    {
+      "title": "长相思曾连夜开会救杨紫梅林戏",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 51072,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E9%95%BF%E7%9B%B8%E6%80%9D%E6%9B%BE%E8%BF%9E%E5%A4%9C%E5%BC%80%E4%BC%9A%E6%95%91%E6%9D%A8%E7%B4%AB%E6%A2%85%E6%9E%97%E6%88%8F"
+      },
+      "raw_titles": [
+        "长相思曾连夜开会救杨紫梅林戏"
+      ],
+      "rank": 20,
+      "movie_rank": 12
     },
     {
       "title": "U17国足球员哭了",
@@ -364,47 +337,31 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 71007,
+      "hot_value": 50663,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%E7%90%83%E5%91%98%E5%93%AD%E4%BA%86"
       },
       "raw_titles": [
         "U17国足球员哭了"
       ],
-      "rank": 23,
-      "sports_rank": 11
+      "rank": 21,
+      "sports_rank": 9
     },
     {
-      "title": "U17国足 门将",
+      "title": "U17国足止步32强 万项轰世界波",
       "category": "体育",
       "sources": [
         "微博"
       ],
-      "hot_value": 55440,
+      "hot_value": 45367,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%20%E9%97%A8%E5%B0%86"
+        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%E6%AD%A2%E6%AD%A532%E5%BC%BA%20%E4%B8%87%E9%A1%B9%E8%BD%B0%E4%B8%96%E7%95%8C%E6%B3%A2"
       },
       "raw_titles": [
-        "U17国足 门将"
+        "U17国足止步32强 万项轰世界波"
       ],
-      "rank": 24,
-      "sports_rank": 12
-    },
-    {
-      "title": "U17国足vs塞尔维亚U17",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 54069,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17"
-      },
-      "raw_titles": [
-        "U17国足vs塞尔维亚U17"
-      ],
-      "rank": 25,
-      "sports_rank": 13
+      "rank": 22,
+      "sports_rank": 10
     },
     {
       "title": "混团世界杯：国乒8-0横扫英国",
@@ -412,47 +369,15 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 54000,
+      "hot_value": 45000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E5%9B%BD%E4%B9%928-0%E6%A8%AA%E6%89%AB%E8%8B%B1%E5%9B%BD&sa=fyb_news"
       },
       "raw_titles": [
         "混团世界杯：国乒8-0横扫英国"
       ],
-      "rank": 26,
-      "sports_rank": 14
-    },
-    {
-      "title": "肖战六神六年合约到期",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 52103,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%85%AD%E7%A5%9E%E5%85%AD%E5%B9%B4%E5%90%88%E7%BA%A6%E5%88%B0%E6%9C%9F"
-      },
-      "raw_titles": [
-        "肖战六神六年合约到期"
-      ],
-      "rank": 27,
-      "movie_rank": 13
-    },
-    {
-      "title": "2026年成都混合团体世界杯",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 47123,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=2026%E5%B9%B4%E6%88%90%E9%83%BD%E6%B7%B7%E5%90%88%E5%9B%A2%E4%BD%93%E4%B8%96%E7%95%8C%E6%9D%AF"
-      },
-      "raw_titles": [
-        "2026年成都混合团体世界杯"
-      ],
-      "rank": 28,
-      "sports_rank": 15
+      "rank": 23,
+      "sports_rank": 11
     },
     {
       "title": "U17世界杯中国队无缘16强",
@@ -460,32 +385,69 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 44638,
+      "hot_value": 43730,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%AD%E5%9B%BD%E9%98%9F%E6%97%A0%E7%BC%9816%E5%BC%BA"
       },
       "raw_titles": [
         "U17世界杯中国队无缘16强"
       ],
-      "rank": 29,
-      "sports_rank": 16
+      "rank": 24,
+      "sports_rank": 12
+    },
+    {
+      "title": "U17国足 门将",
+      "category": "体育",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 30619,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%20%E9%97%A8%E5%B0%86"
+      },
+      "raw_titles": [
+        "U17国足 门将"
+      ],
+      "rank": 25,
+      "sports_rank": 13
+    },
+    {
+      "title": "U17国足半场1-3",
+      "category": "体育",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 18000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B3%E5%8D%8A%E5%9C%BA1-3&sa=fyb_news"
+      },
+      "raw_titles": [
+        "U17国足半场1-3"
+      ],
+      "rank": 26,
+      "sports_rank": 14
     }
   ],
   "sports": [
     {
-      "title": "U17世界杯国少2:4塞尔维亚",
+      "title": "U17国足2比4塞尔维亚",
       "category": "体育",
       "sources": [
+        "微博",
+        "微博",
+        "百度",
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 13322683,
+      "hot_value": 11368983,
       "urls": {
+        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17",
+        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B32%E6%AF%944%E4%B8%8D%E6%95%8C%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A+%E6%97%A0%E7%BC%9816%E5%BC%BA&sa=fyb_news",
         "抖音": "https://www.douyin.com/search/U17%E4%B8%96%E7%95%8C%E6%9D%AF%E5%9B%BD%E5%B0%912%3A4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=U17%E5%9B%BD%E8%B6%B32-4%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E9%81%AD%E6%B7%98%E6%B1%B0"
       },
       "raw_titles": [
-        "U17世界杯国少2:4塞尔维亚"
+        "U17国足2比4塞尔维亚"
       ],
       "rank": 1,
       "sports_rank": 1
@@ -496,7 +458,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 8709364,
+      "hot_value": 8871860,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD110%3A105%E6%88%98%E8%83%9C%E6%B9%96%E4%BA%BA"
       },
@@ -507,52 +469,36 @@
       "sports_rank": 2
     },
     {
+      "title": "丁俊晖谈下一轮对阵吴宜泽",
+      "category": "体育",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 8717127,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E8%B0%88%E4%B8%8B%E4%B8%80%E8%BD%AE%E5%AF%B9%E9%98%B5%E5%90%B4%E5%AE%9C%E6%B3%BD"
+      },
+      "raw_titles": [
+        "丁俊晖谈下一轮对阵吴宜泽"
+      ],
+      "rank": 3,
+      "sports_rank": 3
+    },
+    {
       "title": "丁俊晖击败卡特进16强",
       "category": "体育",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7746359,
+      "hot_value": 7867418,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA"
       },
       "raw_titles": [
         "丁俊晖击败卡特进16强"
       ],
-      "rank": 5,
-      "sports_rank": 3
-    },
-    {
-      "title": "U17国足2比4不敌塞尔维亚 无缘16强",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 369000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B32%E6%AF%944%E4%B8%8D%E6%95%8C%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A+%E6%97%A0%E7%BC%9816%E5%BC%BA&sa=fyb_news"
-      },
-      "raw_titles": [
-        "U17国足2比4不敌塞尔维亚 无缘16强"
-      ],
-      "rank": 8,
+      "rank": 4,
       "sports_rank": 4
-    },
-    {
-      "title": "EDG瓦夺冠阵容谢幕单曲",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 274092,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=EDG%E7%93%A6%E5%A4%BA%E5%86%A0%E9%98%B5%E5%AE%B9%E8%B0%A2%E5%B9%95%E5%8D%95%E6%9B%B2"
-      },
-      "raw_titles": [
-        "EDG瓦夺冠阵容谢幕单曲"
-      ],
-      "rank": 9,
-      "sports_rank": 5
     },
     {
       "title": "RSG夺得烽火世界杯总冠军",
@@ -560,31 +506,31 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262836,
+      "hot_value": 255929,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=RSG%E5%A4%BA%E5%BE%97%E7%83%BD%E7%81%AB%E4%B8%96%E7%95%8C%E6%9D%AF%E6%80%BB%E5%86%A0%E5%86%9B"
       },
       "raw_titles": [
         "RSG夺得烽火世界杯总冠军"
       ],
-      "rank": 10,
-      "sports_rank": 6
+      "rank": 8,
+      "sports_rank": 5
     },
     {
-      "title": "英超争议判罚到底有没有证据",
+      "title": "EDG瓦夺冠阵容谢幕单曲",
       "category": "体育",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262810,
+      "hot_value": 152602,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%8B%B1%E8%B6%85%E4%BA%89%E8%AE%AE%E5%88%A4%E7%BD%9A%E5%88%B0%E5%BA%95%E6%9C%89%E6%B2%A1%E6%9C%89%E8%AF%81%E6%8D%AE"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=EDG%E7%93%A6%E5%A4%BA%E5%86%A0%E9%98%B5%E5%AE%B9%E8%B0%A2%E5%B9%95%E5%8D%95%E6%9B%B2"
       },
       "raw_titles": [
-        "英超争议判罚到底有没有证据"
+        "EDG瓦夺冠阵容谢幕单曲"
       ],
-      "rank": 15,
-      "sports_rank": 7
+      "rank": 9,
+      "sports_rank": 6
     },
     {
       "title": "罗永浩和张国伟聊退役前后",
@@ -592,31 +538,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 207073,
+      "hot_value": 152570,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BD%97%E6%B0%B8%E6%B5%A9%E5%92%8C%E5%BC%A0%E5%9B%BD%E4%BC%9F%E8%81%8A%E9%80%80%E5%BD%B9%E5%89%8D%E5%90%8E"
       },
       "raw_titles": [
         "罗永浩和张国伟聊退役前后"
       ],
-      "rank": 18,
-      "sports_rank": 8
-    },
-    {
-      "title": "U17国足半场1-3",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 162000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B3%E5%8D%8A%E5%9C%BA1-3&sa=fyb_news"
-      },
-      "raw_titles": [
-        "U17国足半场1-3"
-      ],
-      "rank": 19,
-      "sports_rank": 9
+      "rank": 16,
+      "sports_rank": 7
     },
     {
       "title": "U17世界杯亚洲仅日本进16强",
@@ -624,15 +554,15 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 93264,
+      "hot_value": 52457,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%BA%9A%E6%B4%B2%E4%BB%85%E6%97%A5%E6%9C%AC%E8%BF%9B16%E5%BC%BA"
       },
       "raw_titles": [
         "U17世界杯亚洲仅日本进16强"
       ],
-      "rank": 22,
-      "sports_rank": 10
+      "rank": 19,
+      "sports_rank": 8
     },
     {
       "title": "U17国足球员哭了",
@@ -640,47 +570,31 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 71007,
+      "hot_value": 50663,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%E7%90%83%E5%91%98%E5%93%AD%E4%BA%86"
       },
       "raw_titles": [
         "U17国足球员哭了"
       ],
-      "rank": 23,
-      "sports_rank": 11
+      "rank": 21,
+      "sports_rank": 9
     },
     {
-      "title": "U17国足 门将",
+      "title": "U17国足止步32强 万项轰世界波",
       "category": "体育",
       "sources": [
         "微博"
       ],
-      "hot_value": 55440,
+      "hot_value": 45367,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%20%E9%97%A8%E5%B0%86"
+        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%E6%AD%A2%E6%AD%A532%E5%BC%BA%20%E4%B8%87%E9%A1%B9%E8%BD%B0%E4%B8%96%E7%95%8C%E6%B3%A2"
       },
       "raw_titles": [
-        "U17国足 门将"
+        "U17国足止步32强 万项轰世界波"
       ],
-      "rank": 24,
-      "sports_rank": 12
-    },
-    {
-      "title": "U17国足vs塞尔维亚U17",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 54069,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3vs%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9AU17"
-      },
-      "raw_titles": [
-        "U17国足vs塞尔维亚U17"
-      ],
-      "rank": 25,
-      "sports_rank": 13
+      "rank": 22,
+      "sports_rank": 10
     },
     {
       "title": "混团世界杯：国乒8-0横扫英国",
@@ -688,31 +602,15 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 54000,
+      "hot_value": 45000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E6%B7%B7%E5%9B%A2%E4%B8%96%E7%95%8C%E6%9D%AF%EF%BC%9A%E5%9B%BD%E4%B9%928-0%E6%A8%AA%E6%89%AB%E8%8B%B1%E5%9B%BD&sa=fyb_news"
       },
       "raw_titles": [
         "混团世界杯：国乒8-0横扫英国"
       ],
-      "rank": 26,
-      "sports_rank": 14
-    },
-    {
-      "title": "2026年成都混合团体世界杯",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 47123,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=2026%E5%B9%B4%E6%88%90%E9%83%BD%E6%B7%B7%E5%90%88%E5%9B%A2%E4%BD%93%E4%B8%96%E7%95%8C%E6%9D%AF"
-      },
-      "raw_titles": [
-        "2026年成都混合团体世界杯"
-      ],
-      "rank": 28,
-      "sports_rank": 15
+      "rank": 23,
+      "sports_rank": 11
     },
     {
       "title": "U17世界杯中国队无缘16强",
@@ -720,49 +618,65 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 44638,
+      "hot_value": 43730,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=U17%E4%B8%96%E7%95%8C%E6%9D%AF%E4%B8%AD%E5%9B%BD%E9%98%9F%E6%97%A0%E7%BC%9816%E5%BC%BA"
       },
       "raw_titles": [
         "U17世界杯中国队无缘16强"
       ],
-      "rank": 29,
-      "sports_rank": 16
+      "rank": 24,
+      "sports_rank": 12
+    },
+    {
+      "title": "U17国足 门将",
+      "category": "体育",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 30619,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=U17%E5%9B%BD%E8%B6%B3%20%E9%97%A8%E5%B0%86"
+      },
+      "raw_titles": [
+        "U17国足 门将"
+      ],
+      "rank": 25,
+      "sports_rank": 13
+    },
+    {
+      "title": "U17国足半场1-3",
+      "category": "体育",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 18000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=U17%E5%9B%BD%E8%B6%B3%E5%8D%8A%E5%9C%BA1-3&sa=fyb_news"
+      },
+      "raw_titles": [
+        "U17国足半场1-3"
+      ],
+      "rank": 26,
+      "sports_rank": 14
     }
   ],
   "movies": [
-    {
-      "title": "张杰跨年演唱会官宣",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 7986059,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E8%B7%A8%E5%B9%B4%E6%BC%94%E5%94%B1%E4%BC%9A%E5%AE%98%E5%AE%A3"
-      },
-      "raw_titles": [
-        "张杰跨年演唱会官宣"
-      ],
-      "rank": 3,
-      "movie_rank": 1
-    },
     {
       "title": "十万狂花入梦来大结局",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7755939,
+      "hot_value": 7768167,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%8D%81%E4%B8%87%E7%8B%82%E8%8A%B1%E5%85%A5%E6%A2%A6%E6%9D%A5%E5%A4%A7%E7%BB%93%E5%B1%80"
       },
       "raw_titles": [
         "十万狂花入梦来大结局"
       ],
-      "rank": 4,
-      "movie_rank": 2
+      "rank": 5,
+      "movie_rank": 1
     },
     {
       "title": "云初令定档",
@@ -770,7 +684,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7740791,
+      "hot_value": 7742148,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%BA%91%E5%88%9D%E4%BB%A4%E5%AE%9A%E6%A1%A3"
       },
@@ -778,7 +692,7 @@
         "云初令定档"
       ],
       "rank": 6,
-      "movie_rank": 3
+      "movie_rank": 2
     },
     {
       "title": "刘德华上海连开九场演唱会",
@@ -786,7 +700,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7649321,
+      "hot_value": 7656935,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%88%98%E5%BE%B7%E5%8D%8E%E4%B8%8A%E6%B5%B7%E8%BF%9E%E5%BC%80%E4%B9%9D%E5%9C%BA%E6%BC%94%E5%94%B1%E4%BC%9A"
       },
@@ -794,7 +708,7 @@
         "刘德华上海连开九场演唱会"
       ],
       "rank": 7,
-      "movie_rank": 4
+      "movie_rank": 3
     },
     {
       "title": "花费上万的真人版弹丸论破处刑",
@@ -802,15 +716,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262825,
+      "hot_value": 152596,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%8A%B1%E8%B4%B9%E4%B8%8A%E4%B8%87%E7%9A%84%E7%9C%9F%E4%BA%BA%E7%89%88%E5%BC%B9%E4%B8%B8%E8%AE%BA%E7%A0%B4%E5%A4%84%E5%88%91"
       },
       "raw_titles": [
         "花费上万的真人版弹丸论破处刑"
       ],
-      "rank": 11,
-      "movie_rank": 5
+      "rank": 10,
+      "movie_rank": 4
     },
     {
       "title": "罗战2的大结局为什么独特",
@@ -818,12 +732,28 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262824,
+      "hot_value": 152595,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BD%97%E6%88%982%E7%9A%84%E5%A4%A7%E7%BB%93%E5%B1%80%E4%B8%BA%E4%BB%80%E4%B9%88%E7%8B%AC%E7%89%B9"
       },
       "raw_titles": [
         "罗战2的大结局为什么独特"
+      ],
+      "rank": 11,
+      "movie_rank": 5
+    },
+    {
+      "title": "AI狂飙的4年都发生了什么",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 152593,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88"
+      },
+      "raw_titles": [
+        "AI狂飙的4年都发生了什么"
       ],
       "rank": 12,
       "movie_rank": 6
@@ -834,7 +764,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262822,
+      "hot_value": 152592,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%86%9C%E6%9D%91%E7%89%88%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%A4%A7%E7%89%87"
       },
@@ -850,7 +780,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 262812,
+      "hot_value": 152589,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%BF%9120%E5%B9%B4TOP100%E7%95%AA%E5%89%A7%E6%8E%A8%E8%8D%90"
       },
@@ -861,33 +791,33 @@
       "movie_rank": 8
     },
     {
-      "title": "AI狂飙的4年都发生了什么",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 262385,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%8B%82%E9%A3%99%E7%9A%844%E5%B9%B4%E9%83%BD%E5%8F%91%E7%94%9F%E4%BA%86%E4%BB%80%E4%B9%88"
-      },
-      "raw_titles": [
-        "AI狂飙的4年都发生了什么"
-      ],
-      "rank": 16,
-      "movie_rank": 9
-    },
-    {
       "title": "TGA玩家之声奖提名名单公布",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 261734,
+      "hot_value": 152572,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=TGA%E7%8E%A9%E5%AE%B6%E4%B9%8B%E5%A3%B0%E5%A5%96%E6%8F%90%E5%90%8D%E5%90%8D%E5%8D%95%E5%85%AC%E5%B8%83"
       },
       "raw_titles": [
         "TGA玩家之声奖提名名单公布"
+      ],
+      "rank": 15,
+      "movie_rank": 9
+    },
+    {
+      "title": "沈星回大电影级新日卡PV",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 140550,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%B2%88%E6%98%9F%E5%9B%9E%E5%A4%A7%E7%94%B5%E5%BD%B1%E7%BA%A7%E6%96%B0%E6%97%A5%E5%8D%A1PV"
+      },
+      "raw_titles": [
+        "沈星回大电影级新日卡PV"
       ],
       "rank": 17,
       "movie_rank": 10
@@ -898,14 +828,14 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 141340,
+      "hot_value": 87155,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E8%BF%99%E7%AB%9F%E7%84%B6%E6%98%AF%E8%B5%B5%E6%9C%AC%E5%B1%B1%E5%AE%B6%E6%99%9A%E9%A5%AD%E5%90%83%E7%9A%84%E8%8F%9C"
       },
       "raw_titles": [
         "这竟然是赵本山家晚饭吃的菜"
       ],
-      "rank": 20,
+      "rank": 18,
       "movie_rank": 11
     },
     {
@@ -914,31 +844,15 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 96317,
+      "hot_value": 51072,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E9%95%BF%E7%9B%B8%E6%80%9D%E6%9B%BE%E8%BF%9E%E5%A4%9C%E5%BC%80%E4%BC%9A%E6%95%91%E6%9D%A8%E7%B4%AB%E6%A2%85%E6%9E%97%E6%88%8F"
       },
       "raw_titles": [
         "长相思曾连夜开会救杨紫梅林戏"
       ],
-      "rank": 21,
+      "rank": 20,
       "movie_rank": 12
-    },
-    {
-      "title": "肖战六神六年合约到期",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 52103,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E5%85%AD%E7%A5%9E%E5%85%AD%E5%B9%B4%E5%90%88%E7%BA%A6%E5%88%B0%E6%9C%9F"
-      },
-      "raw_titles": [
-        "肖战六神六年合约到期"
-      ],
-      "rank": 27,
-      "movie_rank": 13
     }
   ]
 }
