@@ -1,23 +1,42 @@
 {
-  "update_time": "2026-12-09 10:01:06",
-  "total": 25,
-  "sports_count": 17,
-  "movie_count": 9,
+  "update_time": "2026-12-09 11:01:00",
+  "total": 22,
+  "sports_count": 13,
+  "movie_count": 10,
   "all": [
+    {
+      "title": "流浪地球3首支片段",
+      "category": "影视",
+      "sources": [
+        "微博",
+        "微博",
+        "哔哩哔哩"
+      ],
+      "hot_value": 42021998,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833",
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5"
+      },
+      "raw_titles": [
+        "流浪地球3首支片段"
+      ],
+      "rank": 1,
+      "movie_rank": 1
+    },
     {
       "title": "拜仁3:5不敌布拉格斯拉维亚",
       "category": "体育",
       "sources": [
         "抖音"
       ],
-      "hot_value": 11728848,
+      "hot_value": 10997068,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%8B%9C%E4%BB%813%3A5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A"
       },
       "raw_titles": [
         "拜仁3:5不敌布拉格斯拉维亚"
       ],
-      "rank": 1,
+      "rank": 2,
       "sports_rank": 1
     },
     {
@@ -27,7 +46,7 @@
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 10875531,
+      "hot_value": 10704117,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%B7%B4%E8%90%A82%3A1%E6%9B%BC%E5%9F%8E",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%B7%B4%E8%90%A82-1%E6%9B%BC%E5%9F%8E"
@@ -35,26 +54,8 @@
       "raw_titles": [
         "巴萨2:1曼城"
       ],
-      "rank": 2,
-      "sports_rank": 2
-    },
-    {
-      "title": "曼联1:1莱比锡",
-      "category": "体育",
-      "sources": [
-        "抖音",
-        "哔哩哔哩"
-      ],
-      "hot_value": 9309352,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E6%9B%BC%E8%81%941%3A1%E8%8E%B1%E6%AF%94%E9%94%A1",
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%941-1%E8%8E%B1%E6%AF%94%E9%94%A1"
-      },
-      "raw_titles": [
-        "曼联1:1莱比锡"
-      ],
       "rank": 3,
-      "sports_rank": 3
+      "sports_rank": 2
     },
     {
       "title": "WTT香港总决赛今日开赛",
@@ -63,7 +64,7 @@
         "百度",
         "抖音"
       ],
-      "hot_value": 9294206,
+      "hot_value": 9248426,
       "urls": {
         "百度": "https://m.baidu.com/s?word=WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B&sa=fyb_news",
         "抖音": "https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B"
@@ -72,7 +73,7 @@
         "WTT香港总决赛今日开赛"
       ],
       "rank": 4,
-      "sports_rank": 4
+      "sports_rank": 3
     },
     {
       "title": "杨瀚森有望13日对阵老鹰复出",
@@ -80,7 +81,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9183337,
+      "hot_value": 9182283,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E6%9C%89%E6%9C%9B13%E6%97%A5%E5%AF%B9%E9%98%B5%E8%80%81%E9%B9%B0%E5%A4%8D%E5%87%BA"
       },
@@ -88,6 +89,24 @@
         "杨瀚森有望13日对阵老鹰复出"
       ],
       "rank": 5,
+      "sports_rank": 4
+    },
+    {
+      "title": "曼联1:1莱比锡",
+      "category": "体育",
+      "sources": [
+        "抖音",
+        "哔哩哔哩"
+      ],
+      "hot_value": 9134639,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E6%9B%BC%E8%81%941%3A1%E8%8E%B1%E6%AF%94%E9%94%A1",
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%941-1%E8%8E%B1%E6%AF%94%E9%94%A1"
+      },
+      "raw_titles": [
+        "曼联1:1莱比锡"
+      ],
+      "rank": 6,
       "sports_rank": 5
     },
     {
@@ -96,14 +115,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 8672581,
+      "hot_value": 9118669,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%83%AD%E6%9C%B4%E5%B7%B4%E9%BB%8E%E8%B5%9B%E5%9C%BA%E5%A4%8D%E5%88%BB%E6%98%9F%E7%88%B7%E5%90%8D%E5%9C%BA%E9%9D%A2"
       },
       "raw_titles": [
         "郭朴巴黎赛场复刻星爷名场面"
       ],
-      "rank": 6,
+      "rank": 7,
       "sports_rank": 6
     },
     {
@@ -112,97 +131,31 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7702472,
+      "hot_value": 7680747,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%94%B5%E5%BD%B1%E8%A7%81%E6%98%A5%E5%A4%A9%E5%AE%9A%E6%A1%A312%E6%9C%8831%E6%97%A5"
       },
       "raw_titles": [
         "电影见春天定档12月31日"
       ],
-      "rank": 7,
-      "movie_rank": 1
-    },
-    {
-      "title": "美国歌手发推污蔑梁杰财",
-      "category": "影视",
-      "sources": [
-        "微博",
-        "百度"
-      ],
-      "hot_value": 734662,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%AD%8C%E6%89%8B%E5%8F%91%E6%8E%A8%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2",
-        "百度": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E9%BB%91%E4%BA%BA%E8%AF%B4%E5%94%B1%E6%AD%8C%E6%89%8B%E5%8F%91%E6%96%87%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2&sa=fyb_news"
-      },
-      "raw_titles": [
-        "美国歌手发推污蔑梁杰财"
-      ],
       "rank": 8,
       "movie_rank": 2
     },
     {
-      "title": "钢铁侠演员疑似歧视亚裔",
+      "title": "甲亢哥与战狼2小黑杭州同框",
       "category": "影视",
       "sources": [
-        "微博"
+        "抖音"
       ],
-      "hot_value": 351914,
+      "hot_value": 7655718,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E9%92%A2%E9%93%81%E4%BE%A0%E6%BC%94%E5%91%98%E7%96%91%E4%BC%BC%E6%AD%A7%E8%A7%86%E4%BA%9A%E8%A3%94"
+        "抖音": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E6%88%98%E7%8B%BC2%E5%B0%8F%E9%BB%91%E6%9D%AD%E5%B7%9E%E5%90%8C%E6%A1%86"
       },
       "raw_titles": [
-        "钢铁侠演员疑似歧视亚裔"
+        "甲亢哥与战狼2小黑杭州同框"
       ],
       "rank": 9,
       "movie_rank": 3
-    },
-    {
-      "title": "谷爱凌火力全开了",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 350672,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80%E4%BA%86"
-      },
-      "raw_titles": [
-        "谷爱凌火力全开了"
-      ],
-      "rank": 10,
-      "sports_rank": 7
-    },
-    {
-      "title": "刘雯上班被抓拍上了韩国综艺",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 339938,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%88%98%E9%9B%AF%E4%B8%8A%E7%8F%AD%E8%A2%AB%E6%8A%93%E6%8B%8D%E4%B8%8A%E4%BA%86%E9%9F%A9%E5%9B%BD%E7%BB%BC%E8%89%BA"
-      },
-      "raw_titles": [
-        "刘雯上班被抓拍上了韩国综艺"
-      ],
-      "rank": 11,
-      "movie_rank": 4
-    },
-    {
-      "title": "肖战被AI盗脸",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 336703,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%A2%ABAI%E7%9B%97%E8%84%B8"
-      },
-      "raw_titles": [
-        "肖战被AI盗脸"
-      ],
-      "rank": 12,
-      "movie_rank": 5
     },
     {
       "title": "库里复出狂砍47分创纪录",
@@ -210,79 +163,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 319105,
+      "hot_value": 354492,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%BA%93%E9%87%8C%E5%A4%8D%E5%87%BA%E7%8B%82%E7%A0%8D47%E5%88%86%E5%88%9B%E7%BA%AA%E5%BD%95"
       },
       "raw_titles": [
         "库里复出狂砍47分创纪录"
       ],
-      "rank": 13,
-      "sports_rank": 8
-    },
-    {
-      "title": "谷爱凌为梁杰财捐款111111美元",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 302560,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%8D%90%E6%AC%BE111111%E7%BE%8E%E5%85%83"
-      },
-      "raw_titles": [
-        "谷爱凌为梁杰财捐款111111美元"
-      ],
-      "rank": 14,
-      "sports_rank": 9
-    },
-    {
-      "title": "谷爱凌ins为梁杰财发声了",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 295547,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8Cins%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0%E4%BA%86"
-      },
-      "raw_titles": [
-        "谷爱凌ins为梁杰财发声了"
-      ],
-      "rank": 15,
-      "sports_rank": 10
-    },
-    {
-      "title": "猛龙球员巴恩斯为什么得分暴涨",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 291939,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%8C%9B%E9%BE%99%E7%90%83%E5%91%98%E5%B7%B4%E6%81%A9%E6%96%AF%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BE%97%E5%88%86%E6%9A%B4%E6%B6%A8"
-      },
-      "raw_titles": [
-        "猛龙球员巴恩斯为什么得分暴涨"
-      ],
-      "rank": 16,
-      "sports_rank": 11
-    },
-    {
-      "title": "周杰伦 纽约地铁",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 278774,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9D%B0%E4%BC%A6%20%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81"
-      },
-      "raw_titles": [
-        "周杰伦 纽约地铁"
-      ],
-      "rank": 17,
-      "movie_rank": 6
+      "rank": 10,
+      "sports_rank": 7
     },
     {
       "title": "拜仁3-5斯拉维亚主场首败",
@@ -290,15 +179,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 275569,
+      "hot_value": 343736,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%8B%9C%E4%BB%813-5%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A%E4%B8%BB%E5%9C%BA%E9%A6%96%E8%B4%A5"
       },
       "raw_titles": [
         "拜仁3-5斯拉维亚主场首败"
       ],
-      "rank": 18,
-      "sports_rank": 12
+      "rank": 11,
+      "sports_rank": 8
     },
     {
       "title": "邓紫棋新歌任天堂MV",
@@ -306,15 +195,47 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 275554,
+      "hot_value": 328533,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E9%82%93%E7%B4%AB%E6%A3%8B%E6%96%B0%E6%AD%8C%E4%BB%BB%E5%A4%A9%E5%A0%82MV"
       },
       "raw_titles": [
         "邓紫棋新歌任天堂MV"
       ],
-      "rank": 19,
-      "movie_rank": 7
+      "rank": 12,
+      "movie_rank": 4
+    },
+    {
+      "title": "猛龙球员巴恩斯为什么得分暴涨",
+      "category": "体育",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 241308,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%8C%9B%E9%BE%99%E7%90%83%E5%91%98%E5%B7%B4%E6%81%A9%E6%96%AF%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BE%97%E5%88%86%E6%9A%B4%E6%B6%A8"
+      },
+      "raw_titles": [
+        "猛龙球员巴恩斯为什么得分暴涨"
+      ],
+      "rank": 13,
+      "sports_rank": 9
+    },
+    {
+      "title": "肖战被AI盗脸",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 217266,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%A2%ABAI%E7%9B%97%E8%84%B8"
+      },
+      "raw_titles": [
+        "肖战被AI盗脸"
+      ],
+      "rank": 14,
+      "movie_rank": 5
     },
     {
       "title": "难怪柠萌老总一直感谢肖战",
@@ -322,47 +243,79 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 192934,
+      "hot_value": 178111,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E9%9A%BE%E6%80%AA%E6%9F%A0%E8%90%8C%E8%80%81%E6%80%BB%E4%B8%80%E7%9B%B4%E6%84%9F%E8%B0%A2%E8%82%96%E6%88%98"
       },
       "raw_titles": [
         "难怪柠萌老总一直感谢肖战"
       ],
-      "rank": 20,
-      "movie_rank": 8
+      "rank": 15,
+      "movie_rank": 6
     },
     {
-      "title": "登上月亮究竟需要多大的火箭",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 187898,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%99%BB%E4%B8%8A%E6%9C%88%E4%BA%AE%E7%A9%B6%E7%AB%9F%E9%9C%80%E8%A6%81%E5%A4%9A%E5%A4%A7%E7%9A%84%E7%81%AB%E7%AE%AD"
-      },
-      "raw_titles": [
-        "登上月亮究竟需要多大的火箭"
-      ],
-      "rank": 21,
-      "sports_rank": 13
-    },
-    {
-      "title": "发声是怕赚不到中国人钱？谷爱凌否认",
-      "category": "体育",
+      "title": "《流浪地球3》最新海报",
+      "category": "影视",
       "sources": [
         "百度"
       ],
-      "hot_value": 162000,
+      "hot_value": 144000,
       "urls": {
-        "百度": "https://m.baidu.com/s?word=%E5%8F%91%E5%A3%B0%E6%98%AF%E6%80%95%E8%B5%9A%E4%B8%8D%E5%88%B0%E4%B8%AD%E5%9B%BD%E4%BA%BA%E9%92%B1%EF%BC%9F%E8%B0%B7%E7%88%B1%E5%87%8C%E5%90%A6%E8%AE%A4&sa=fyb_news"
+        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E3%80%8B%E6%9C%80%E6%96%B0%E6%B5%B7%E6%8A%A5&sa=fyb_news"
       },
       "raw_titles": [
-        "发声是怕赚不到中国人钱？谷爱凌否认"
+        "《流浪地球3》最新海报"
       ],
-      "rank": 22,
-      "sports_rank": 14
+      "rank": 16,
+      "movie_rank": 7
+    },
+    {
+      "title": "谷爱凌为梁杰财捐款111111美元",
+      "category": "体育",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 123733,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%8D%90%E6%AC%BE111111%E7%BE%8E%E5%85%83"
+      },
+      "raw_titles": [
+        "谷爱凌为梁杰财捐款111111美元"
+      ],
+      "rank": 17,
+      "sports_rank": 10
+    },
+    {
+      "title": "美国歌手发推污蔑梁杰财",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 123435,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%AD%8C%E6%89%8B%E5%8F%91%E6%8E%A8%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2"
+      },
+      "raw_titles": [
+        "美国歌手发推污蔑梁杰财"
+      ],
+      "rank": 18,
+      "movie_rank": 8
+    },
+    {
+      "title": "钢铁侠演员疑似歧视亚裔",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 119028,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E9%92%A2%E9%93%81%E4%BE%A0%E6%BC%94%E5%91%98%E7%96%91%E4%BC%BC%E6%AD%A7%E8%A7%86%E4%BA%9A%E8%A3%94"
+      },
+      "raw_titles": [
+        "钢铁侠演员疑似歧视亚裔"
+      ],
+      "rank": 19,
+      "movie_rank": 9
     },
     {
       "title": "巴萨2比1曼城 哈兰德破门难救主",
@@ -377,8 +330,8 @@
       "raw_titles": [
         "巴萨2比1曼城 哈兰德破门难救主"
       ],
-      "rank": 23,
-      "sports_rank": 15
+      "rank": 20,
+      "sports_rank": 11
     },
     {
       "title": "凯恩伤缺 拜仁爆冷3比5落败",
@@ -393,9 +346,9 @@
       "raw_titles": [
         "凯恩伤缺 拜仁爆冷3比5落败"
       ],
-      "rank": 24,
-      "sports_rank": 16,
-      "movie_rank": 9
+      "rank": 21,
+      "sports_rank": 12,
+      "movie_rank": 10
     },
     {
       "title": "布拉格斯拉维亚胜拜仁 球员疯狂庆祝",
@@ -410,8 +363,8 @@
       "raw_titles": [
         "布拉格斯拉维亚胜拜仁 球员疯狂庆祝"
       ],
-      "rank": 25,
-      "sports_rank": 17
+      "rank": 22,
+      "sports_rank": 13
     }
   ],
   "sports": [
@@ -421,14 +374,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 11728848,
+      "hot_value": 10997068,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%8B%9C%E4%BB%813%3A5%E4%B8%8D%E6%95%8C%E5%B8%83%E6%8B%89%E6%A0%BC%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A"
       },
       "raw_titles": [
         "拜仁3:5不敌布拉格斯拉维亚"
       ],
-      "rank": 1,
+      "rank": 2,
       "sports_rank": 1
     },
     {
@@ -438,7 +391,7 @@
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 10875531,
+      "hot_value": 10704117,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%B7%B4%E8%90%A82%3A1%E6%9B%BC%E5%9F%8E",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%B7%B4%E8%90%A82-1%E6%9B%BC%E5%9F%8E"
@@ -446,26 +399,8 @@
       "raw_titles": [
         "巴萨2:1曼城"
       ],
-      "rank": 2,
-      "sports_rank": 2
-    },
-    {
-      "title": "曼联1:1莱比锡",
-      "category": "体育",
-      "sources": [
-        "抖音",
-        "哔哩哔哩"
-      ],
-      "hot_value": 9309352,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E6%9B%BC%E8%81%941%3A1%E8%8E%B1%E6%AF%94%E9%94%A1",
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%941-1%E8%8E%B1%E6%AF%94%E9%94%A1"
-      },
-      "raw_titles": [
-        "曼联1:1莱比锡"
-      ],
       "rank": 3,
-      "sports_rank": 3
+      "sports_rank": 2
     },
     {
       "title": "WTT香港总决赛今日开赛",
@@ -474,7 +409,7 @@
         "百度",
         "抖音"
       ],
-      "hot_value": 9294206,
+      "hot_value": 9248426,
       "urls": {
         "百度": "https://m.baidu.com/s?word=WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B&sa=fyb_news",
         "抖音": "https://www.douyin.com/search/WTT%E9%A6%99%E6%B8%AF%E6%80%BB%E5%86%B3%E8%B5%9B%E4%BB%8A%E6%97%A5%E5%BC%80%E8%B5%9B"
@@ -483,7 +418,7 @@
         "WTT香港总决赛今日开赛"
       ],
       "rank": 4,
-      "sports_rank": 4
+      "sports_rank": 3
     },
     {
       "title": "杨瀚森有望13日对阵老鹰复出",
@@ -491,7 +426,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9183337,
+      "hot_value": 9182283,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E6%9C%89%E6%9C%9B13%E6%97%A5%E5%AF%B9%E9%98%B5%E8%80%81%E9%B9%B0%E5%A4%8D%E5%87%BA"
       },
@@ -499,6 +434,24 @@
         "杨瀚森有望13日对阵老鹰复出"
       ],
       "rank": 5,
+      "sports_rank": 4
+    },
+    {
+      "title": "曼联1:1莱比锡",
+      "category": "体育",
+      "sources": [
+        "抖音",
+        "哔哩哔哩"
+      ],
+      "hot_value": 9134639,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E6%9B%BC%E8%81%941%3A1%E8%8E%B1%E6%AF%94%E9%94%A1",
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E8%81%941-1%E8%8E%B1%E6%AF%94%E9%94%A1"
+      },
+      "raw_titles": [
+        "曼联1:1莱比锡"
+      ],
+      "rank": 6,
       "sports_rank": 5
     },
     {
@@ -507,31 +460,15 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 8672581,
+      "hot_value": 9118669,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%83%AD%E6%9C%B4%E5%B7%B4%E9%BB%8E%E8%B5%9B%E5%9C%BA%E5%A4%8D%E5%88%BB%E6%98%9F%E7%88%B7%E5%90%8D%E5%9C%BA%E9%9D%A2"
       },
       "raw_titles": [
         "郭朴巴黎赛场复刻星爷名场面"
       ],
-      "rank": 6,
+      "rank": 7,
       "sports_rank": 6
-    },
-    {
-      "title": "谷爱凌火力全开了",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 350672,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E7%81%AB%E5%8A%9B%E5%85%A8%E5%BC%80%E4%BA%86"
-      },
-      "raw_titles": [
-        "谷爱凌火力全开了"
-      ],
-      "rank": 10,
-      "sports_rank": 7
     },
     {
       "title": "库里复出狂砍47分创纪录",
@@ -539,63 +476,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 319105,
+      "hot_value": 354492,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%BA%93%E9%87%8C%E5%A4%8D%E5%87%BA%E7%8B%82%E7%A0%8D47%E5%88%86%E5%88%9B%E7%BA%AA%E5%BD%95"
       },
       "raw_titles": [
         "库里复出狂砍47分创纪录"
       ],
-      "rank": 13,
-      "sports_rank": 8
-    },
-    {
-      "title": "谷爱凌为梁杰财捐款111111美元",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 302560,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%8D%90%E6%AC%BE111111%E7%BE%8E%E5%85%83"
-      },
-      "raw_titles": [
-        "谷爱凌为梁杰财捐款111111美元"
-      ],
-      "rank": 14,
-      "sports_rank": 9
-    },
-    {
-      "title": "谷爱凌ins为梁杰财发声了",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 295547,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8Cins%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%8F%91%E5%A3%B0%E4%BA%86"
-      },
-      "raw_titles": [
-        "谷爱凌ins为梁杰财发声了"
-      ],
-      "rank": 15,
-      "sports_rank": 10
-    },
-    {
-      "title": "猛龙球员巴恩斯为什么得分暴涨",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 291939,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%8C%9B%E9%BE%99%E7%90%83%E5%91%98%E5%B7%B4%E6%81%A9%E6%96%AF%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BE%97%E5%88%86%E6%9A%B4%E6%B6%A8"
-      },
-      "raw_titles": [
-        "猛龙球员巴恩斯为什么得分暴涨"
-      ],
-      "rank": 16,
-      "sports_rank": 11
+      "rank": 10,
+      "sports_rank": 7
     },
     {
       "title": "拜仁3-5斯拉维亚主场首败",
@@ -603,47 +492,47 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 275569,
+      "hot_value": 343736,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%8B%9C%E4%BB%813-5%E6%96%AF%E6%8B%89%E7%BB%B4%E4%BA%9A%E4%B8%BB%E5%9C%BA%E9%A6%96%E8%B4%A5"
       },
       "raw_titles": [
         "拜仁3-5斯拉维亚主场首败"
       ],
-      "rank": 18,
-      "sports_rank": 12
+      "rank": 11,
+      "sports_rank": 8
     },
     {
-      "title": "登上月亮究竟需要多大的火箭",
+      "title": "猛龙球员巴恩斯为什么得分暴涨",
       "category": "体育",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 187898,
+      "hot_value": 241308,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%99%BB%E4%B8%8A%E6%9C%88%E4%BA%AE%E7%A9%B6%E7%AB%9F%E9%9C%80%E8%A6%81%E5%A4%9A%E5%A4%A7%E7%9A%84%E7%81%AB%E7%AE%AD"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%8C%9B%E9%BE%99%E7%90%83%E5%91%98%E5%B7%B4%E6%81%A9%E6%96%AF%E4%B8%BA%E4%BB%80%E4%B9%88%E5%BE%97%E5%88%86%E6%9A%B4%E6%B6%A8"
       },
       "raw_titles": [
-        "登上月亮究竟需要多大的火箭"
+        "猛龙球员巴恩斯为什么得分暴涨"
       ],
-      "rank": 21,
-      "sports_rank": 13
+      "rank": 13,
+      "sports_rank": 9
     },
     {
-      "title": "发声是怕赚不到中国人钱？谷爱凌否认",
+      "title": "谷爱凌为梁杰财捐款111111美元",
       "category": "体育",
       "sources": [
-        "百度"
+        "微博"
       ],
-      "hot_value": 162000,
+      "hot_value": 123733,
       "urls": {
-        "百度": "https://m.baidu.com/s?word=%E5%8F%91%E5%A3%B0%E6%98%AF%E6%80%95%E8%B5%9A%E4%B8%8D%E5%88%B0%E4%B8%AD%E5%9B%BD%E4%BA%BA%E9%92%B1%EF%BC%9F%E8%B0%B7%E7%88%B1%E5%87%8C%E5%90%A6%E8%AE%A4&sa=fyb_news"
+        "微博": "https://s.weibo.com/weibo?q=%E8%B0%B7%E7%88%B1%E5%87%8C%E4%B8%BA%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%8D%90%E6%AC%BE111111%E7%BE%8E%E5%85%83"
       },
       "raw_titles": [
-        "发声是怕赚不到中国人钱？谷爱凌否认"
+        "谷爱凌为梁杰财捐款111111美元"
       ],
-      "rank": 22,
-      "sports_rank": 14
+      "rank": 17,
+      "sports_rank": 10
     },
     {
       "title": "巴萨2比1曼城 哈兰德破门难救主",
@@ -658,8 +547,8 @@
       "raw_titles": [
         "巴萨2比1曼城 哈兰德破门难救主"
       ],
-      "rank": 23,
-      "sports_rank": 15
+      "rank": 20,
+      "sports_rank": 11
     },
     {
       "title": "凯恩伤缺 拜仁爆冷3比5落败",
@@ -674,9 +563,9 @@
       "raw_titles": [
         "凯恩伤缺 拜仁爆冷3比5落败"
       ],
-      "rank": 24,
-      "sports_rank": 16,
-      "movie_rank": 9
+      "rank": 21,
+      "sports_rank": 12,
+      "movie_rank": 10
     },
     {
       "title": "布拉格斯拉维亚胜拜仁 球员疯狂庆祝",
@@ -691,75 +580,76 @@
       "raw_titles": [
         "布拉格斯拉维亚胜拜仁 球员疯狂庆祝"
       ],
-      "rank": 25,
-      "sports_rank": 17
+      "rank": 22,
+      "sports_rank": 13
     }
   ],
   "movies": [
+    {
+      "title": "流浪地球3首支片段",
+      "category": "影视",
+      "sources": [
+        "微博",
+        "微博",
+        "哔哩哔哩"
+      ],
+      "hot_value": 42021998,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833",
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E9%A6%96%E6%94%AF%E7%89%87%E6%AE%B5"
+      },
+      "raw_titles": [
+        "流浪地球3首支片段"
+      ],
+      "rank": 1,
+      "movie_rank": 1
+    },
     {
       "title": "电影见春天定档12月31日",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7702472,
+      "hot_value": 7680747,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%94%B5%E5%BD%B1%E8%A7%81%E6%98%A5%E5%A4%A9%E5%AE%9A%E6%A1%A312%E6%9C%8831%E6%97%A5"
       },
       "raw_titles": [
         "电影见春天定档12月31日"
       ],
-      "rank": 7,
-      "movie_rank": 1
-    },
-    {
-      "title": "美国歌手发推污蔑梁杰财",
-      "category": "影视",
-      "sources": [
-        "微博",
-        "百度"
-      ],
-      "hot_value": 734662,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%AD%8C%E6%89%8B%E5%8F%91%E6%8E%A8%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2",
-        "百度": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E9%BB%91%E4%BA%BA%E8%AF%B4%E5%94%B1%E6%AD%8C%E6%89%8B%E5%8F%91%E6%96%87%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2&sa=fyb_news"
-      },
-      "raw_titles": [
-        "美国歌手发推污蔑梁杰财"
-      ],
       "rank": 8,
       "movie_rank": 2
     },
     {
-      "title": "钢铁侠演员疑似歧视亚裔",
+      "title": "甲亢哥与战狼2小黑杭州同框",
       "category": "影视",
       "sources": [
-        "微博"
+        "抖音"
       ],
-      "hot_value": 351914,
+      "hot_value": 7655718,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E9%92%A2%E9%93%81%E4%BE%A0%E6%BC%94%E5%91%98%E7%96%91%E4%BC%BC%E6%AD%A7%E8%A7%86%E4%BA%9A%E8%A3%94"
+        "抖音": "https://www.douyin.com/search/%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8E%E6%88%98%E7%8B%BC2%E5%B0%8F%E9%BB%91%E6%9D%AD%E5%B7%9E%E5%90%8C%E6%A1%86"
       },
       "raw_titles": [
-        "钢铁侠演员疑似歧视亚裔"
+        "甲亢哥与战狼2小黑杭州同框"
       ],
       "rank": 9,
       "movie_rank": 3
     },
     {
-      "title": "刘雯上班被抓拍上了韩国综艺",
+      "title": "邓紫棋新歌任天堂MV",
       "category": "影视",
       "sources": [
-        "微博"
+        "哔哩哔哩"
       ],
-      "hot_value": 339938,
+      "hot_value": 328533,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%88%98%E9%9B%AF%E4%B8%8A%E7%8F%AD%E8%A2%AB%E6%8A%93%E6%8B%8D%E4%B8%8A%E4%BA%86%E9%9F%A9%E5%9B%BD%E7%BB%BC%E8%89%BA"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E9%82%93%E7%B4%AB%E6%A3%8B%E6%96%B0%E6%AD%8C%E4%BB%BB%E5%A4%A9%E5%A0%82MV"
       },
       "raw_titles": [
-        "刘雯上班被抓拍上了韩国综艺"
+        "邓紫棋新歌任天堂MV"
       ],
-      "rank": 11,
+      "rank": 12,
       "movie_rank": 4
     },
     {
@@ -768,47 +658,15 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 336703,
+      "hot_value": 217266,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%A2%ABAI%E7%9B%97%E8%84%B8"
       },
       "raw_titles": [
         "肖战被AI盗脸"
       ],
-      "rank": 12,
+      "rank": 14,
       "movie_rank": 5
-    },
-    {
-      "title": "周杰伦 纽约地铁",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 278774,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9D%B0%E4%BC%A6%20%E7%BA%BD%E7%BA%A6%E5%9C%B0%E9%93%81"
-      },
-      "raw_titles": [
-        "周杰伦 纽约地铁"
-      ],
-      "rank": 17,
-      "movie_rank": 6
-    },
-    {
-      "title": "邓紫棋新歌任天堂MV",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 275554,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E9%82%93%E7%B4%AB%E6%A3%8B%E6%96%B0%E6%AD%8C%E4%BB%BB%E5%A4%A9%E5%A0%82MV"
-      },
-      "raw_titles": [
-        "邓紫棋新歌任天堂MV"
-      ],
-      "rank": 19,
-      "movie_rank": 7
     },
     {
       "title": "难怪柠萌老总一直感谢肖战",
@@ -816,15 +674,63 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 192934,
+      "hot_value": 178111,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E9%9A%BE%E6%80%AA%E6%9F%A0%E8%90%8C%E8%80%81%E6%80%BB%E4%B8%80%E7%9B%B4%E6%84%9F%E8%B0%A2%E8%82%96%E6%88%98"
       },
       "raw_titles": [
         "难怪柠萌老总一直感谢肖战"
       ],
-      "rank": 20,
+      "rank": 15,
+      "movie_rank": 6
+    },
+    {
+      "title": "《流浪地球3》最新海报",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 144000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E3%80%8B%E6%9C%80%E6%96%B0%E6%B5%B7%E6%8A%A5&sa=fyb_news"
+      },
+      "raw_titles": [
+        "《流浪地球3》最新海报"
+      ],
+      "rank": 16,
+      "movie_rank": 7
+    },
+    {
+      "title": "美国歌手发推污蔑梁杰财",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 123435,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E6%AD%8C%E6%89%8B%E5%8F%91%E6%8E%A8%E6%B1%A1%E8%94%91%E6%A2%81%E6%9D%B0%E8%B4%A2"
+      },
+      "raw_titles": [
+        "美国歌手发推污蔑梁杰财"
+      ],
+      "rank": 18,
       "movie_rank": 8
+    },
+    {
+      "title": "钢铁侠演员疑似歧视亚裔",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 119028,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E9%92%A2%E9%93%81%E4%BE%A0%E6%BC%94%E5%91%98%E7%96%91%E4%BC%BC%E6%AD%A7%E8%A7%86%E4%BA%9A%E8%A3%94"
+      },
+      "raw_titles": [
+        "钢铁侠演员疑似歧视亚裔"
+      ],
+      "rank": 19,
+      "movie_rank": 9
     },
     {
       "title": "凯恩伤缺 拜仁爆冷3比5落败",
@@ -839,9 +745,9 @@
       "raw_titles": [
         "凯恩伤缺 拜仁爆冷3比5落败"
       ],
-      "rank": 24,
-      "sports_rank": 16,
-      "movie_rank": 9
+      "rank": 21,
+      "sports_rank": 12,
+      "movie_rank": 10
     }
   ]
 }
