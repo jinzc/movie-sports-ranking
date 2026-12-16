@@ -1,37 +1,39 @@
 {
-  "update_time": "2026-12-16 10:01:29",
-  "total": 15,
-  "sports_count": 3,
+  "update_time": "2026-12-16 11:00:57",
+  "total": 16,
+  "sports_count": 4,
   "movie_count": 12,
   "all": [
+    {
+      "title": "龙餐馆进入奥斯卡国际影片短名单",
+      "category": "影视",
+      "sources": [
+        "微博",
+        "抖音"
+      ],
+      "hot_value": 9443600,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E9%BE%99%E9%A4%90%E9%A6%86%E8%BF%9B%E5%85%A5%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95",
+        "抖音": "https://www.douyin.com/search/%E9%BE%99%E9%A4%90%E9%A6%86%E5%85%A5%E5%9B%B4%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95"
+      },
+      "raw_titles": [
+        "龙餐馆进入奥斯卡国际影片短名单"
+      ],
+      "rank": 1,
+      "movie_rank": 1
+    },
     {
       "title": "此刻的生活大结局",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 9043756,
+      "hot_value": 9104134,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A4%A7%E7%BB%93%E5%B1%80"
       },
       "raw_titles": [
         "此刻的生活大结局"
-      ],
-      "rank": 1,
-      "movie_rank": 1
-    },
-    {
-      "title": "范丞丞拉着沈腾欧巴拍抖音",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 9004168,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E8%8C%83%E4%B8%9E%E4%B8%9E%E6%8B%89%E7%9D%80%E6%B2%88%E8%85%BE%E6%AC%A7%E5%B7%B4%E6%8B%8D%E6%8A%96%E9%9F%B3"
-      },
-      "raw_titles": [
-        "范丞丞拉着沈腾欧巴拍抖音"
       ],
       "rank": 2,
       "movie_rank": 2
@@ -42,7 +44,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7748602,
+      "hot_value": 8380648,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E9%9B%86%E7%BB%93X%E6%88%98%E8%AD%A6%E5%90%8D%E5%9C%BA%E9%9D%A2%E7%BF%BB%E6%8B%8D"
       },
@@ -53,13 +55,61 @@
       "movie_rank": 3
     },
     {
+      "title": "范丞丞拉着沈腾欧巴拍抖音",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 8228751,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E8%8C%83%E4%B8%9E%E4%B8%9E%E6%8B%89%E7%9D%80%E6%B2%88%E8%85%BE%E6%AC%A7%E5%B7%B4%E6%8B%8D%E6%8A%96%E9%9F%B3"
+      },
+      "raw_titles": [
+        "范丞丞拉着沈腾欧巴拍抖音"
+      ],
+      "rank": 4,
+      "movie_rank": 4
+    },
+    {
+      "title": "南京梧桐大道的雪景封神了",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7831392,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E5%8D%97%E4%BA%AC%E6%A2%A7%E6%A1%90%E5%A4%A7%E9%81%93%E7%9A%84%E9%9B%AA%E6%99%AF%E5%B0%81%E7%A5%9E%E4%BA%86"
+      },
+      "raw_titles": [
+        "南京梧桐大道的雪景封神了"
+      ],
+      "rank": 5,
+      "movie_rank": 5
+    },
+    {
+      "title": "复联5烂番茄创系列最低",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 824808,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%83%82%E7%95%AA%E8%8C%84%E5%88%9B%E7%B3%BB%E5%88%97%E6%9C%80%E4%BD%8E"
+      },
+      "raw_titles": [
+        "复联5烂番茄创系列最低"
+      ],
+      "rank": 6,
+      "movie_rank": 6
+    },
+    {
       "title": "复联5口碑",
       "category": "影视",
       "sources": [
         "微博",
         "哔哩哔哩"
       ],
-      "hot_value": 1712020,
+      "hot_value": 607474,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%A4%E6%9E%81%E5%88%86%E5%8C%96"
@@ -67,24 +117,40 @@
       "raw_titles": [
         "复联5口碑"
       ],
-      "rank": 4,
-      "movie_rank": 4
+      "rank": 7,
+      "movie_rank": 7
     },
     {
-      "title": "《复仇者联盟5》今日上映",
-      "category": "影视",
+      "title": "2027NBA全明星投票",
+      "category": "体育",
       "sources": [
-        "百度"
+        "微博"
       ],
-      "hot_value": 369000,
+      "hot_value": 583915,
       "urls": {
-        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E3%80%8B%E4%BB%8A%E6%97%A5%E4%B8%8A%E6%98%A0&sa=fyb_news"
+        "微博": "https://s.weibo.com/weibo?q=2027NBA%E5%85%A8%E6%98%8E%E6%98%9F%E6%8A%95%E7%A5%A8"
       },
       "raw_titles": [
-        "《复仇者联盟5》今日上映"
+        "2027NBA全明星投票"
       ],
-      "rank": 5,
-      "movie_rank": 5
+      "rank": 8,
+      "sports_rank": 1
+    },
+    {
+      "title": "2026年度动漫神曲盘点",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 454528,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E5%8A%A8%E6%BC%AB%E7%A5%9E%E6%9B%B2%E7%9B%98%E7%82%B9"
+      },
+      "raw_titles": [
+        "2026年度动漫神曲盘点"
+      ],
+      "rank": 9,
+      "movie_rank": 8
     },
     {
       "title": "假如沈腾在霍格沃茨开龙餐馆",
@@ -92,31 +158,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 361197,
+      "hot_value": 433650,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E5%9C%A8%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8%E5%BC%80%E9%BE%99%E9%A4%90%E9%A6%86"
       },
       "raw_titles": [
         "假如沈腾在霍格沃茨开龙餐馆"
       ],
-      "rank": 6,
-      "movie_rank": 6
-    },
-    {
-      "title": "76人四连败暴露哪些问题",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 338506,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E5%9B%9B%E8%BF%9E%E8%B4%A5%E6%9A%B4%E9%9C%B2%E5%93%AA%E4%BA%9B%E9%97%AE%E9%A2%98"
-      },
-      "raw_titles": [
-        "76人四连败暴露哪些问题"
-      ],
-      "rank": 7,
-      "sports_rank": 1
+      "rank": 10,
+      "movie_rank": 9
     },
     {
       "title": "从复联5看AI对电影行业的影响",
@@ -124,15 +174,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 331235,
+      "hot_value": 393267,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%A4%8D%E8%81%945%E7%9C%8BAI%E5%AF%B9%E7%94%B5%E5%BD%B1%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%B1%E5%93%8D"
       },
       "raw_titles": [
         "从复联5看AI对电影行业的影响"
       ],
-      "rank": 8,
-      "movie_rank": 7
+      "rank": 11,
+      "movie_rank": 10
     },
     {
       "title": "76人崩盘责任到底在谁",
@@ -140,79 +190,63 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 301180,
+      "hot_value": 355017,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E5%B4%A9%E7%9B%98%E8%B4%A3%E4%BB%BB%E5%88%B0%E5%BA%95%E5%9C%A8%E8%B0%81"
       },
       "raw_titles": [
         "76人崩盘责任到底在谁"
       ],
-      "rank": 9,
+      "rank": 12,
       "sports_rank": 2
     },
     {
-      "title": "许飞在声生不息舞台表现",
-      "category": "影视",
+      "title": "76人四连败暴露哪些问题",
+      "category": "体育",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 163072,
+      "hot_value": 240940,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%9C%A8%E5%A3%B0%E7%94%9F%E4%B8%8D%E6%81%AF%E8%88%9E%E5%8F%B0%E8%A1%A8%E7%8E%B0"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E5%9B%9B%E8%BF%9E%E8%B4%A5%E6%9A%B4%E9%9C%B2%E5%93%AA%E4%BA%9B%E9%97%AE%E9%A2%98"
       },
       "raw_titles": [
-        "许飞在声生不息舞台表现"
+        "76人四连败暴露哪些问题"
       ],
-      "rank": 10,
-      "movie_rank": 8
+      "rank": 13,
+      "sports_rank": 3
     },
     {
-      "title": "金晨现在就出发的口碑",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 137175,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E7%9A%84%E5%8F%A3%E7%A2%91"
-      },
-      "raw_titles": [
-        "金晨现在就出发的口碑"
-      ],
-      "rank": 11,
-      "movie_rank": 9
-    },
-    {
-      "title": "曝76人或推动浓眉与恩比德互换",
+      "title": "全红婵滑雪天赋有多炸裂",
       "category": "体育",
       "sources": [
         "微博"
       ],
-      "hot_value": 136630,
+      "hot_value": 157073,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%9B%9D76%E4%BA%BA%E6%88%96%E6%8E%A8%E5%8A%A8%E6%B5%93%E7%9C%89%E4%B8%8E%E6%81%A9%E6%AF%94%E5%BE%B7%E4%BA%92%E6%8D%A2"
+        "微博": "https://s.weibo.com/weibo?q=%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%BB%91%E9%9B%AA%E5%A4%A9%E8%B5%8B%E6%9C%89%E5%A4%9A%E7%82%B8%E8%A3%82"
       },
       "raw_titles": [
-        "曝76人或推动浓眉与恩比德互换"
+        "全红婵滑雪天赋有多炸裂"
       ],
-      "rank": 12,
-      "sports_rank": 3
+      "rank": 14,
+      "sports_rank": 4
     },
     {
-      "title": "39岁刘亦菲鎏金镜面裙亮相深圳",
+      "title": "《龙餐馆》晋级奥斯卡15强短名单",
       "category": "影视",
       "sources": [
-        "微博"
+        "百度"
       ],
-      "hot_value": 135363,
+      "hot_value": 135000,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=39%E5%B2%81%E5%88%98%E4%BA%A6%E8%8F%B2%E9%8E%8F%E9%87%91%E9%95%9C%E9%9D%A2%E8%A3%99%E4%BA%AE%E7%9B%B8%E6%B7%B1%E5%9C%B3"
+        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E9%BE%99%E9%A4%90%E9%A6%86%E3%80%8B%E6%99%8B%E7%BA%A7%E5%A5%A5%E6%96%AF%E5%8D%A115%E5%BC%BA%E7%9F%AD%E5%90%8D%E5%8D%95&sa=fyb_news"
       },
       "raw_titles": [
-        "39岁刘亦菲鎏金镜面裙亮相深圳"
+        "《龙餐馆》晋级奥斯卡15强短名单"
       ],
-      "rank": 13,
-      "movie_rank": 10
+      "rank": 15,
+      "movie_rank": 11
     },
     {
       "title": "刘亦菲一天两套鎏金礼服",
@@ -220,48 +254,32 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 134589,
+      "hot_value": 126846,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%88%98%E4%BA%A6%E8%8F%B2%E4%B8%80%E5%A4%A9%E4%B8%A4%E5%A5%97%E9%8E%8F%E9%87%91%E7%A4%BC%E6%9C%8D"
       },
       "raw_titles": [
         "刘亦菲一天两套鎏金礼服"
       ],
-      "rank": 14,
-      "movie_rank": 11
-    },
-    {
-      "title": "《生门》上映10周年",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 9000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E7%94%9F%E9%97%A8%E3%80%8B%E4%B8%8A%E6%98%A010%E5%91%A8%E5%B9%B4&sa=fyb_news"
-      },
-      "raw_titles": [
-        "《生门》上映10周年"
-      ],
-      "rank": 15,
+      "rank": 16,
       "movie_rank": 12
     }
   ],
   "sports": [
     {
-      "title": "76人四连败暴露哪些问题",
+      "title": "2027NBA全明星投票",
       "category": "体育",
       "sources": [
-        "哔哩哔哩"
+        "微博"
       ],
-      "hot_value": 338506,
+      "hot_value": 583915,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E5%9B%9B%E8%BF%9E%E8%B4%A5%E6%9A%B4%E9%9C%B2%E5%93%AA%E4%BA%9B%E9%97%AE%E9%A2%98"
+        "微博": "https://s.weibo.com/weibo?q=2027NBA%E5%85%A8%E6%98%8E%E6%98%9F%E6%8A%95%E7%A5%A8"
       },
       "raw_titles": [
-        "76人四连败暴露哪些问题"
+        "2027NBA全明星投票"
       ],
-      "rank": 7,
+      "rank": 8,
       "sports_rank": 1
     },
     {
@@ -270,62 +288,80 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 301180,
+      "hot_value": 355017,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E5%B4%A9%E7%9B%98%E8%B4%A3%E4%BB%BB%E5%88%B0%E5%BA%95%E5%9C%A8%E8%B0%81"
       },
       "raw_titles": [
         "76人崩盘责任到底在谁"
       ],
-      "rank": 9,
+      "rank": 12,
       "sports_rank": 2
     },
     {
-      "title": "曝76人或推动浓眉与恩比德互换",
+      "title": "76人四连败暴露哪些问题",
+      "category": "体育",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 240940,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E5%9B%9B%E8%BF%9E%E8%B4%A5%E6%9A%B4%E9%9C%B2%E5%93%AA%E4%BA%9B%E9%97%AE%E9%A2%98"
+      },
+      "raw_titles": [
+        "76人四连败暴露哪些问题"
+      ],
+      "rank": 13,
+      "sports_rank": 3
+    },
+    {
+      "title": "全红婵滑雪天赋有多炸裂",
       "category": "体育",
       "sources": [
         "微博"
       ],
-      "hot_value": 136630,
+      "hot_value": 157073,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%9B%9D76%E4%BA%BA%E6%88%96%E6%8E%A8%E5%8A%A8%E6%B5%93%E7%9C%89%E4%B8%8E%E6%81%A9%E6%AF%94%E5%BE%B7%E4%BA%92%E6%8D%A2"
+        "微博": "https://s.weibo.com/weibo?q=%E5%85%A8%E7%BA%A2%E5%A9%B5%E6%BB%91%E9%9B%AA%E5%A4%A9%E8%B5%8B%E6%9C%89%E5%A4%9A%E7%82%B8%E8%A3%82"
       },
       "raw_titles": [
-        "曝76人或推动浓眉与恩比德互换"
+        "全红婵滑雪天赋有多炸裂"
       ],
-      "rank": 12,
-      "sports_rank": 3
+      "rank": 14,
+      "sports_rank": 4
     }
   ],
   "movies": [
+    {
+      "title": "龙餐馆进入奥斯卡国际影片短名单",
+      "category": "影视",
+      "sources": [
+        "微博",
+        "抖音"
+      ],
+      "hot_value": 9443600,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E9%BE%99%E9%A4%90%E9%A6%86%E8%BF%9B%E5%85%A5%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95",
+        "抖音": "https://www.douyin.com/search/%E9%BE%99%E9%A4%90%E9%A6%86%E5%85%A5%E5%9B%B4%E5%A5%A5%E6%96%AF%E5%8D%A1%E5%9B%BD%E9%99%85%E5%BD%B1%E7%89%87%E7%9F%AD%E5%90%8D%E5%8D%95"
+      },
+      "raw_titles": [
+        "龙餐馆进入奥斯卡国际影片短名单"
+      ],
+      "rank": 1,
+      "movie_rank": 1
+    },
     {
       "title": "此刻的生活大结局",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 9043756,
+      "hot_value": 9104134,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%AD%A4%E5%88%BB%E7%9A%84%E7%94%9F%E6%B4%BB%E5%A4%A7%E7%BB%93%E5%B1%80"
       },
       "raw_titles": [
         "此刻的生活大结局"
-      ],
-      "rank": 1,
-      "movie_rank": 1
-    },
-    {
-      "title": "范丞丞拉着沈腾欧巴拍抖音",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 9004168,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E8%8C%83%E4%B8%9E%E4%B8%9E%E6%8B%89%E7%9D%80%E6%B2%88%E8%85%BE%E6%AC%A7%E5%B7%B4%E6%8B%8D%E6%8A%96%E9%9F%B3"
-      },
-      "raw_titles": [
-        "范丞丞拉着沈腾欧巴拍抖音"
       ],
       "rank": 2,
       "movie_rank": 2
@@ -336,7 +372,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7748602,
+      "hot_value": 8380648,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%A4%8D%E8%81%945%E9%9B%86%E7%BB%93X%E6%88%98%E8%AD%A6%E5%90%8D%E5%9C%BA%E9%9D%A2%E7%BF%BB%E6%8B%8D"
       },
@@ -347,13 +383,61 @@
       "movie_rank": 3
     },
     {
+      "title": "范丞丞拉着沈腾欧巴拍抖音",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 8228751,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E8%8C%83%E4%B8%9E%E4%B8%9E%E6%8B%89%E7%9D%80%E6%B2%88%E8%85%BE%E6%AC%A7%E5%B7%B4%E6%8B%8D%E6%8A%96%E9%9F%B3"
+      },
+      "raw_titles": [
+        "范丞丞拉着沈腾欧巴拍抖音"
+      ],
+      "rank": 4,
+      "movie_rank": 4
+    },
+    {
+      "title": "南京梧桐大道的雪景封神了",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7831392,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E5%8D%97%E4%BA%AC%E6%A2%A7%E6%A1%90%E5%A4%A7%E9%81%93%E7%9A%84%E9%9B%AA%E6%99%AF%E5%B0%81%E7%A5%9E%E4%BA%86"
+      },
+      "raw_titles": [
+        "南京梧桐大道的雪景封神了"
+      ],
+      "rank": 5,
+      "movie_rank": 5
+    },
+    {
+      "title": "复联5烂番茄创系列最低",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 824808,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%83%82%E7%95%AA%E8%8C%84%E5%88%9B%E7%B3%BB%E5%88%97%E6%9C%80%E4%BD%8E"
+      },
+      "raw_titles": [
+        "复联5烂番茄创系列最低"
+      ],
+      "rank": 6,
+      "movie_rank": 6
+    },
+    {
       "title": "复联5口碑",
       "category": "影视",
       "sources": [
         "微博",
         "哔哩哔哩"
       ],
-      "hot_value": 1712020,
+      "hot_value": 607474,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%A4%E6%9E%81%E5%88%86%E5%8C%96"
@@ -361,24 +445,24 @@
       "raw_titles": [
         "复联5口碑"
       ],
-      "rank": 4,
-      "movie_rank": 4
+      "rank": 7,
+      "movie_rank": 7
     },
     {
-      "title": "《复仇者联盟5》今日上映",
+      "title": "2026年度动漫神曲盘点",
       "category": "影视",
       "sources": [
-        "百度"
+        "哔哩哔哩"
       ],
-      "hot_value": 369000,
+      "hot_value": 454528,
       "urls": {
-        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E3%80%8B%E4%BB%8A%E6%97%A5%E4%B8%8A%E6%98%A0&sa=fyb_news"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=2026%E5%B9%B4%E5%BA%A6%E5%8A%A8%E6%BC%AB%E7%A5%9E%E6%9B%B2%E7%9B%98%E7%82%B9"
       },
       "raw_titles": [
-        "《复仇者联盟5》今日上映"
+        "2026年度动漫神曲盘点"
       ],
-      "rank": 5,
-      "movie_rank": 5
+      "rank": 9,
+      "movie_rank": 8
     },
     {
       "title": "假如沈腾在霍格沃茨开龙餐馆",
@@ -386,15 +470,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 361197,
+      "hot_value": 433650,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E5%9C%A8%E9%9C%8D%E6%A0%BC%E6%B2%83%E8%8C%A8%E5%BC%80%E9%BE%99%E9%A4%90%E9%A6%86"
       },
       "raw_titles": [
         "假如沈腾在霍格沃茨开龙餐馆"
       ],
-      "rank": 6,
-      "movie_rank": 6
+      "rank": 10,
+      "movie_rank": 9
     },
     {
       "title": "从复联5看AI对电影行业的影响",
@@ -402,63 +486,31 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 331235,
+      "hot_value": 393267,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%A4%8D%E8%81%945%E7%9C%8BAI%E5%AF%B9%E7%94%B5%E5%BD%B1%E8%A1%8C%E4%B8%9A%E7%9A%84%E5%BD%B1%E5%93%8D"
       },
       "raw_titles": [
         "从复联5看AI对电影行业的影响"
       ],
-      "rank": 8,
-      "movie_rank": 7
-    },
-    {
-      "title": "许飞在声生不息舞台表现",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 163072,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%AE%B8%E9%A3%9E%E5%9C%A8%E5%A3%B0%E7%94%9F%E4%B8%8D%E6%81%AF%E8%88%9E%E5%8F%B0%E8%A1%A8%E7%8E%B0"
-      },
-      "raw_titles": [
-        "许飞在声生不息舞台表现"
-      ],
-      "rank": 10,
-      "movie_rank": 8
-    },
-    {
-      "title": "金晨现在就出发的口碑",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 137175,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E9%87%91%E6%99%A8%E7%8E%B0%E5%9C%A8%E5%B0%B1%E5%87%BA%E5%8F%91%E7%9A%84%E5%8F%A3%E7%A2%91"
-      },
-      "raw_titles": [
-        "金晨现在就出发的口碑"
-      ],
       "rank": 11,
-      "movie_rank": 9
+      "movie_rank": 10
     },
     {
-      "title": "39岁刘亦菲鎏金镜面裙亮相深圳",
+      "title": "《龙餐馆》晋级奥斯卡15强短名单",
       "category": "影视",
       "sources": [
-        "微博"
+        "百度"
       ],
-      "hot_value": 135363,
+      "hot_value": 135000,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=39%E5%B2%81%E5%88%98%E4%BA%A6%E8%8F%B2%E9%8E%8F%E9%87%91%E9%95%9C%E9%9D%A2%E8%A3%99%E4%BA%AE%E7%9B%B8%E6%B7%B1%E5%9C%B3"
+        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E9%BE%99%E9%A4%90%E9%A6%86%E3%80%8B%E6%99%8B%E7%BA%A7%E5%A5%A5%E6%96%AF%E5%8D%A115%E5%BC%BA%E7%9F%AD%E5%90%8D%E5%8D%95&sa=fyb_news"
       },
       "raw_titles": [
-        "39岁刘亦菲鎏金镜面裙亮相深圳"
+        "《龙餐馆》晋级奥斯卡15强短名单"
       ],
-      "rank": 13,
-      "movie_rank": 10
+      "rank": 15,
+      "movie_rank": 11
     },
     {
       "title": "刘亦菲一天两套鎏金礼服",
@@ -466,30 +518,14 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 134589,
+      "hot_value": 126846,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%88%98%E4%BA%A6%E8%8F%B2%E4%B8%80%E5%A4%A9%E4%B8%A4%E5%A5%97%E9%8E%8F%E9%87%91%E7%A4%BC%E6%9C%8D"
       },
       "raw_titles": [
         "刘亦菲一天两套鎏金礼服"
       ],
-      "rank": 14,
-      "movie_rank": 11
-    },
-    {
-      "title": "《生门》上映10周年",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 9000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E3%80%8A%E7%94%9F%E9%97%A8%E3%80%8B%E4%B8%8A%E6%98%A010%E5%91%A8%E5%B9%B4&sa=fyb_news"
-      },
-      "raw_titles": [
-        "《生门》上映10周年"
-      ],
-      "rank": 15,
+      "rank": 16,
       "movie_rank": 12
     }
   ]
