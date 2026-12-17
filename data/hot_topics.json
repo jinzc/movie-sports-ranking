@@ -1,8 +1,8 @@
 {
-  "update_time": "2026-12-18 00:01:31",
-  "total": 22,
-  "sports_count": 7,
-  "movie_count": 15,
+  "update_time": "2026-12-18 01:01:00",
+  "total": 20,
+  "sports_count": 4,
+  "movie_count": 16,
   "all": [
     {
       "title": "雪中悍刀行",
@@ -12,7 +12,7 @@
         "抖音",
         "抖音"
       ],
-      "hot_value": 15851334,
+      "hot_value": 15718729,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C",
         "抖音": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%90%B4%E7%B4%A0%E5%8D%87%E5%A2%83%E6%9D%80%E7%96%AF%E4%BA%86"
@@ -24,13 +24,29 @@
       "movie_rank": 1
     },
     {
+      "title": "2026旅行收官特别鸣谢",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 9694174,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%94%B6%E5%AE%98%E7%89%B9%E5%88%AB%E9%B8%A3%E8%B0%A2"
+      },
+      "raw_titles": [
+        "2026旅行收官特别鸣谢"
+      ],
+      "rank": 2,
+      "movie_rank": 2
+    },
+    {
       "title": "巴黎球星K77入驻抖音",
       "category": "体育",
       "sources": [
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 9086408,
+      "hot_value": 8668548,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%B7%B4%E9%BB%8E%E7%90%83%E6%98%9FK77%E5%85%A5%E9%A9%BB%E6%8A%96%E9%9F%B3",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%B7%B4%E9%BB%8E%E7%90%83%E6%98%9FK77%E5%85%A5%E9%A9%BBB%E7%AB%99"
@@ -38,42 +54,8 @@
       "raw_titles": [
         "巴黎球星K77入驻抖音"
       ],
-      "rank": 2,
-      "sports_rank": 1
-    },
-    {
-      "title": "2026旅行收官特别鸣谢",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 8981389,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%94%B6%E5%AE%98%E7%89%B9%E5%88%AB%E9%B8%A3%E8%B0%A2"
-      },
-      "raw_titles": [
-        "2026旅行收官特别鸣谢"
-      ],
       "rank": 3,
-      "movie_rank": 2
-    },
-    {
-      "title": "火影冬日我爱罗全技能爆料",
-      "category": "影视",
-      "sources": [
-        "抖音",
-        "哔哩哔哩"
-      ],
-      "hot_value": 8597254,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%86%AC%E6%97%A5%E6%88%91%E7%88%B1%E7%BD%97%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99",
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E5%86%AC%E6%97%A5%E6%88%91%E7%88%B1%E7%BD%97%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99"
-      },
-      "raw_titles": [
-        "火影冬日我爱罗全技能爆料"
-      ],
-      "rank": 4,
-      "movie_rank": 3
+      "sports_rank": 1
     },
     {
       "title": "深度解析雪中动画细节",
@@ -81,12 +63,28 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7736513,
+      "hot_value": 7726356,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E7%BB%86%E8%8A%82"
       },
       "raw_titles": [
         "深度解析雪中动画细节"
+      ],
+      "rank": 4,
+      "movie_rank": 3
+    },
+    {
+      "title": "火影冬日我爱罗全技能爆料",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7715166,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%86%AC%E6%97%A5%E6%88%91%E7%88%B1%E7%BD%97%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99"
+      },
+      "raw_titles": [
+        "火影冬日我爱罗全技能爆料"
       ],
       "rank": 5,
       "movie_rank": 4
@@ -97,7 +95,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7667555,
+      "hot_value": 7662778,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E5%8F%A3%E7%A2%91"
       },
@@ -114,7 +112,7 @@
         "哔哩哔哩",
         "哔哩哔哩"
       ],
-      "hot_value": 2134950,
+      "hot_value": 1621792,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%85%A8%E5%89%A7%E9%80%8F%E5%BD%B1%E8%AF%84"
       },
@@ -125,20 +123,20 @@
       "movie_rank": 6
     },
     {
-      "title": "复联5口碑为何崩盘",
-      "category": "影视",
+      "title": "掘金快船重磅交易谁获利了",
+      "category": "体育",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 1141265,
+      "hot_value": 871355,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%BA%E4%BD%95%E5%B4%A9%E7%9B%98"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E5%BF%AB%E8%88%B9%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%E8%B0%81%E8%8E%B7%E5%88%A9%E4%BA%86"
       },
       "raw_titles": [
-        "复联5口碑为何崩盘"
+        "掘金快船重磅交易谁获利了"
       ],
       "rank": 8,
-      "movie_rank": 7
+      "sports_rank": 2
     },
     {
       "title": "新海诚新作明年日本上映",
@@ -146,7 +144,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 1093122,
+      "hot_value": 840634,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%96%B0%E6%B5%B7%E8%AF%9A%E6%96%B0%E4%BD%9C%E6%98%8E%E5%B9%B4%E6%97%A5%E6%9C%AC%E4%B8%8A%E6%98%A0"
       },
@@ -154,7 +152,7 @@
         "新海诚新作明年日本上映"
       ],
       "rank": 9,
-      "movie_rank": 8
+      "movie_rank": 7
     },
     {
       "title": "漫威区半壁江山聊复联5",
@@ -162,7 +160,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 1092562,
+      "hot_value": 531711,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%BC%AB%E5%A8%81%E5%8C%BA%E5%8D%8A%E5%A3%81%E6%B1%9F%E5%B1%B1%E8%81%8A%E5%A4%8D%E8%81%945"
       },
@@ -170,71 +168,23 @@
         "漫威区半壁江山聊复联5"
       ],
       "rank": 10,
-      "movie_rank": 9
+      "movie_rank": 8
     },
     {
-      "title": "掘金快船重磅交易谁获利了",
-      "category": "体育",
+      "title": "复联5口碑为何崩盘",
+      "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 1057623,
+      "hot_value": 512993,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E5%BF%AB%E8%88%B9%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%E8%B0%81%E8%8E%B7%E5%88%A9%E4%BA%86"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%BA%E4%BD%95%E5%B4%A9%E7%9B%98"
       },
       "raw_titles": [
-        "掘金快船重磅交易谁获利了"
+        "复联5口碑为何崩盘"
       ],
       "rank": 11,
-      "sports_rank": 2
-    },
-    {
-      "title": "掘金放弃夺冠功勋戈登",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 897305,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E6%94%BE%E5%BC%83%E5%A4%BA%E5%86%A0%E5%8A%9F%E5%8B%8B%E6%88%88%E7%99%BB"
-      },
-      "raw_titles": [
-        "掘金放弃夺冠功勋戈登"
-      ],
-      "rank": 12,
-      "sports_rank": 3
-    },
-    {
-      "title": "檀健次蓝月亮全球品牌代言人",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 660438,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E8%93%9D%E6%9C%88%E4%BA%AE%E5%85%A8%E7%90%83%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80%E4%BA%BA"
-      },
-      "raw_titles": [
-        "檀健次蓝月亮全球品牌代言人"
-      ],
-      "rank": 13,
-      "movie_rank": 10
-    },
-    {
-      "title": "歌手2027名单",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 657124,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%AD%8C%E6%89%8B2027%E5%90%8D%E5%8D%95"
-      },
-      "raw_titles": [
-        "歌手2027名单"
-      ],
-      "rank": 14,
-      "movie_rank": 11
+      "movie_rank": 9
     },
     {
       "title": "新海诚新作动画公布",
@@ -242,79 +192,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 635218,
+      "hot_value": 398156,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%96%B0%E6%B5%B7%E8%AF%9A%E6%96%B0%E4%BD%9C%E5%8A%A8%E7%94%BB%E5%85%AC%E5%B8%83"
       },
       "raw_titles": [
         "新海诚新作动画公布"
       ],
-      "rank": 15,
-      "movie_rank": 12
-    },
-    {
-      "title": "新聊斋素秋海报女配站C位",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 221505,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%96%B0%E8%81%8A%E6%96%8B%E7%B4%A0%E7%A7%8B%E6%B5%B7%E6%8A%A5%E5%A5%B3%E9%85%8D%E7%AB%99C%E4%BD%8D"
-      },
-      "raw_titles": [
-        "新聊斋素秋海报女配站C位"
-      ],
-      "rank": 16,
-      "movie_rank": 13
-    },
-    {
-      "title": "C罗打破尘封近90年头球纪录",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 207000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=C%E7%BD%97%E6%89%93%E7%A0%B4%E5%B0%98%E5%B0%81%E8%BF%9190%E5%B9%B4%E5%A4%B4%E7%90%83%E7%BA%AA%E5%BD%95&sa=fyb_news"
-      },
-      "raw_titles": [
-        "C罗打破尘封近90年头球纪录"
-      ],
-      "rank": 17,
-      "sports_rank": 4
-    },
-    {
-      "title": "复联5票房预期已崩溃",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 202818,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E6%BA%83"
-      },
-      "raw_titles": [
-        "复联5票房预期已崩溃"
-      ],
-      "rank": 18,
-      "movie_rank": 14
-    },
-    {
-      "title": "Alan MVP",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 199085,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=Alan%20MVP"
-      },
-      "raw_titles": [
-        "Alan MVP"
-      ],
-      "rank": 19,
-      "sports_rank": 5
+      "rank": 12,
+      "movie_rank": 10
     },
     {
       "title": "孙颖莎回应发烧作战止步32强",
@@ -322,31 +208,79 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 198000,
+      "hot_value": 378000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%9B%9E%E5%BA%94%E5%8F%91%E7%83%A7%E4%BD%9C%E6%88%98%E6%AD%A2%E6%AD%A532%E5%BC%BA&sa=fyb_news"
       },
       "raw_titles": [
         "孙颖莎回应发烧作战止步32强"
       ],
-      "rank": 20,
-      "sports_rank": 6
+      "rank": 13,
+      "sports_rank": 3
     },
     {
-      "title": "霍启刚谈2028洛杉矶奥运筹备",
-      "category": "体育",
+      "title": "复联5首映第一波评价来了",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 319350,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E9%A6%96%E6%98%A0%E7%AC%AC%E4%B8%80%E6%B3%A2%E8%AF%84%E4%BB%B7%E6%9D%A5%E4%BA%86"
+      },
+      "raw_titles": [
+        "复联5首映第一波评价来了"
+      ],
+      "rank": 14,
+      "movie_rank": 11
+    },
+    {
+      "title": "檀健次蓝月亮全球品牌代言人",
+      "category": "影视",
       "sources": [
         "微博"
       ],
-      "hot_value": 146770,
+      "hot_value": 276621,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E5%88%9A%E8%B0%882028%E6%B4%9B%E6%9D%89%E7%9F%B6%E5%A5%A5%E8%BF%90%E7%AD%B9%E5%A4%87"
+        "微博": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E8%93%9D%E6%9C%88%E4%BA%AE%E5%85%A8%E7%90%83%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80%E4%BA%BA"
       },
       "raw_titles": [
-        "霍启刚谈2028洛杉矶奥运筹备"
+        "檀健次蓝月亮全球品牌代言人"
       ],
-      "rank": 21,
-      "sports_rank": 7
+      "rank": 15,
+      "movie_rank": 12
+    },
+    {
+      "title": "歌手2027名单",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 276534,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%AD%8C%E6%89%8B2027%E5%90%8D%E5%8D%95"
+      },
+      "raw_titles": [
+        "歌手2027名单"
+      ],
+      "rank": 16,
+      "movie_rank": 13
+    },
+    {
+      "title": "新聊斋素秋海报女配站C位",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 276527,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%96%B0%E8%81%8A%E6%96%8B%E7%B4%A0%E7%A7%8B%E6%B5%B7%E6%8A%A5%E5%A5%B3%E9%85%8D%E7%AB%99C%E4%BD%8D"
+      },
+      "raw_titles": [
+        "新聊斋素秋海报女配站C位"
+      ],
+      "rank": 17,
+      "movie_rank": 14
     },
     {
       "title": "无人在意的角落王子璇又串了王俊凯",
@@ -354,15 +288,47 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 145821,
+      "hot_value": 276485,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E6%97%A0%E4%BA%BA%E5%9C%A8%E6%84%8F%E7%9A%84%E8%A7%92%E8%90%BD%E7%8E%8B%E5%AD%90%E7%92%87%E5%8F%88%E4%B8%B2%E4%BA%86%E7%8E%8B%E4%BF%8A%E5%87%AF"
       },
       "raw_titles": [
         "无人在意的角落王子璇又串了王俊凯"
       ],
-      "rank": 22,
+      "rank": 18,
       "movie_rank": 15
+    },
+    {
+      "title": "复联5票房预期已崩溃",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 276176,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E6%BA%83"
+      },
+      "raw_titles": [
+        "复联5票房预期已崩溃"
+      ],
+      "rank": 19,
+      "movie_rank": 16
+    },
+    {
+      "title": "C罗打破尘封近90年头球纪录",
+      "category": "体育",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 225000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=C%E7%BD%97%E6%89%93%E7%A0%B4%E5%B0%98%E5%B0%81%E8%BF%9190%E5%B9%B4%E5%A4%B4%E7%90%83%E7%BA%AA%E5%BD%95&sa=fyb_news"
+      },
+      "raw_titles": [
+        "C罗打破尘封近90年头球纪录"
+      ],
+      "rank": 20,
+      "sports_rank": 4
     }
   ],
   "sports": [
@@ -373,7 +339,7 @@
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 9086408,
+      "hot_value": 8668548,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%B7%B4%E9%BB%8E%E7%90%83%E6%98%9FK77%E5%85%A5%E9%A9%BB%E6%8A%96%E9%9F%B3",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%B7%B4%E9%BB%8E%E7%90%83%E6%98%9FK77%E5%85%A5%E9%A9%BBB%E7%AB%99"
@@ -381,7 +347,7 @@
       "raw_titles": [
         "巴黎球星K77入驻抖音"
       ],
-      "rank": 2,
+      "rank": 3,
       "sports_rank": 1
     },
     {
@@ -390,30 +356,30 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 1057623,
+      "hot_value": 871355,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E5%BF%AB%E8%88%B9%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%E8%B0%81%E8%8E%B7%E5%88%A9%E4%BA%86"
       },
       "raw_titles": [
         "掘金快船重磅交易谁获利了"
       ],
-      "rank": 11,
+      "rank": 8,
       "sports_rank": 2
     },
     {
-      "title": "掘金放弃夺冠功勋戈登",
+      "title": "孙颖莎回应发烧作战止步32强",
       "category": "体育",
       "sources": [
-        "哔哩哔哩"
+        "百度"
       ],
-      "hot_value": 897305,
+      "hot_value": 378000,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%8E%98%E9%87%91%E6%94%BE%E5%BC%83%E5%A4%BA%E5%86%A0%E5%8A%9F%E5%8B%8B%E6%88%88%E7%99%BB"
+        "百度": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%9B%9E%E5%BA%94%E5%8F%91%E7%83%A7%E4%BD%9C%E6%88%98%E6%AD%A2%E6%AD%A532%E5%BC%BA&sa=fyb_news"
       },
       "raw_titles": [
-        "掘金放弃夺冠功勋戈登"
+        "孙颖莎回应发烧作战止步32强"
       ],
-      "rank": 12,
+      "rank": 13,
       "sports_rank": 3
     },
     {
@@ -422,63 +388,15 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 207000,
+      "hot_value": 225000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=C%E7%BD%97%E6%89%93%E7%A0%B4%E5%B0%98%E5%B0%81%E8%BF%9190%E5%B9%B4%E5%A4%B4%E7%90%83%E7%BA%AA%E5%BD%95&sa=fyb_news"
       },
       "raw_titles": [
         "C罗打破尘封近90年头球纪录"
       ],
-      "rank": 17,
-      "sports_rank": 4
-    },
-    {
-      "title": "Alan MVP",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 199085,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=Alan%20MVP"
-      },
-      "raw_titles": [
-        "Alan MVP"
-      ],
-      "rank": 19,
-      "sports_rank": 5
-    },
-    {
-      "title": "孙颖莎回应发烧作战止步32强",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 198000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E5%AD%99%E9%A2%96%E8%8E%8E%E5%9B%9E%E5%BA%94%E5%8F%91%E7%83%A7%E4%BD%9C%E6%88%98%E6%AD%A2%E6%AD%A532%E5%BC%BA&sa=fyb_news"
-      },
-      "raw_titles": [
-        "孙颖莎回应发烧作战止步32强"
-      ],
       "rank": 20,
-      "sports_rank": 6
-    },
-    {
-      "title": "霍启刚谈2028洛杉矶奥运筹备",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 146770,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E9%9C%8D%E5%90%AF%E5%88%9A%E8%B0%882028%E6%B4%9B%E6%9D%89%E7%9F%B6%E5%A5%A5%E8%BF%90%E7%AD%B9%E5%A4%87"
-      },
-      "raw_titles": [
-        "霍启刚谈2028洛杉矶奥运筹备"
-      ],
-      "rank": 21,
-      "sports_rank": 7
+      "sports_rank": 4
     }
   ],
   "movies": [
@@ -490,7 +408,7 @@
         "抖音",
         "抖音"
       ],
-      "hot_value": 15851334,
+      "hot_value": 15718729,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C",
         "抖音": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%90%B4%E7%B4%A0%E5%8D%87%E5%A2%83%E6%9D%80%E7%96%AF%E4%BA%86"
@@ -507,33 +425,15 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 8981389,
+      "hot_value": 9694174,
       "urls": {
         "抖音": "https://www.douyin.com/search/2026%E6%97%85%E8%A1%8C%E6%94%B6%E5%AE%98%E7%89%B9%E5%88%AB%E9%B8%A3%E8%B0%A2"
       },
       "raw_titles": [
         "2026旅行收官特别鸣谢"
       ],
-      "rank": 3,
+      "rank": 2,
       "movie_rank": 2
-    },
-    {
-      "title": "火影冬日我爱罗全技能爆料",
-      "category": "影视",
-      "sources": [
-        "抖音",
-        "哔哩哔哩"
-      ],
-      "hot_value": 8597254,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%86%AC%E6%97%A5%E6%88%91%E7%88%B1%E7%BD%97%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99",
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E5%86%AC%E6%97%A5%E6%88%91%E7%88%B1%E7%BD%97%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99"
-      },
-      "raw_titles": [
-        "火影冬日我爱罗全技能爆料"
-      ],
-      "rank": 4,
-      "movie_rank": 3
     },
     {
       "title": "深度解析雪中动画细节",
@@ -541,12 +441,28 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7736513,
+      "hot_value": 7726356,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%B7%B1%E5%BA%A6%E8%A7%A3%E6%9E%90%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E7%BB%86%E8%8A%82"
       },
       "raw_titles": [
         "深度解析雪中动画细节"
+      ],
+      "rank": 4,
+      "movie_rank": 3
+    },
+    {
+      "title": "火影冬日我爱罗全技能爆料",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7715166,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%86%AC%E6%97%A5%E6%88%91%E7%88%B1%E7%BD%97%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99"
+      },
+      "raw_titles": [
+        "火影冬日我爱罗全技能爆料"
       ],
       "rank": 5,
       "movie_rank": 4
@@ -557,7 +473,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7667555,
+      "hot_value": 7662778,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%A4%8D%E4%BB%87%E8%80%85%E8%81%94%E7%9B%9F5%E5%8F%A3%E7%A2%91"
       },
@@ -574,7 +490,7 @@
         "哔哩哔哩",
         "哔哩哔哩"
       ],
-      "hot_value": 2134950,
+      "hot_value": 1621792,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%85%A8%E5%89%A7%E9%80%8F%E5%BD%B1%E8%AF%84"
       },
@@ -585,28 +501,12 @@
       "movie_rank": 6
     },
     {
-      "title": "复联5口碑为何崩盘",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 1141265,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%BA%E4%BD%95%E5%B4%A9%E7%9B%98"
-      },
-      "raw_titles": [
-        "复联5口碑为何崩盘"
-      ],
-      "rank": 8,
-      "movie_rank": 7
-    },
-    {
       "title": "新海诚新作明年日本上映",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 1093122,
+      "hot_value": 840634,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%96%B0%E6%B5%B7%E8%AF%9A%E6%96%B0%E4%BD%9C%E6%98%8E%E5%B9%B4%E6%97%A5%E6%9C%AC%E4%B8%8A%E6%98%A0"
       },
@@ -614,7 +514,7 @@
         "新海诚新作明年日本上映"
       ],
       "rank": 9,
-      "movie_rank": 8
+      "movie_rank": 7
     },
     {
       "title": "漫威区半壁江山聊复联5",
@@ -622,7 +522,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 1092562,
+      "hot_value": 531711,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%BC%AB%E5%A8%81%E5%8C%BA%E5%8D%8A%E5%A3%81%E6%B1%9F%E5%B1%B1%E8%81%8A%E5%A4%8D%E8%81%945"
       },
@@ -630,39 +530,23 @@
         "漫威区半壁江山聊复联5"
       ],
       "rank": 10,
+      "movie_rank": 8
+    },
+    {
+      "title": "复联5口碑为何崩盘",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 512993,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E5%8F%A3%E7%A2%91%E4%B8%BA%E4%BD%95%E5%B4%A9%E7%9B%98"
+      },
+      "raw_titles": [
+        "复联5口碑为何崩盘"
+      ],
+      "rank": 11,
       "movie_rank": 9
-    },
-    {
-      "title": "檀健次蓝月亮全球品牌代言人",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 660438,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E8%93%9D%E6%9C%88%E4%BA%AE%E5%85%A8%E7%90%83%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80%E4%BA%BA"
-      },
-      "raw_titles": [
-        "檀健次蓝月亮全球品牌代言人"
-      ],
-      "rank": 13,
-      "movie_rank": 10
-    },
-    {
-      "title": "歌手2027名单",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 657124,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%AD%8C%E6%89%8B2027%E5%90%8D%E5%8D%95"
-      },
-      "raw_titles": [
-        "歌手2027名单"
-      ],
-      "rank": 14,
-      "movie_rank": 11
     },
     {
       "title": "新海诚新作动画公布",
@@ -670,15 +554,63 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 635218,
+      "hot_value": 398156,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%96%B0%E6%B5%B7%E8%AF%9A%E6%96%B0%E4%BD%9C%E5%8A%A8%E7%94%BB%E5%85%AC%E5%B8%83"
       },
       "raw_titles": [
         "新海诚新作动画公布"
       ],
+      "rank": 12,
+      "movie_rank": 10
+    },
+    {
+      "title": "复联5首映第一波评价来了",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 319350,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%8D%E8%81%945%E9%A6%96%E6%98%A0%E7%AC%AC%E4%B8%80%E6%B3%A2%E8%AF%84%E4%BB%B7%E6%9D%A5%E4%BA%86"
+      },
+      "raw_titles": [
+        "复联5首映第一波评价来了"
+      ],
+      "rank": 14,
+      "movie_rank": 11
+    },
+    {
+      "title": "檀健次蓝月亮全球品牌代言人",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 276621,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%AA%80%E5%81%A5%E6%AC%A1%E8%93%9D%E6%9C%88%E4%BA%AE%E5%85%A8%E7%90%83%E5%93%81%E7%89%8C%E4%BB%A3%E8%A8%80%E4%BA%BA"
+      },
+      "raw_titles": [
+        "檀健次蓝月亮全球品牌代言人"
+      ],
       "rank": 15,
       "movie_rank": 12
+    },
+    {
+      "title": "歌手2027名单",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 276534,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%AD%8C%E6%89%8B2027%E5%90%8D%E5%8D%95"
+      },
+      "raw_titles": [
+        "歌手2027名单"
+      ],
+      "rank": 16,
+      "movie_rank": 13
     },
     {
       "title": "新聊斋素秋海报女配站C位",
@@ -686,30 +618,14 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 221505,
+      "hot_value": 276527,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E6%96%B0%E8%81%8A%E6%96%8B%E7%B4%A0%E7%A7%8B%E6%B5%B7%E6%8A%A5%E5%A5%B3%E9%85%8D%E7%AB%99C%E4%BD%8D"
       },
       "raw_titles": [
         "新聊斋素秋海报女配站C位"
       ],
-      "rank": 16,
-      "movie_rank": 13
-    },
-    {
-      "title": "复联5票房预期已崩溃",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 202818,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E6%BA%83"
-      },
-      "raw_titles": [
-        "复联5票房预期已崩溃"
-      ],
-      "rank": 18,
+      "rank": 17,
       "movie_rank": 14
     },
     {
@@ -718,15 +634,31 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 145821,
+      "hot_value": 276485,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E6%97%A0%E4%BA%BA%E5%9C%A8%E6%84%8F%E7%9A%84%E8%A7%92%E8%90%BD%E7%8E%8B%E5%AD%90%E7%92%87%E5%8F%88%E4%B8%B2%E4%BA%86%E7%8E%8B%E4%BF%8A%E5%87%AF"
       },
       "raw_titles": [
         "无人在意的角落王子璇又串了王俊凯"
       ],
-      "rank": 22,
+      "rank": 18,
       "movie_rank": 15
+    },
+    {
+      "title": "复联5票房预期已崩溃",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 276176,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%A4%8D%E8%81%945%E7%A5%A8%E6%88%BF%E9%A2%84%E6%9C%9F%E5%B7%B2%E5%B4%A9%E6%BA%83"
+      },
+      "raw_titles": [
+        "复联5票房预期已崩溃"
+      ],
+      "rank": 19,
+      "movie_rank": 16
     }
   ]
 }
