@@ -1,44 +1,23 @@
 {
-  "update_time": "2026-12-22 19:01:17",
-  "total": 30,
-  "sports_count": 10,
-  "movie_count": 21,
+  "update_time": "2026-12-22 20:00:59",
+  "total": 36,
+  "sports_count": 8,
+  "movie_count": 29,
   "all": [
-    {
-      "title": "冬至饺子",
-      "category": "影视",
-      "sources": [
-        "微博",
-        "百度",
-        "抖音",
-        "抖音"
-      ],
-      "hot_value": 18570295,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90",
-        "百度": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E9%A6%85%E5%A4%A7%E6%AF%94%E6%8B%BC&sa=fyb_news",
-        "抖音": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E7%89%88%E6%9C%AC%E5%8F%88%E6%9B%B4%E6%96%B0%E4%BA%86"
-      },
-      "raw_titles": [
-        "冬至饺子"
-      ],
-      "rank": 1,
-      "movie_rank": 1
-    },
     {
       "title": "京东决定向追觅科技注资",
       "category": "体育",
       "sources": [
         "抖音"
       ],
-      "hot_value": 11929949,
+      "hot_value": 11524867,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84"
       },
       "raw_titles": [
         "京东决定向追觅科技注资"
       ],
-      "rank": 2,
+      "rank": 1,
       "sports_rank": 1
     },
     {
@@ -47,14 +26,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 11101569,
+      "hot_value": 11104104,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E8%80%90%E5%85%8B%E7%BB%88%E6%AD%A2%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E5%90%88%E4%BD%9C"
       },
       "raw_titles": [
         "耐克终止与杜兰特合作"
       ],
-      "rank": 3,
+      "rank": 2,
       "sports_rank": 2
     },
     {
@@ -64,7 +43,7 @@
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 9587362,
+      "hot_value": 9403510,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%A6%96%E6%80%AA%E8%87%AA%E6%9D%A5%E4%B9%9F%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E5%A6%96%E6%80%AA%E8%87%AA%E6%9D%A5%E4%B9%9F%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99"
@@ -72,8 +51,8 @@
       "raw_titles": [
         "火影妖怪自来也全技能爆料"
       ],
-      "rank": 4,
-      "movie_rank": 2
+      "rank": 3,
+      "movie_rank": 1
     },
     {
       "title": "杨瀚森复出砍4分2篮板2助攻",
@@ -81,14 +60,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9370145,
+      "hot_value": 9293488,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%A4%8D%E5%87%BA%E7%A0%8D4%E5%88%862%E7%AF%AE%E6%9D%BF2%E5%8A%A9%E6%94%BB"
       },
       "raw_titles": [
         "杨瀚森复出砍4分2篮板2助攻"
       ],
-      "rank": 5,
+      "rank": 4,
       "sports_rank": 3
     },
     {
@@ -97,15 +76,31 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9150690,
+      "hot_value": 9153426,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%B9%96%E4%BA%BA%E9%99%A9%E8%83%9C%E6%AD%A5%E8%A1%8C%E8%80%85"
       },
       "raw_titles": [
         "湖人险胜步行者"
       ],
-      "rank": 6,
+      "rank": 5,
       "sports_rank": 4
+    },
+    {
+      "title": "冬至饺子版本又更新了",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 9128760,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E7%89%88%E6%9C%AC%E5%8F%88%E6%9B%B4%E6%96%B0%E4%BA%86"
+      },
+      "raw_titles": [
+        "冬至饺子版本又更新了"
+      ],
+      "rank": 6,
+      "movie_rank": 2
     },
     {
       "title": "黄蜂107:96战胜76人",
@@ -113,7 +108,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9122531,
+      "hot_value": 9117621,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%BB%84%E8%9C%82107%3A96%E6%88%98%E8%83%9C76%E4%BA%BA"
       },
@@ -129,7 +124,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9062819,
+      "hot_value": 9077736,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%93%88%E5%85%B0%E5%BE%B7%E5%96%8A%E4%BD%A0%E5%8F%82%E5%8A%A0%E5%8C%85%E9%A5%BA%E5%AD%90%E5%A4%A7%E8%B5%9B"
       },
@@ -141,116 +136,102 @@
       "movie_rank": 3
     },
     {
-      "title": "再别康桥作曲者不收李健版权费",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 8338095,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E5%86%8D%E5%88%AB%E5%BA%B7%E6%A1%A5%E4%BD%9C%E6%9B%B2%E8%80%85%E4%B8%8D%E6%94%B6%E6%9D%8E%E5%81%A5%E7%89%88%E6%9D%83%E8%B4%B9"
-      },
-      "raw_titles": [
-        "再别康桥作曲者不收李健版权费"
-      ],
-      "rank": 9,
-      "movie_rank": 4
-    },
-    {
       "title": "我给喜羊羊与灰太狼做了新春视频",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 8261956,
+      "hot_value": 8629007,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%88%91%E7%BB%99%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E5%81%9A%E4%BA%86%E6%96%B0%E6%98%A5%E8%A7%86%E9%A2%91"
       },
       "raw_titles": [
         "我给喜羊羊与灰太狼做了新春视频"
       ],
+      "rank": 9,
+      "movie_rank": 4
+    },
+    {
+      "title": "美顺与长生定档12月28日",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 8291496,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%AE%9A%E6%A1%A312%E6%9C%8828%E6%97%A5"
+      },
+      "raw_titles": [
+        "美顺与长生定档12月28日"
+      ],
       "rank": 10,
       "movie_rank": 5
     },
     {
-      "title": "冬至上淘宝闪购李昀锐请你吃饺子",
+      "title": "再别康桥作曲者不收李健版权费",
       "category": "影视",
       "sources": [
-        "微博"
+        "抖音"
       ],
-      "hot_value": 1060661,
+      "hot_value": 7837534,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3%E4%B8%8A%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E6%9D%8E%E6%98%80%E9%94%90%E8%AF%B7%E4%BD%A0%E5%90%83%E9%A5%BA%E5%AD%90"
+        "抖音": "https://www.douyin.com/search/%E5%86%8D%E5%88%AB%E5%BA%B7%E6%A1%A5%E4%BD%9C%E6%9B%B2%E8%80%85%E4%B8%8D%E6%94%B6%E6%9D%8E%E5%81%A5%E7%89%88%E6%9D%83%E8%B4%B9"
       },
       "raw_titles": [
-        "冬至上淘宝闪购李昀锐请你吃饺子"
+        "再别康桥作曲者不收李健版权费"
       ],
       "rank": 11,
       "movie_rank": 6
     },
     {
-      "title": "天后Kelly在线re周深跨年舞台",
+      "title": "全网都在问怎么和喜羊羊联名",
       "category": "影视",
       "sources": [
-        "哔哩哔哩"
+        "抖音"
       ],
-      "hot_value": 767035,
+      "hot_value": 7801418,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%90%8EKelly%E5%9C%A8%E7%BA%BFre%E5%91%A8%E6%B7%B1%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0"
+        "抖音": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E9%83%BD%E5%9C%A8%E9%97%AE%E6%80%8E%E4%B9%88%E5%92%8C%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%90%8D"
       },
       "raw_titles": [
-        "天后Kelly在线re周深跨年舞台"
+        "全网都在问怎么和喜羊羊联名"
       ],
       "rank": 12,
       "movie_rank": 7
     },
     {
-      "title": "用AI制作鬼灭三柱大战上弦之一",
+      "title": "一起开冬至饺子盲盒",
       "category": "影视",
       "sources": [
-        "哔哩哔哩"
+        "抖音"
       ],
-      "hot_value": 766409,
+      "hot_value": 7760739,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80"
+        "抖音": "https://www.douyin.com/search/%E4%B8%80%E8%B5%B7%E5%BC%80%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E7%9B%B2%E7%9B%92"
       },
       "raw_titles": [
-        "用AI制作鬼灭三柱大战上弦之一"
+        "一起开冬至饺子盲盒"
       ],
       "rank": 13,
       "movie_rank": 8
     },
     {
-      "title": "AI版电锯人打雪仗动画",
+      "title": "梁咏琪拒绝刘德华拥抱",
       "category": "影视",
       "sources": [
-        "哔哩哔哩"
+        "微博",
+        "百度"
       ],
-      "hot_value": 555842,
+      "hot_value": 644237,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%89%88%E7%94%B5%E9%94%AF%E4%BA%BA%E6%89%93%E9%9B%AA%E4%BB%97%E5%8A%A8%E7%94%BB"
+        "微博": "https://s.weibo.com/weibo?q=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1",
+        "百度": "https://m.baidu.com/s?word=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1%E7%94%A8%E7%89%B5%E6%89%8B%E4%BB%A3%E6%9B%BF&sa=fyb_news"
       },
       "raw_titles": [
-        "AI版电锯人打雪仗动画"
+        "梁咏琪拒绝刘德华拥抱"
       ],
       "rank": 14,
       "movie_rank": 9
-    },
-    {
-      "title": "年度烂片金菊花颁奖典礼",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 490517,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E7%83%82%E7%89%87%E9%87%91%E8%8F%8A%E8%8A%B1%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC"
-      },
-      "raw_titles": [
-        "年度烂片金菊花颁奖典礼"
-      ],
-      "rank": 15,
-      "movie_rank": 10
     },
     {
       "title": "为什么杜兰特会被耐克放弃",
@@ -258,47 +239,63 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 466238,
+      "hot_value": 548878,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9D%9C%E5%85%B0%E7%89%B9%E4%BC%9A%E8%A2%AB%E8%80%90%E5%85%8B%E6%94%BE%E5%BC%83"
       },
       "raw_titles": [
         "为什么杜兰特会被耐克放弃"
       ],
-      "rank": 16,
+      "rank": 15,
       "sports_rank": 7
     },
     {
-      "title": "鸣潮新联邦开场动画PV",
+      "title": "用AI制作鬼灭三柱大战上弦之一",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 420954,
+      "hot_value": 548875,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E6%96%B0%E8%81%94%E9%82%A6%E5%BC%80%E5%9C%BA%E5%8A%A8%E7%94%BBPV"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80"
       },
       "raw_titles": [
-        "鸣潮新联邦开场动画PV"
+        "用AI制作鬼灭三柱大战上弦之一"
+      ],
+      "rank": 16,
+      "movie_rank": 10
+    },
+    {
+      "title": "歌手马叔来B站跨晚了",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 547985,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%AD%8C%E6%89%8B%E9%A9%AC%E5%8F%94%E6%9D%A5B%E7%AB%99%E8%B7%A8%E6%99%9A%E4%BA%86"
+      },
+      "raw_titles": [
+        "歌手马叔来B站跨晚了"
       ],
       "rank": 17,
       "movie_rank": 11
     },
     {
-      "title": "樊振东2026精彩对决全收录",
-      "category": "体育",
+      "title": "和平精英喜羊羊与灰太狼联动",
+      "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 415750,
+      "hot_value": 401368,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%A8%8A%E6%8C%AF%E4%B8%9C2026%E7%B2%BE%E5%BD%A9%E5%AF%B9%E5%86%B3%E5%85%A8%E6%94%B6%E5%BD%95"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E8%81%94%E5%8A%A8"
       },
       "raw_titles": [
-        "樊振东2026精彩对决全收录"
+        "和平精英喜羊羊与灰太狼联动"
       ],
       "rank": 18,
-      "sports_rank": 8
+      "movie_rank": 12
     },
     {
       "title": "饺子店排队超20000桌 黄牛价200元",
@@ -306,7 +303,7 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 414000,
+      "hot_value": 387000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F%E8%B6%8520000%E6%A1%8C+%E9%BB%84%E7%89%9B%E4%BB%B7200%E5%85%83&sa=fyb_news"
       },
@@ -314,7 +311,55 @@
         "饺子店排队超20000桌 黄牛价200元"
       ],
       "rank": 19,
-      "movie_rank": 12
+      "movie_rank": 13
+    },
+    {
+      "title": "沈阳保洁大叔回应不火了怎么办",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 369000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%9B%9E%E5%BA%94%E4%B8%8D%E7%81%AB%E4%BA%86%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news"
+      },
+      "raw_titles": [
+        "沈阳保洁大叔回应不火了怎么办"
+      ],
+      "rank": 20,
+      "movie_rank": 14
+    },
+    {
+      "title": "AI版电锯人打雪仗动画",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 367678,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%89%88%E7%94%B5%E9%94%AF%E4%BA%BA%E6%89%93%E9%9B%AA%E4%BB%97%E5%8A%A8%E7%94%BB"
+      },
+      "raw_titles": [
+        "AI版电锯人打雪仗动画"
+      ],
+      "rank": 21,
+      "movie_rank": 15
+    },
+    {
+      "title": "年度烂片金菊花颁奖典礼",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 367676,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E7%83%82%E7%89%87%E9%87%91%E8%8F%8A%E8%8A%B1%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC"
+      },
+      "raw_titles": [
+        "年度烂片金菊花颁奖典礼"
+      ],
+      "rank": 22,
+      "movie_rank": 16
     },
     {
       "title": "76人近6战5败",
@@ -322,31 +367,47 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 289298,
+      "hot_value": 367664,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E8%BF%916%E6%88%985%E8%B4%A5"
       },
       "raw_titles": [
         "76人近6战5败"
       ],
-      "rank": 20,
-      "sports_rank": 9
+      "rank": 23,
+      "sports_rank": 8
     },
     {
-      "title": "梁咏琪拒绝刘德华拥抱",
+      "title": "鸣潮新联邦开场动画PV",
       "category": "影视",
       "sources": [
-        "微博"
+        "哔哩哔哩"
       ],
-      "hot_value": 288986,
+      "hot_value": 367646,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E6%96%B0%E8%81%94%E9%82%A6%E5%BC%80%E5%9C%BA%E5%8A%A8%E7%94%BBPV"
       },
       "raw_titles": [
-        "梁咏琪拒绝刘德华拥抱"
+        "鸣潮新联邦开场动画PV"
       ],
-      "rank": 21,
-      "movie_rank": 13
+      "rank": 24,
+      "movie_rank": 17
+    },
+    {
+      "title": "包饺子拌馅保姆级教程",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 338650,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8C%85%E9%A5%BA%E5%AD%90%E6%8B%8C%E9%A6%85%E4%BF%9D%E5%A7%86%E7%BA%A7%E6%95%99%E7%A8%8B"
+      },
+      "raw_titles": [
+        "包饺子拌馅保姆级教程"
+      ],
+      "rank": 25,
+      "movie_rank": 18
     },
     {
       "title": "赵丽颖一直在闷声干大事",
@@ -354,15 +415,31 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 287742,
+      "hot_value": 327323,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%B8%80%E7%9B%B4%E5%9C%A8%E9%97%B7%E5%A3%B0%E5%B9%B2%E5%A4%A7%E4%BA%8B"
       },
       "raw_titles": [
         "赵丽颖一直在闷声干大事"
       ],
-      "rank": 22,
-      "movie_rank": 14
+      "rank": 26,
+      "movie_rank": 19
+    },
+    {
+      "title": "宋佳赵丽颖中视协会议合照",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 304633,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%AE%8B%E4%BD%B3%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%B8%AD%E8%A7%86%E5%8D%8F%E4%BC%9A%E8%AE%AE%E5%90%88%E7%85%A7"
+      },
+      "raw_titles": [
+        "宋佳赵丽颖中视协会议合照"
+      ],
+      "rank": 27,
+      "movie_rank": 20
     },
     {
       "title": "刘亦菲 咸雪",
@@ -370,47 +447,15 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 286850,
+      "hot_value": 298476,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%88%98%E4%BA%A6%E8%8F%B2%20%E5%92%B8%E9%9B%AA"
       },
       "raw_titles": [
         "刘亦菲 咸雪"
       ],
-      "rank": 23,
-      "movie_rank": 15
-    },
-    {
-      "title": "沈腾抱了贾玲一下",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 286568,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E6%8A%B1%E4%BA%86%E8%B4%BE%E7%8E%B2%E4%B8%80%E4%B8%8B"
-      },
-      "raw_titles": [
-        "沈腾抱了贾玲一下"
-      ],
-      "rank": 24,
-      "movie_rank": 16
-    },
-    {
-      "title": "肖战 IF",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 284386,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%20IF"
-      },
-      "raw_titles": [
-        "肖战 IF"
-      ],
-      "rank": 25,
-      "movie_rank": 17
+      "rank": 28,
+      "movie_rank": 21
     },
     {
       "title": "沈腾贾玲好像差辈了",
@@ -418,47 +463,47 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 283588,
+      "hot_value": 280739,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E5%A5%BD%E5%83%8F%E5%B7%AE%E8%BE%88%E4%BA%86"
       },
       "raw_titles": [
         "沈腾贾玲好像差辈了"
       ],
-      "rank": 26,
-      "movie_rank": 18
+      "rank": 29,
+      "movie_rank": 22
     },
     {
-      "title": "日本没有人在意甲亢哥",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 225000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E6%B2%A1%E6%9C%89%E4%BA%BA%E5%9C%A8%E6%84%8F%E7%94%B2%E4%BA%A2%E5%93%A5&sa=fyb_news"
-      },
-      "raw_titles": [
-        "日本没有人在意甲亢哥"
-      ],
-      "rank": 27,
-      "sports_rank": 10
-    },
-    {
-      "title": "饺子店排队90分钟 跑腿费比饺子贵",
+      "title": "冬至饺子馅大比拼",
       "category": "影视",
       "sources": [
         "百度"
       ],
       "hot_value": 216000,
       "urls": {
-        "百度": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F90%E5%88%86%E9%92%9F+%E8%B7%91%E8%85%BF%E8%B4%B9%E6%AF%94%E9%A5%BA%E5%AD%90%E8%B4%B5&sa=fyb_news"
+        "百度": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E9%A6%85%E5%A4%A7%E6%AF%94%E6%8B%BC&sa=fyb_news"
       },
       "raw_titles": [
-        "饺子店排队90分钟 跑腿费比饺子贵"
+        "冬至饺子馅大比拼"
       ],
-      "rank": 28,
-      "movie_rank": 19
+      "rank": 30,
+      "movie_rank": 23
+    },
+    {
+      "title": "肖战 IF",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 203677,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%20IF"
+      },
+      "raw_titles": [
+        "肖战 IF"
+      ],
+      "rank": 31,
+      "movie_rank": 24
     },
     {
       "title": "2026国产烂片大盘点",
@@ -466,15 +511,63 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 171000,
+      "hot_value": 189000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=2026%E5%9B%BD%E4%BA%A7%E7%83%82%E7%89%87%E5%A4%A7%E7%9B%98%E7%82%B9&sa=fyb_news"
       },
       "raw_titles": [
         "2026国产烂片大盘点"
       ],
-      "rank": 29,
-      "movie_rank": 20
+      "rank": 32,
+      "movie_rank": 25
+    },
+    {
+      "title": "饺子店排队90分钟 跑腿费比饺子贵",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 180000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F90%E5%88%86%E9%92%9F+%E8%B7%91%E8%85%BF%E8%B4%B9%E6%AF%94%E9%A5%BA%E5%AD%90%E8%B4%B5&sa=fyb_news"
+      },
+      "raw_titles": [
+        "饺子店排队90分钟 跑腿费比饺子贵"
+      ],
+      "rank": 33,
+      "movie_rank": 26
+    },
+    {
+      "title": "沈腾抱了贾玲一下",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 162397,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E6%8A%B1%E4%BA%86%E8%B4%BE%E7%8E%B2%E4%B8%80%E4%B8%8B"
+      },
+      "raw_titles": [
+        "沈腾抱了贾玲一下"
+      ],
+      "rank": 34,
+      "movie_rank": 27
+    },
+    {
+      "title": "沈腾刚来五分钟就闹笑话了",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 117000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E5%88%9A%E6%9D%A5%E4%BA%94%E5%88%86%E9%92%9F%E5%B0%B1%E9%97%B9%E7%AC%91%E8%AF%9D%E4%BA%86&sa=fyb_news"
+      },
+      "raw_titles": [
+        "沈腾刚来五分钟就闹笑话了"
+      ],
+      "rank": 35,
+      "movie_rank": 28
     },
     {
       "title": "冬至为什么非吃饺子不可",
@@ -482,15 +575,15 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 153000,
+      "hot_value": 18000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9D%9E%E5%90%83%E9%A5%BA%E5%AD%90%E4%B8%8D%E5%8F%AF&sa=fyb_news"
       },
       "raw_titles": [
         "冬至为什么非吃饺子不可"
       ],
-      "rank": 30,
-      "movie_rank": 21
+      "rank": 36,
+      "movie_rank": 29
     }
   ],
   "sports": [
@@ -500,14 +593,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 11929949,
+      "hot_value": 11524867,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%BA%AC%E4%B8%9C%E5%86%B3%E5%AE%9A%E5%90%91%E8%BF%BD%E8%A7%85%E7%A7%91%E6%8A%80%E6%B3%A8%E8%B5%84"
       },
       "raw_titles": [
         "京东决定向追觅科技注资"
       ],
-      "rank": 2,
+      "rank": 1,
       "sports_rank": 1
     },
     {
@@ -516,14 +609,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 11101569,
+      "hot_value": 11104104,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E8%80%90%E5%85%8B%E7%BB%88%E6%AD%A2%E4%B8%8E%E6%9D%9C%E5%85%B0%E7%89%B9%E5%90%88%E4%BD%9C"
       },
       "raw_titles": [
         "耐克终止与杜兰特合作"
       ],
-      "rank": 3,
+      "rank": 2,
       "sports_rank": 2
     },
     {
@@ -532,14 +625,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9370145,
+      "hot_value": 9293488,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%9D%A8%E7%80%9A%E6%A3%AE%E5%A4%8D%E5%87%BA%E7%A0%8D4%E5%88%862%E7%AF%AE%E6%9D%BF2%E5%8A%A9%E6%94%BB"
       },
       "raw_titles": [
         "杨瀚森复出砍4分2篮板2助攻"
       ],
-      "rank": 5,
+      "rank": 4,
       "sports_rank": 3
     },
     {
@@ -548,14 +641,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9150690,
+      "hot_value": 9153426,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%B9%96%E4%BA%BA%E9%99%A9%E8%83%9C%E6%AD%A5%E8%A1%8C%E8%80%85"
       },
       "raw_titles": [
         "湖人险胜步行者"
       ],
-      "rank": 6,
+      "rank": 5,
       "sports_rank": 4
     },
     {
@@ -564,7 +657,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9122531,
+      "hot_value": 9117621,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%BB%84%E8%9C%82107%3A96%E6%88%98%E8%83%9C76%E4%BA%BA"
       },
@@ -580,7 +673,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9062819,
+      "hot_value": 9077736,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%93%88%E5%85%B0%E5%BE%B7%E5%96%8A%E4%BD%A0%E5%8F%82%E5%8A%A0%E5%8C%85%E9%A5%BA%E5%AD%90%E5%A4%A7%E8%B5%9B"
       },
@@ -597,31 +690,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 466238,
+      "hot_value": 548878,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9D%9C%E5%85%B0%E7%89%B9%E4%BC%9A%E8%A2%AB%E8%80%90%E5%85%8B%E6%94%BE%E5%BC%83"
       },
       "raw_titles": [
         "为什么杜兰特会被耐克放弃"
       ],
-      "rank": 16,
+      "rank": 15,
       "sports_rank": 7
-    },
-    {
-      "title": "樊振东2026精彩对决全收录",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 415750,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%A8%8A%E6%8C%AF%E4%B8%9C2026%E7%B2%BE%E5%BD%A9%E5%AF%B9%E5%86%B3%E5%85%A8%E6%94%B6%E5%BD%95"
-      },
-      "raw_titles": [
-        "樊振东2026精彩对决全收录"
-      ],
-      "rank": 18,
-      "sports_rank": 8
     },
     {
       "title": "76人近6战5败",
@@ -629,55 +706,18 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 289298,
+      "hot_value": 367664,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=76%E4%BA%BA%E8%BF%916%E6%88%985%E8%B4%A5"
       },
       "raw_titles": [
         "76人近6战5败"
       ],
-      "rank": 20,
-      "sports_rank": 9
-    },
-    {
-      "title": "日本没有人在意甲亢哥",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 225000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E6%97%A5%E6%9C%AC%E6%B2%A1%E6%9C%89%E4%BA%BA%E5%9C%A8%E6%84%8F%E7%94%B2%E4%BA%A2%E5%93%A5&sa=fyb_news"
-      },
-      "raw_titles": [
-        "日本没有人在意甲亢哥"
-      ],
-      "rank": 27,
-      "sports_rank": 10
+      "rank": 23,
+      "sports_rank": 8
     }
   ],
   "movies": [
-    {
-      "title": "冬至饺子",
-      "category": "影视",
-      "sources": [
-        "微博",
-        "百度",
-        "抖音",
-        "抖音"
-      ],
-      "hot_value": 18570295,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90",
-        "百度": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E9%A6%85%E5%A4%A7%E6%AF%94%E6%8B%BC&sa=fyb_news",
-        "抖音": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E7%89%88%E6%9C%AC%E5%8F%88%E6%9B%B4%E6%96%B0%E4%BA%86"
-      },
-      "raw_titles": [
-        "冬至饺子"
-      ],
-      "rank": 1,
-      "movie_rank": 1
-    },
     {
       "title": "火影妖怪自来也全技能爆料",
       "category": "影视",
@@ -685,7 +725,7 @@
         "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 9587362,
+      "hot_value": 9403510,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%A6%96%E6%80%AA%E8%87%AA%E6%9D%A5%E4%B9%9F%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E5%A6%96%E6%80%AA%E8%87%AA%E6%9D%A5%E4%B9%9F%E5%85%A8%E6%8A%80%E8%83%BD%E7%88%86%E6%96%99"
@@ -693,7 +733,23 @@
       "raw_titles": [
         "火影妖怪自来也全技能爆料"
       ],
-      "rank": 4,
+      "rank": 3,
+      "movie_rank": 1
+    },
+    {
+      "title": "冬至饺子版本又更新了",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 9128760,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E7%89%88%E6%9C%AC%E5%8F%88%E6%9B%B4%E6%96%B0%E4%BA%86"
+      },
+      "raw_titles": [
+        "冬至饺子版本又更新了"
+      ],
+      "rank": 6,
       "movie_rank": 2
     },
     {
@@ -702,7 +758,7 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 9062819,
+      "hot_value": 9077736,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%93%88%E5%85%B0%E5%BE%B7%E5%96%8A%E4%BD%A0%E5%8F%82%E5%8A%A0%E5%8C%85%E9%A5%BA%E5%AD%90%E5%A4%A7%E8%B5%9B"
       },
@@ -714,68 +770,102 @@
       "movie_rank": 3
     },
     {
-      "title": "再别康桥作曲者不收李健版权费",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 8338095,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E5%86%8D%E5%88%AB%E5%BA%B7%E6%A1%A5%E4%BD%9C%E6%9B%B2%E8%80%85%E4%B8%8D%E6%94%B6%E6%9D%8E%E5%81%A5%E7%89%88%E6%9D%83%E8%B4%B9"
-      },
-      "raw_titles": [
-        "再别康桥作曲者不收李健版权费"
-      ],
-      "rank": 9,
-      "movie_rank": 4
-    },
-    {
       "title": "我给喜羊羊与灰太狼做了新春视频",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 8261956,
+      "hot_value": 8629007,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E6%88%91%E7%BB%99%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E5%81%9A%E4%BA%86%E6%96%B0%E6%98%A5%E8%A7%86%E9%A2%91"
       },
       "raw_titles": [
         "我给喜羊羊与灰太狼做了新春视频"
       ],
+      "rank": 9,
+      "movie_rank": 4
+    },
+    {
+      "title": "美顺与长生定档12月28日",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 8291496,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%AE%9A%E6%A1%A312%E6%9C%8828%E6%97%A5"
+      },
+      "raw_titles": [
+        "美顺与长生定档12月28日"
+      ],
       "rank": 10,
       "movie_rank": 5
     },
     {
-      "title": "冬至上淘宝闪购李昀锐请你吃饺子",
+      "title": "再别康桥作曲者不收李健版权费",
       "category": "影视",
       "sources": [
-        "微博"
+        "抖音"
       ],
-      "hot_value": 1060661,
+      "hot_value": 7837534,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%86%AC%E8%87%B3%E4%B8%8A%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%E6%9D%8E%E6%98%80%E9%94%90%E8%AF%B7%E4%BD%A0%E5%90%83%E9%A5%BA%E5%AD%90"
+        "抖音": "https://www.douyin.com/search/%E5%86%8D%E5%88%AB%E5%BA%B7%E6%A1%A5%E4%BD%9C%E6%9B%B2%E8%80%85%E4%B8%8D%E6%94%B6%E6%9D%8E%E5%81%A5%E7%89%88%E6%9D%83%E8%B4%B9"
       },
       "raw_titles": [
-        "冬至上淘宝闪购李昀锐请你吃饺子"
+        "再别康桥作曲者不收李健版权费"
       ],
       "rank": 11,
       "movie_rank": 6
     },
     {
-      "title": "天后Kelly在线re周深跨年舞台",
+      "title": "全网都在问怎么和喜羊羊联名",
       "category": "影视",
       "sources": [
-        "哔哩哔哩"
+        "抖音"
       ],
-      "hot_value": 767035,
+      "hot_value": 7801418,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%A4%A9%E5%90%8EKelly%E5%9C%A8%E7%BA%BFre%E5%91%A8%E6%B7%B1%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0"
+        "抖音": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E9%83%BD%E5%9C%A8%E9%97%AE%E6%80%8E%E4%B9%88%E5%92%8C%E5%96%9C%E7%BE%8A%E7%BE%8A%E8%81%94%E5%90%8D"
       },
       "raw_titles": [
-        "天后Kelly在线re周深跨年舞台"
+        "全网都在问怎么和喜羊羊联名"
       ],
       "rank": 12,
       "movie_rank": 7
+    },
+    {
+      "title": "一起开冬至饺子盲盒",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7760739,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E4%B8%80%E8%B5%B7%E5%BC%80%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E7%9B%B2%E7%9B%92"
+      },
+      "raw_titles": [
+        "一起开冬至饺子盲盒"
+      ],
+      "rank": 13,
+      "movie_rank": 8
+    },
+    {
+      "title": "梁咏琪拒绝刘德华拥抱",
+      "category": "影视",
+      "sources": [
+        "微博",
+        "百度"
+      ],
+      "hot_value": 644237,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1",
+        "百度": "https://m.baidu.com/s?word=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1%E7%94%A8%E7%89%B5%E6%89%8B%E4%BB%A3%E6%9B%BF&sa=fyb_news"
+      },
+      "raw_titles": [
+        "梁咏琪拒绝刘德华拥抱"
+      ],
+      "rank": 14,
+      "movie_rank": 9
     },
     {
       "title": "用AI制作鬼灭三柱大战上弦之一",
@@ -783,63 +873,47 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 766409,
+      "hot_value": 548875,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C%E9%AC%BC%E7%81%AD%E4%B8%89%E6%9F%B1%E5%A4%A7%E6%88%98%E4%B8%8A%E5%BC%A6%E4%B9%8B%E4%B8%80"
       },
       "raw_titles": [
         "用AI制作鬼灭三柱大战上弦之一"
       ],
-      "rank": 13,
-      "movie_rank": 8
-    },
-    {
-      "title": "AI版电锯人打雪仗动画",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 555842,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%89%88%E7%94%B5%E9%94%AF%E4%BA%BA%E6%89%93%E9%9B%AA%E4%BB%97%E5%8A%A8%E7%94%BB"
-      },
-      "raw_titles": [
-        "AI版电锯人打雪仗动画"
-      ],
-      "rank": 14,
-      "movie_rank": 9
-    },
-    {
-      "title": "年度烂片金菊花颁奖典礼",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 490517,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E7%83%82%E7%89%87%E9%87%91%E8%8F%8A%E8%8A%B1%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC"
-      },
-      "raw_titles": [
-        "年度烂片金菊花颁奖典礼"
-      ],
-      "rank": 15,
+      "rank": 16,
       "movie_rank": 10
     },
     {
-      "title": "鸣潮新联邦开场动画PV",
+      "title": "歌手马叔来B站跨晚了",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 420954,
+      "hot_value": 547985,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E6%96%B0%E8%81%94%E9%82%A6%E5%BC%80%E5%9C%BA%E5%8A%A8%E7%94%BBPV"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%AD%8C%E6%89%8B%E9%A9%AC%E5%8F%94%E6%9D%A5B%E7%AB%99%E8%B7%A8%E6%99%9A%E4%BA%86"
       },
       "raw_titles": [
-        "鸣潮新联邦开场动画PV"
+        "歌手马叔来B站跨晚了"
       ],
       "rank": 17,
       "movie_rank": 11
+    },
+    {
+      "title": "和平精英喜羊羊与灰太狼联动",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 401368,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%92%8C%E5%B9%B3%E7%B2%BE%E8%8B%B1%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%8E%E7%81%B0%E5%A4%AA%E7%8B%BC%E8%81%94%E5%8A%A8"
+      },
+      "raw_titles": [
+        "和平精英喜羊羊与灰太狼联动"
+      ],
+      "rank": 18,
+      "movie_rank": 12
     },
     {
       "title": "饺子店排队超20000桌 黄牛价200元",
@@ -847,7 +921,7 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 414000,
+      "hot_value": 387000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F%E8%B6%8520000%E6%A1%8C+%E9%BB%84%E7%89%9B%E4%BB%B7200%E5%85%83&sa=fyb_news"
       },
@@ -855,23 +929,87 @@
         "饺子店排队超20000桌 黄牛价200元"
       ],
       "rank": 19,
-      "movie_rank": 12
+      "movie_rank": 13
     },
     {
-      "title": "梁咏琪拒绝刘德华拥抱",
+      "title": "沈阳保洁大叔回应不火了怎么办",
       "category": "影视",
       "sources": [
-        "微博"
+        "百度"
       ],
-      "hot_value": 288986,
+      "hot_value": 369000,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%A2%81%E5%92%8F%E7%90%AA%E6%8B%92%E7%BB%9D%E5%88%98%E5%BE%B7%E5%8D%8E%E6%8B%A5%E6%8A%B1"
+        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E5%9B%9E%E5%BA%94%E4%B8%8D%E7%81%AB%E4%BA%86%E6%80%8E%E4%B9%88%E5%8A%9E&sa=fyb_news"
       },
       "raw_titles": [
-        "梁咏琪拒绝刘德华拥抱"
+        "沈阳保洁大叔回应不火了怎么办"
+      ],
+      "rank": 20,
+      "movie_rank": 14
+    },
+    {
+      "title": "AI版电锯人打雪仗动画",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 367678,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E7%89%88%E7%94%B5%E9%94%AF%E4%BA%BA%E6%89%93%E9%9B%AA%E4%BB%97%E5%8A%A8%E7%94%BB"
+      },
+      "raw_titles": [
+        "AI版电锯人打雪仗动画"
       ],
       "rank": 21,
-      "movie_rank": 13
+      "movie_rank": 15
+    },
+    {
+      "title": "年度烂片金菊花颁奖典礼",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 367676,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%B9%B4%E5%BA%A6%E7%83%82%E7%89%87%E9%87%91%E8%8F%8A%E8%8A%B1%E9%A2%81%E5%A5%96%E5%85%B8%E7%A4%BC"
+      },
+      "raw_titles": [
+        "年度烂片金菊花颁奖典礼"
+      ],
+      "rank": 22,
+      "movie_rank": 16
+    },
+    {
+      "title": "鸣潮新联邦开场动画PV",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 367646,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E6%96%B0%E8%81%94%E9%82%A6%E5%BC%80%E5%9C%BA%E5%8A%A8%E7%94%BBPV"
+      },
+      "raw_titles": [
+        "鸣潮新联邦开场动画PV"
+      ],
+      "rank": 24,
+      "movie_rank": 17
+    },
+    {
+      "title": "包饺子拌馅保姆级教程",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 338650,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8C%85%E9%A5%BA%E5%AD%90%E6%8B%8C%E9%A6%85%E4%BF%9D%E5%A7%86%E7%BA%A7%E6%95%99%E7%A8%8B"
+      },
+      "raw_titles": [
+        "包饺子拌馅保姆级教程"
+      ],
+      "rank": 25,
+      "movie_rank": 18
     },
     {
       "title": "赵丽颖一直在闷声干大事",
@@ -879,15 +1017,31 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 287742,
+      "hot_value": 327323,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%B8%80%E7%9B%B4%E5%9C%A8%E9%97%B7%E5%A3%B0%E5%B9%B2%E5%A4%A7%E4%BA%8B"
       },
       "raw_titles": [
         "赵丽颖一直在闷声干大事"
       ],
-      "rank": 22,
-      "movie_rank": 14
+      "rank": 26,
+      "movie_rank": 19
+    },
+    {
+      "title": "宋佳赵丽颖中视协会议合照",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 304633,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%AE%8B%E4%BD%B3%E8%B5%B5%E4%B8%BD%E9%A2%96%E4%B8%AD%E8%A7%86%E5%8D%8F%E4%BC%9A%E8%AE%AE%E5%90%88%E7%85%A7"
+      },
+      "raw_titles": [
+        "宋佳赵丽颖中视协会议合照"
+      ],
+      "rank": 27,
+      "movie_rank": 20
     },
     {
       "title": "刘亦菲 咸雪",
@@ -895,47 +1049,15 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 286850,
+      "hot_value": 298476,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%88%98%E4%BA%A6%E8%8F%B2%20%E5%92%B8%E9%9B%AA"
       },
       "raw_titles": [
         "刘亦菲 咸雪"
       ],
-      "rank": 23,
-      "movie_rank": 15
-    },
-    {
-      "title": "沈腾抱了贾玲一下",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 286568,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E6%8A%B1%E4%BA%86%E8%B4%BE%E7%8E%B2%E4%B8%80%E4%B8%8B"
-      },
-      "raw_titles": [
-        "沈腾抱了贾玲一下"
-      ],
-      "rank": 24,
-      "movie_rank": 16
-    },
-    {
-      "title": "肖战 IF",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 284386,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%20IF"
-      },
-      "raw_titles": [
-        "肖战 IF"
-      ],
-      "rank": 25,
-      "movie_rank": 17
+      "rank": 28,
+      "movie_rank": 21
     },
     {
       "title": "沈腾贾玲好像差辈了",
@@ -943,31 +1065,47 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 283588,
+      "hot_value": 280739,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E5%A5%BD%E5%83%8F%E5%B7%AE%E8%BE%88%E4%BA%86"
       },
       "raw_titles": [
         "沈腾贾玲好像差辈了"
       ],
-      "rank": 26,
-      "movie_rank": 18
+      "rank": 29,
+      "movie_rank": 22
     },
     {
-      "title": "饺子店排队90分钟 跑腿费比饺子贵",
+      "title": "冬至饺子馅大比拼",
       "category": "影视",
       "sources": [
         "百度"
       ],
       "hot_value": 216000,
       "urls": {
-        "百度": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F90%E5%88%86%E9%92%9F+%E8%B7%91%E8%85%BF%E8%B4%B9%E6%AF%94%E9%A5%BA%E5%AD%90%E8%B4%B5&sa=fyb_news"
+        "百度": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E9%A5%BA%E5%AD%90%E9%A6%85%E5%A4%A7%E6%AF%94%E6%8B%BC&sa=fyb_news"
       },
       "raw_titles": [
-        "饺子店排队90分钟 跑腿费比饺子贵"
+        "冬至饺子馅大比拼"
       ],
-      "rank": 28,
-      "movie_rank": 19
+      "rank": 30,
+      "movie_rank": 23
+    },
+    {
+      "title": "肖战 IF",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 203677,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%20IF"
+      },
+      "raw_titles": [
+        "肖战 IF"
+      ],
+      "rank": 31,
+      "movie_rank": 24
     },
     {
       "title": "2026国产烂片大盘点",
@@ -975,15 +1113,63 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 171000,
+      "hot_value": 189000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=2026%E5%9B%BD%E4%BA%A7%E7%83%82%E7%89%87%E5%A4%A7%E7%9B%98%E7%82%B9&sa=fyb_news"
       },
       "raw_titles": [
         "2026国产烂片大盘点"
       ],
-      "rank": 29,
-      "movie_rank": 20
+      "rank": 32,
+      "movie_rank": 25
+    },
+    {
+      "title": "饺子店排队90分钟 跑腿费比饺子贵",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 180000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E9%A5%BA%E5%AD%90%E5%BA%97%E6%8E%92%E9%98%9F90%E5%88%86%E9%92%9F+%E8%B7%91%E8%85%BF%E8%B4%B9%E6%AF%94%E9%A5%BA%E5%AD%90%E8%B4%B5&sa=fyb_news"
+      },
+      "raw_titles": [
+        "饺子店排队90分钟 跑腿费比饺子贵"
+      ],
+      "rank": 33,
+      "movie_rank": 26
+    },
+    {
+      "title": "沈腾抱了贾玲一下",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 162397,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%B2%88%E8%85%BE%E6%8A%B1%E4%BA%86%E8%B4%BE%E7%8E%B2%E4%B8%80%E4%B8%8B"
+      },
+      "raw_titles": [
+        "沈腾抱了贾玲一下"
+      ],
+      "rank": 34,
+      "movie_rank": 27
+    },
+    {
+      "title": "沈腾刚来五分钟就闹笑话了",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 117000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E5%88%9A%E6%9D%A5%E4%BA%94%E5%88%86%E9%92%9F%E5%B0%B1%E9%97%B9%E7%AC%91%E8%AF%9D%E4%BA%86&sa=fyb_news"
+      },
+      "raw_titles": [
+        "沈腾刚来五分钟就闹笑话了"
+      ],
+      "rank": 35,
+      "movie_rank": 28
     },
     {
       "title": "冬至为什么非吃饺子不可",
@@ -991,15 +1177,15 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 153000,
+      "hot_value": 18000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E5%86%AC%E8%87%B3%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9D%9E%E5%90%83%E9%A5%BA%E5%AD%90%E4%B8%8D%E5%8F%AF&sa=fyb_news"
       },
       "raw_titles": [
         "冬至为什么非吃饺子不可"
       ],
-      "rank": 30,
-      "movie_rank": 21
+      "rank": 36,
+      "movie_rank": 29
     }
   ]
 }
