@@ -1,8 +1,8 @@
 {
-  "update_time": "2026-12-30 09:01:02",
-  "total": 31,
-  "sports_count": 11,
-  "movie_count": 21,
+  "update_time": "2026-12-30 10:01:06",
+  "total": 29,
+  "sports_count": 10,
+  "movie_count": 20,
   "all": [
     {
       "title": "浓眉勇士",
@@ -11,7 +11,7 @@
         "微博",
         "抖音"
       ],
-      "hot_value": 13297227,
+      "hot_value": 13260105,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB",
         "抖音": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB"
@@ -23,19 +23,39 @@
       "sports_rank": 1
     },
     {
+      "title": "追梦结束14年勇士生涯",
+      "category": "体育",
+      "sources": [
+        "微博",
+        "抖音",
+        "哔哩哔哩"
+      ],
+      "hot_value": 9077591,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
+        "抖音": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF"
+      },
+      "raw_titles": [
+        "追梦结束14年勇士生涯"
+      ],
+      "rank": 2,
+      "sports_rank": 2
+    },
+    {
       "title": "美顺与长生最快认证爆款剧集",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7700048,
+      "hot_value": 7685479,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E6%9C%80%E5%BF%AB%E8%AE%A4%E8%AF%81%E7%88%86%E6%AC%BE%E5%89%A7%E9%9B%86"
       },
       "raw_titles": [
         "美顺与长生最快认证爆款剧集"
       ],
-      "rank": 2,
+      "rank": 3,
       "movie_rank": 1
     },
     {
@@ -44,14 +64,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7666414,
+      "hot_value": 7636720,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%B8%93%E8%AE%BF%E6%88%90%E5%8A%9F%E8%81%94%E5%90%8D%E5%96%9C%E7%BE%8A%E7%BE%8A%E7%9A%84%E4%BC%9F%E9%BE%99%E8%80%81%E6%9D%BF"
       },
       "raw_titles": [
         "专访成功联名喜羊羊的伟龙老板"
       ],
-      "rank": 3,
+      "rank": 4,
       "movie_rank": 2
     },
     {
@@ -60,14 +80,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7645565,
+      "hot_value": 7633448,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%88%9B%E4%BD%9C%E8%80%85%E5%B9%B4%E4%BC%9A%E5%A4%AA%E6%9C%89%E6%B4%BB%E4%BA%86"
       },
       "raw_titles": [
         "火影创作者年会太有活了"
       ],
-      "rank": 4,
+      "rank": 5,
       "movie_rank": 3
     },
     {
@@ -76,31 +96,31 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7638361,
+      "hot_value": 7631181,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E6%95%85%E4%BA%8B%E7%BA%BF%E8%A7%A3%E6%9E%90"
       },
       "raw_titles": [
         "雪中悍刀行动画故事线解析"
       ],
-      "rank": 5,
+      "rank": 6,
       "movie_rank": 4
     },
     {
-      "title": "追梦结束14年勇士生涯",
+      "title": "勇士奇才交易谁赚谁亏",
       "category": "体育",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 2633640,
+      "hot_value": 1987716,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8B%87%E5%A3%AB%E5%A5%87%E6%89%8D%E4%BA%A4%E6%98%93%E8%B0%81%E8%B5%9A%E8%B0%81%E4%BA%8F"
       },
       "raw_titles": [
-        "追梦结束14年勇士生涯"
+        "勇士奇才交易谁赚谁亏"
       ],
-      "rank": 6,
-      "sports_rank": 2
+      "rank": 7,
+      "sports_rank": 3
     },
     {
       "title": "名记称浓眉哥被交易至勇士",
@@ -108,47 +128,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 748423,
+      "hot_value": 445593,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%90%8D%E8%AE%B0%E7%A7%B0%E6%B5%93%E7%9C%89%E5%93%A5%E8%A2%AB%E4%BA%A4%E6%98%93%E8%87%B3%E5%8B%87%E5%A3%AB"
       },
       "raw_titles": [
         "名记称浓眉哥被交易至勇士"
       ],
-      "rank": 7,
-      "sports_rank": 3
-    },
-    {
-      "title": "格林明年或重返勇士",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 558947,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB"
-      },
-      "raw_titles": [
-        "格林明年或重返勇士"
-      ],
       "rank": 8,
       "sports_rank": 4
-    },
-    {
-      "title": "杜兰特称被交易到黄蜂雄鹿就退役",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 420144,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%9D%9C%E5%85%B0%E7%89%B9%E7%A7%B0%E8%A2%AB%E4%BA%A4%E6%98%93%E5%88%B0%E9%BB%84%E8%9C%82%E9%9B%84%E9%B9%BF%E5%B0%B1%E9%80%80%E5%BD%B9"
-      },
-      "raw_titles": [
-        "杜兰特称被交易到黄蜂雄鹿就退役"
-      ],
-      "rank": 9,
-      "sports_rank": 5
     },
     {
       "title": "曼城0-0埃弗顿",
@@ -156,95 +144,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 386249,
+      "hot_value": 433516,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E5%9F%8E0-0%E5%9F%83%E5%BC%97%E9%A1%BF"
       },
       "raw_titles": [
         "曼城0-0埃弗顿"
       ],
-      "rank": 10,
-      "sports_rank": 6
-    },
-    {
-      "title": "NBA重磅交易！浓眉哥被交易至勇士",
-      "category": "体育",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 369000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=NBA%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%EF%BC%81%E6%B5%93%E7%9C%89%E5%93%A5%E8%A2%AB%E4%BA%A4%E6%98%93%E8%87%B3%E5%8B%87%E5%A3%AB&sa=fyb_news"
-      },
-      "raw_titles": [
-        "NBA重磅交易！浓眉哥被交易至勇士"
-      ],
-      "rank": 11,
-      "sports_rank": 7
-    },
-    {
-      "title": "好多人对李现警校生羡慕嫉妒恨",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 351436,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%A5%BD%E5%A4%9A%E4%BA%BA%E5%AF%B9%E6%9D%8E%E7%8E%B0%E8%AD%A6%E6%A0%A1%E7%94%9F%E7%BE%A1%E6%85%95%E5%AB%89%E5%A6%92%E6%81%A8"
-      },
-      "raw_titles": [
-        "好多人对李现警校生羡慕嫉妒恨"
-      ],
-      "rank": 12,
-      "movie_rank": 5
-    },
-    {
-      "title": "喜羊羊为何没成春晚吉祥物",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 344339,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%88%90%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9"
-      },
-      "raw_titles": [
-        "喜羊羊为何没成春晚吉祥物"
-      ],
-      "rank": 13,
-      "movie_rank": 6
-    },
-    {
-      "title": "终末地联动流浪地球3前瞻预告",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 338360,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B0%E8%81%94%E5%8A%A8%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E5%89%8D%E7%9E%BB%E9%A2%84%E5%91%8A"
-      },
-      "raw_titles": [
-        "终末地联动流浪地球3前瞻预告"
-      ],
-      "rank": 14,
-      "movie_rank": 7
-    },
-    {
-      "title": "用AI制作103分钟鬼灭大结局",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 331371,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C103%E5%88%86%E9%92%9F%E9%AC%BC%E7%81%AD%E5%A4%A7%E7%BB%93%E5%B1%80"
-      },
-      "raw_titles": [
-        "用AI制作103分钟鬼灭大结局"
-      ],
-      "rank": 15,
-      "movie_rank": 8
+      "rank": 9,
+      "sports_rank": 5
     },
     {
       "title": "凯尔特人24胜8负东部第一",
@@ -252,96 +160,31 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 330025,
+      "hot_value": 414544,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA24%E8%83%9C8%E8%B4%9F%E4%B8%9C%E9%83%A8%E7%AC%AC%E4%B8%80"
       },
       "raw_titles": [
         "凯尔特人24胜8负东部第一"
       ],
-      "rank": 16,
-      "sports_rank": 8
+      "rank": 10,
+      "sports_rank": 6
     },
     {
-      "title": "假如沈腾进入复联6",
+      "title": "2027年哪部电影最值得期待",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 315590,
+      "hot_value": 414105,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E8%BF%9B%E5%85%A5%E5%A4%8D%E8%81%946"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=2027%E5%B9%B4%E5%93%AA%E9%83%A8%E7%94%B5%E5%BD%B1%E6%9C%80%E5%80%BC%E5%BE%97%E6%9C%9F%E5%BE%85"
       },
       "raw_titles": [
-        "假如沈腾进入复联6"
+        "2027年哪部电影最值得期待"
       ],
-      "rank": 17,
-      "movie_rank": 9
-    },
-    {
-      "title": "UP主原创志怪动画成仙",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 298954,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99"
-      },
-      "raw_titles": [
-        "UP主原创志怪动画成仙"
-      ],
-      "rank": 18,
-      "movie_rank": 10
-    },
-    {
-      "title": "NBA球星在B站演电影",
-      "category": "综合",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 294255,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E7%90%83%E6%98%9F%E5%9C%A8B%E7%AB%99%E6%BC%94%E7%94%B5%E5%BD%B1"
-      },
-      "raw_titles": [
-        "NBA球星在B站演电影"
-      ],
-      "rank": 19,
-      "sports_rank": 9,
-      "movie_rank": 11
-    },
-    {
-      "title": "NBA如何打击恶意犯规",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 281271,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E5%A6%82%E4%BD%95%E6%89%93%E5%87%BB%E6%81%B6%E6%84%8F%E7%8A%AF%E8%A7%84"
-      },
-      "raw_titles": [
-        "NBA如何打击恶意犯规"
-      ],
-      "rank": 20,
-      "sports_rank": 10
-    },
-    {
-      "title": "刘德华演唱会半个港圈都来了",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 234000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8D%8A%E4%B8%AA%E6%B8%AF%E5%9C%88%E9%83%BD%E6%9D%A5%E4%BA%86&sa=fyb_news"
-      },
-      "raw_titles": [
-        "刘德华演唱会半个港圈都来了"
-      ],
-      "rank": 21,
-      "movie_rank": 12
+      "rank": 11,
+      "movie_rank": 5
     },
     {
       "title": "原神冰之女皇动画MV",
@@ -349,63 +192,31 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 229223,
+      "hot_value": 414102,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E5%8A%A8%E7%94%BBMV"
       },
       "raw_titles": [
         "原神冰之女皇动画MV"
       ],
-      "rank": 22,
-      "movie_rank": 13
+      "rank": 12,
+      "movie_rank": 6
     },
     {
-      "title": "剧版哈利波特有哪些隐藏细节",
+      "title": "UP主原创志怪动画成仙",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 228980,
+      "hot_value": 414090,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E6%9C%89%E5%93%AA%E4%BA%9B%E9%9A%90%E8%97%8F%E7%BB%86%E8%8A%82"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99"
       },
       "raw_titles": [
-        "剧版哈利波特有哪些隐藏细节"
+        "UP主原创志怪动画成仙"
       ],
-      "rank": 23,
-      "movie_rank": 14
-    },
-    {
-      "title": "奇才还在寻求交易波尔津吉斯",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 211346,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%A5%87%E6%89%8D%E8%BF%98%E5%9C%A8%E5%AF%BB%E6%B1%82%E4%BA%A4%E6%98%93%E6%B3%A2%E5%B0%94%E6%B4%A5%E5%90%89%E6%96%AF"
-      },
-      "raw_titles": [
-        "奇才还在寻求交易波尔津吉斯"
-      ],
-      "rank": 24,
-      "sports_rank": 11
-    },
-    {
-      "title": "张凌赫跨年舞台唱玻璃",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 188076,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%94%B1%E7%8E%BB%E7%92%83"
-      },
-      "raw_titles": [
-        "张凌赫跨年舞台唱玻璃"
-      ],
-      "rank": 25,
-      "movie_rank": 15
+      "rank": 13,
+      "movie_rank": 7
     },
     {
       "title": "童年国漫高燃混剪",
@@ -413,15 +224,128 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 187825,
+      "hot_value": 383912,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%AB%A5%E5%B9%B4%E5%9B%BD%E6%BC%AB%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA"
       },
       "raw_titles": [
         "童年国漫高燃混剪"
       ],
-      "rank": 26,
-      "movie_rank": 16
+      "rank": 14,
+      "movie_rank": 8
+    },
+    {
+      "title": "用AI制作103分钟鬼灭大结局",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 379415,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C103%E5%88%86%E9%92%9F%E9%AC%BC%E7%81%AD%E5%A4%A7%E7%BB%93%E5%B1%80"
+      },
+      "raw_titles": [
+        "用AI制作103分钟鬼灭大结局"
+      ],
+      "rank": 15,
+      "movie_rank": 9
+    },
+    {
+      "title": "终末地联动流浪地球3前瞻预告",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 347268,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B0%E8%81%94%E5%8A%A8%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E5%89%8D%E7%9E%BB%E9%A2%84%E5%91%8A"
+      },
+      "raw_titles": [
+        "终末地联动流浪地球3前瞻预告"
+      ],
+      "rank": 16,
+      "movie_rank": 10
+    },
+    {
+      "title": "喜羊羊为何没成春晚吉祥物",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 342810,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%88%90%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9"
+      },
+      "raw_titles": [
+        "喜羊羊为何没成春晚吉祥物"
+      ],
+      "rank": 17,
+      "movie_rank": 11
+    },
+    {
+      "title": "剧版哈利波特有哪些隐藏细节",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 336862,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E6%9C%89%E5%93%AA%E4%BA%9B%E9%9A%90%E8%97%8F%E7%BB%86%E8%8A%82"
+      },
+      "raw_titles": [
+        "剧版哈利波特有哪些隐藏细节"
+      ],
+      "rank": 18,
+      "movie_rank": 12
+    },
+    {
+      "title": "假如沈腾进入复联6",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 325716,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E8%BF%9B%E5%85%A5%E5%A4%8D%E8%81%946"
+      },
+      "raw_titles": [
+        "假如沈腾进入复联6"
+      ],
+      "rank": 19,
+      "movie_rank": 13
+    },
+    {
+      "title": "NBA重磅交易！浓眉哥被交易至勇士",
+      "category": "体育",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 324000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=NBA%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%EF%BC%81%E6%B5%93%E7%9C%89%E5%93%A5%E8%A2%AB%E4%BA%A4%E6%98%93%E8%87%B3%E5%8B%87%E5%A3%AB&sa=fyb_news"
+      },
+      "raw_titles": [
+        "NBA重磅交易！浓眉哥被交易至勇士"
+      ],
+      "rank": 20,
+      "sports_rank": 7
+    },
+    {
+      "title": "NBA球星在B站演电影",
+      "category": "综合",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 316844,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E7%90%83%E6%98%9F%E5%9C%A8B%E7%AB%99%E6%BC%94%E7%94%B5%E5%BD%B1"
+      },
+      "raw_titles": [
+        "NBA球星在B站演电影"
+      ],
+      "rank": 21,
+      "sports_rank": 8,
+      "movie_rank": 14
     },
     {
       "title": "熊出没我们定档大年初一",
@@ -429,79 +353,127 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 174355,
+      "hot_value": 257259,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%86%8A%E5%87%BA%E6%B2%A1%E6%88%91%E4%BB%AC%E5%AE%9A%E6%A1%A3%E5%A4%A7%E5%B9%B4%E5%88%9D%E4%B8%80"
       },
       "raw_titles": [
         "熊出没我们定档大年初一"
       ],
-      "rank": 27,
-      "movie_rank": 17
+      "rank": 22,
+      "movie_rank": 15
     },
     {
-      "title": "UP主自制影版哈利波特续集",
-      "category": "影视",
+      "title": "NBA如何打击恶意犯规",
+      "category": "体育",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 167789,
+      "hot_value": 255544,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%87%AA%E5%88%B6%E5%BD%B1%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E7%BB%AD%E9%9B%86"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E5%A6%82%E4%BD%95%E6%89%93%E5%87%BB%E6%81%B6%E6%84%8F%E7%8A%AF%E8%A7%84"
       },
       "raw_titles": [
-        "UP主自制影版哈利波特续集"
+        "NBA如何打击恶意犯规"
       ],
-      "rank": 28,
+      "rank": 23,
+      "sports_rank": 9
+    },
+    {
+      "title": "刘德华演唱会半个港圈都来了",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 252000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8D%8A%E4%B8%AA%E6%B8%AF%E5%9C%88%E9%83%BD%E6%9D%A5%E4%BA%86&sa=fyb_news"
+      },
+      "raw_titles": [
+        "刘德华演唱会半个港圈都来了"
+      ],
+      "rank": 24,
+      "movie_rank": 16
+    },
+    {
+      "title": "张凌赫跨年舞台唱玻璃",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 227064,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%94%B1%E7%8E%BB%E7%92%83"
+      },
+      "raw_titles": [
+        "张凌赫跨年舞台唱玻璃"
+      ],
+      "rank": 25,
+      "movie_rank": 17
+    },
+    {
+      "title": "肖战迪丽热巴王一博年度红毯前三",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 210367,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E7%8E%8B%E4%B8%80%E5%8D%9A%E5%B9%B4%E5%BA%A6%E7%BA%A2%E6%AF%AF%E5%89%8D%E4%B8%89"
+      },
+      "raw_titles": [
+        "肖战迪丽热巴王一博年度红毯前三"
+      ],
+      "rank": 26,
       "movie_rank": 18
     },
     {
-      "title": "周深四个月把橘猫养成橘猪",
+      "title": "格林明年或重返勇士",
+      "category": "体育",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 180924,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB"
+      },
+      "raw_titles": [
+        "格林明年或重返勇士"
+      ],
+      "rank": 27,
+      "sports_rank": 10
+    },
+    {
+      "title": "好多人对李现警校生羡慕嫉妒恨",
       "category": "影视",
       "sources": [
         "微博"
       ],
-      "hot_value": 163284,
+      "hot_value": 170092,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%B7%B1%E5%9B%9B%E4%B8%AA%E6%9C%88%E6%8A%8A%E6%A9%98%E7%8C%AB%E5%85%BB%E6%88%90%E6%A9%98%E7%8C%AA"
+        "微博": "https://s.weibo.com/weibo?q=%E5%A5%BD%E5%A4%9A%E4%BA%BA%E5%AF%B9%E6%9D%8E%E7%8E%B0%E8%AD%A6%E6%A0%A1%E7%94%9F%E7%BE%A1%E6%85%95%E5%AB%89%E5%A6%92%E6%81%A8"
       },
       "raw_titles": [
-        "周深四个月把橘猫养成橘猪"
+        "好多人对李现警校生羡慕嫉妒恨"
       ],
-      "rank": 29,
+      "rank": 28,
       "movie_rank": 19
     },
     {
-      "title": "张凌赫第一考虑的永远是粉丝",
+      "title": "赵露思爆款耳机品控引争议",
       "category": "影视",
       "sources": [
-        "微博"
+        "百度"
       ],
-      "hot_value": 115374,
+      "hot_value": 36000,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%AC%AC%E4%B8%80%E8%80%83%E8%99%91%E7%9A%84%E6%B0%B8%E8%BF%9C%E6%98%AF%E7%B2%89%E4%B8%9D"
+        "百度": "https://m.baidu.com/s?word=%E8%B5%B5%E9%9C%B2%E6%80%9D%E7%88%86%E6%AC%BE%E8%80%B3%E6%9C%BA%E5%93%81%E6%8E%A7%E5%BC%95%E4%BA%89%E8%AE%AE&sa=fyb_news"
       },
       "raw_titles": [
-        "张凌赫第一考虑的永远是粉丝"
+        "赵露思爆款耳机品控引争议"
       ],
-      "rank": 30,
+      "rank": 29,
       "movie_rank": 20
-    },
-    {
-      "title": "周杰伦单曲摇滚圣徒上线",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 106340,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%8D%95%E6%9B%B2%E6%91%87%E6%BB%9A%E5%9C%A3%E5%BE%92%E4%B8%8A%E7%BA%BF"
-      },
-      "raw_titles": [
-        "周杰伦单曲摇滚圣徒上线"
-      ],
-      "rank": 31,
-      "movie_rank": 21
     }
   ],
   "sports": [
@@ -512,7 +484,7 @@
         "微博",
         "抖音"
       ],
-      "hot_value": 13297227,
+      "hot_value": 13260105,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E6%B5%93%E7%9C%89%E5%8B%87%E5%A3%AB",
         "抖音": "https://www.douyin.com/search/%E6%B5%93%E7%9C%89%E5%8A%A0%E7%9B%9F%E5%8B%87%E5%A3%AB"
@@ -527,17 +499,37 @@
       "title": "追梦结束14年勇士生涯",
       "category": "体育",
       "sources": [
+        "微博",
+        "抖音",
         "哔哩哔哩"
       ],
-      "hot_value": 2633640,
+      "hot_value": 9077591,
       "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
+        "抖音": "https://www.douyin.com/search/%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF",
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E8%BF%BD%E6%A2%A6%E7%BB%93%E6%9D%9F14%E5%B9%B4%E5%8B%87%E5%A3%AB%E7%94%9F%E6%B6%AF"
       },
       "raw_titles": [
         "追梦结束14年勇士生涯"
       ],
-      "rank": 6,
+      "rank": 2,
       "sports_rank": 2
+    },
+    {
+      "title": "勇士奇才交易谁赚谁亏",
+      "category": "体育",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 1987716,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8B%87%E5%A3%AB%E5%A5%87%E6%89%8D%E4%BA%A4%E6%98%93%E8%B0%81%E8%B5%9A%E8%B0%81%E4%BA%8F"
+      },
+      "raw_titles": [
+        "勇士奇才交易谁赚谁亏"
+      ],
+      "rank": 7,
+      "sports_rank": 3
     },
     {
       "title": "名记称浓眉哥被交易至勇士",
@@ -545,47 +537,15 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 748423,
+      "hot_value": 445593,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%90%8D%E8%AE%B0%E7%A7%B0%E6%B5%93%E7%9C%89%E5%93%A5%E8%A2%AB%E4%BA%A4%E6%98%93%E8%87%B3%E5%8B%87%E5%A3%AB"
       },
       "raw_titles": [
         "名记称浓眉哥被交易至勇士"
       ],
-      "rank": 7,
-      "sports_rank": 3
-    },
-    {
-      "title": "格林明年或重返勇士",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 558947,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB"
-      },
-      "raw_titles": [
-        "格林明年或重返勇士"
-      ],
       "rank": 8,
       "sports_rank": 4
-    },
-    {
-      "title": "杜兰特称被交易到黄蜂雄鹿就退役",
-      "category": "体育",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 420144,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%9D%9C%E5%85%B0%E7%89%B9%E7%A7%B0%E8%A2%AB%E4%BA%A4%E6%98%93%E5%88%B0%E9%BB%84%E8%9C%82%E9%9B%84%E9%B9%BF%E5%B0%B1%E9%80%80%E5%BD%B9"
-      },
-      "raw_titles": [
-        "杜兰特称被交易到黄蜂雄鹿就退役"
-      ],
-      "rank": 9,
-      "sports_rank": 5
     },
     {
       "title": "曼城0-0埃弗顿",
@@ -593,12 +553,28 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 386249,
+      "hot_value": 433516,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E6%9B%BC%E5%9F%8E0-0%E5%9F%83%E5%BC%97%E9%A1%BF"
       },
       "raw_titles": [
         "曼城0-0埃弗顿"
+      ],
+      "rank": 9,
+      "sports_rank": 5
+    },
+    {
+      "title": "凯尔特人24胜8负东部第一",
+      "category": "体育",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 414544,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA24%E8%83%9C8%E8%B4%9F%E4%B8%9C%E9%83%A8%E7%AC%AC%E4%B8%80"
+      },
+      "raw_titles": [
+        "凯尔特人24胜8负东部第一"
       ],
       "rank": 10,
       "sports_rank": 6
@@ -609,31 +585,15 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 369000,
+      "hot_value": 324000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=NBA%E9%87%8D%E7%A3%85%E4%BA%A4%E6%98%93%EF%BC%81%E6%B5%93%E7%9C%89%E5%93%A5%E8%A2%AB%E4%BA%A4%E6%98%93%E8%87%B3%E5%8B%87%E5%A3%AB&sa=fyb_news"
       },
       "raw_titles": [
         "NBA重磅交易！浓眉哥被交易至勇士"
       ],
-      "rank": 11,
+      "rank": 20,
       "sports_rank": 7
-    },
-    {
-      "title": "凯尔特人24胜8负东部第一",
-      "category": "体育",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 330025,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%87%AF%E5%B0%94%E7%89%B9%E4%BA%BA24%E8%83%9C8%E8%B4%9F%E4%B8%9C%E9%83%A8%E7%AC%AC%E4%B8%80"
-      },
-      "raw_titles": [
-        "凯尔特人24胜8负东部第一"
-      ],
-      "rank": 16,
-      "sports_rank": 8
     },
     {
       "title": "NBA球星在B站演电影",
@@ -641,16 +601,16 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 294255,
+      "hot_value": 316844,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E7%90%83%E6%98%9F%E5%9C%A8B%E7%AB%99%E6%BC%94%E7%94%B5%E5%BD%B1"
       },
       "raw_titles": [
         "NBA球星在B站演电影"
       ],
-      "rank": 19,
-      "sports_rank": 9,
-      "movie_rank": 11
+      "rank": 21,
+      "sports_rank": 8,
+      "movie_rank": 14
     },
     {
       "title": "NBA如何打击恶意犯规",
@@ -658,31 +618,31 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 281271,
+      "hot_value": 255544,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E5%A6%82%E4%BD%95%E6%89%93%E5%87%BB%E6%81%B6%E6%84%8F%E7%8A%AF%E8%A7%84"
       },
       "raw_titles": [
         "NBA如何打击恶意犯规"
       ],
-      "rank": 20,
-      "sports_rank": 10
+      "rank": 23,
+      "sports_rank": 9
     },
     {
-      "title": "奇才还在寻求交易波尔津吉斯",
+      "title": "格林明年或重返勇士",
       "category": "体育",
       "sources": [
         "微博"
       ],
-      "hot_value": 211346,
+      "hot_value": 180924,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%A5%87%E6%89%8D%E8%BF%98%E5%9C%A8%E5%AF%BB%E6%B1%82%E4%BA%A4%E6%98%93%E6%B3%A2%E5%B0%94%E6%B4%A5%E5%90%89%E6%96%AF"
+        "微博": "https://s.weibo.com/weibo?q=%E6%A0%BC%E6%9E%97%E6%98%8E%E5%B9%B4%E6%88%96%E9%87%8D%E8%BF%94%E5%8B%87%E5%A3%AB"
       },
       "raw_titles": [
-        "奇才还在寻求交易波尔津吉斯"
+        "格林明年或重返勇士"
       ],
-      "rank": 24,
-      "sports_rank": 11
+      "rank": 27,
+      "sports_rank": 10
     }
   ],
   "movies": [
@@ -692,14 +652,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7700048,
+      "hot_value": 7685479,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E6%9C%80%E5%BF%AB%E8%AE%A4%E8%AF%81%E7%88%86%E6%AC%BE%E5%89%A7%E9%9B%86"
       },
       "raw_titles": [
         "美顺与长生最快认证爆款剧集"
       ],
-      "rank": 2,
+      "rank": 3,
       "movie_rank": 1
     },
     {
@@ -708,14 +668,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7666414,
+      "hot_value": 7636720,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E4%B8%93%E8%AE%BF%E6%88%90%E5%8A%9F%E8%81%94%E5%90%8D%E5%96%9C%E7%BE%8A%E7%BE%8A%E7%9A%84%E4%BC%9F%E9%BE%99%E8%80%81%E6%9D%BF"
       },
       "raw_titles": [
         "专访成功联名喜羊羊的伟龙老板"
       ],
-      "rank": 3,
+      "rank": 4,
       "movie_rank": 2
     },
     {
@@ -724,14 +684,14 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7645565,
+      "hot_value": 7633448,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E7%81%AB%E5%BD%B1%E5%88%9B%E4%BD%9C%E8%80%85%E5%B9%B4%E4%BC%9A%E5%A4%AA%E6%9C%89%E6%B4%BB%E4%BA%86"
       },
       "raw_titles": [
         "火影创作者年会太有活了"
       ],
-      "rank": 4,
+      "rank": 5,
       "movie_rank": 3
     },
     {
@@ -740,144 +700,31 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7638361,
+      "hot_value": 7631181,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E5%8A%A8%E7%94%BB%E6%95%85%E4%BA%8B%E7%BA%BF%E8%A7%A3%E6%9E%90"
       },
       "raw_titles": [
         "雪中悍刀行动画故事线解析"
       ],
-      "rank": 5,
+      "rank": 6,
       "movie_rank": 4
     },
     {
-      "title": "好多人对李现警校生羡慕嫉妒恨",
+      "title": "2027年哪部电影最值得期待",
       "category": "影视",
       "sources": [
-        "微博"
+        "哔哩哔哩"
       ],
-      "hot_value": 351436,
+      "hot_value": 414105,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%A5%BD%E5%A4%9A%E4%BA%BA%E5%AF%B9%E6%9D%8E%E7%8E%B0%E8%AD%A6%E6%A0%A1%E7%94%9F%E7%BE%A1%E6%85%95%E5%AB%89%E5%A6%92%E6%81%A8"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=2027%E5%B9%B4%E5%93%AA%E9%83%A8%E7%94%B5%E5%BD%B1%E6%9C%80%E5%80%BC%E5%BE%97%E6%9C%9F%E5%BE%85"
       },
       "raw_titles": [
-        "好多人对李现警校生羡慕嫉妒恨"
+        "2027年哪部电影最值得期待"
       ],
-      "rank": 12,
+      "rank": 11,
       "movie_rank": 5
-    },
-    {
-      "title": "喜羊羊为何没成春晚吉祥物",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 344339,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%88%90%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9"
-      },
-      "raw_titles": [
-        "喜羊羊为何没成春晚吉祥物"
-      ],
-      "rank": 13,
-      "movie_rank": 6
-    },
-    {
-      "title": "终末地联动流浪地球3前瞻预告",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 338360,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B0%E8%81%94%E5%8A%A8%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E5%89%8D%E7%9E%BB%E9%A2%84%E5%91%8A"
-      },
-      "raw_titles": [
-        "终末地联动流浪地球3前瞻预告"
-      ],
-      "rank": 14,
-      "movie_rank": 7
-    },
-    {
-      "title": "用AI制作103分钟鬼灭大结局",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 331371,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C103%E5%88%86%E9%92%9F%E9%AC%BC%E7%81%AD%E5%A4%A7%E7%BB%93%E5%B1%80"
-      },
-      "raw_titles": [
-        "用AI制作103分钟鬼灭大结局"
-      ],
-      "rank": 15,
-      "movie_rank": 8
-    },
-    {
-      "title": "假如沈腾进入复联6",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 315590,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E8%BF%9B%E5%85%A5%E5%A4%8D%E8%81%946"
-      },
-      "raw_titles": [
-        "假如沈腾进入复联6"
-      ],
-      "rank": 17,
-      "movie_rank": 9
-    },
-    {
-      "title": "UP主原创志怪动画成仙",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 298954,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99"
-      },
-      "raw_titles": [
-        "UP主原创志怪动画成仙"
-      ],
-      "rank": 18,
-      "movie_rank": 10
-    },
-    {
-      "title": "NBA球星在B站演电影",
-      "category": "综合",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 294255,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E7%90%83%E6%98%9F%E5%9C%A8B%E7%AB%99%E6%BC%94%E7%94%B5%E5%BD%B1"
-      },
-      "raw_titles": [
-        "NBA球星在B站演电影"
-      ],
-      "rank": 19,
-      "sports_rank": 9,
-      "movie_rank": 11
-    },
-    {
-      "title": "刘德华演唱会半个港圈都来了",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 234000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8D%8A%E4%B8%AA%E6%B8%AF%E5%9C%88%E9%83%BD%E6%9D%A5%E4%BA%86&sa=fyb_news"
-      },
-      "raw_titles": [
-        "刘德华演唱会半个港圈都来了"
-      ],
-      "rank": 21,
-      "movie_rank": 12
     },
     {
       "title": "原神冰之女皇动画MV",
@@ -885,47 +732,31 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 229223,
+      "hot_value": 414102,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%86%B0%E4%B9%8B%E5%A5%B3%E7%9A%87%E5%8A%A8%E7%94%BBMV"
       },
       "raw_titles": [
         "原神冰之女皇动画MV"
       ],
-      "rank": 22,
-      "movie_rank": 13
+      "rank": 12,
+      "movie_rank": 6
     },
     {
-      "title": "剧版哈利波特有哪些隐藏细节",
+      "title": "UP主原创志怪动画成仙",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 228980,
+      "hot_value": 414090,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E6%9C%89%E5%93%AA%E4%BA%9B%E9%9A%90%E8%97%8F%E7%BB%86%E8%8A%82"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E5%8E%9F%E5%88%9B%E5%BF%97%E6%80%AA%E5%8A%A8%E7%94%BB%E6%88%90%E4%BB%99"
       },
       "raw_titles": [
-        "剧版哈利波特有哪些隐藏细节"
+        "UP主原创志怪动画成仙"
       ],
-      "rank": 23,
-      "movie_rank": 14
-    },
-    {
-      "title": "张凌赫跨年舞台唱玻璃",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 188076,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%94%B1%E7%8E%BB%E7%92%83"
-      },
-      "raw_titles": [
-        "张凌赫跨年舞台唱玻璃"
-      ],
-      "rank": 25,
-      "movie_rank": 15
+      "rank": 13,
+      "movie_rank": 7
     },
     {
       "title": "童年国漫高燃混剪",
@@ -933,15 +764,112 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 187825,
+      "hot_value": 383912,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%AB%A5%E5%B9%B4%E5%9B%BD%E6%BC%AB%E9%AB%98%E7%87%83%E6%B7%B7%E5%89%AA"
       },
       "raw_titles": [
         "童年国漫高燃混剪"
       ],
-      "rank": 26,
-      "movie_rank": 16
+      "rank": 14,
+      "movie_rank": 8
+    },
+    {
+      "title": "用AI制作103分钟鬼灭大结局",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 379415,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%94%A8AI%E5%88%B6%E4%BD%9C103%E5%88%86%E9%92%9F%E9%AC%BC%E7%81%AD%E5%A4%A7%E7%BB%93%E5%B1%80"
+      },
+      "raw_titles": [
+        "用AI制作103分钟鬼灭大结局"
+      ],
+      "rank": 15,
+      "movie_rank": 9
+    },
+    {
+      "title": "终末地联动流浪地球3前瞻预告",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 347268,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9C%AB%E5%9C%B0%E8%81%94%E5%8A%A8%E6%B5%81%E6%B5%AA%E5%9C%B0%E7%90%833%E5%89%8D%E7%9E%BB%E9%A2%84%E5%91%8A"
+      },
+      "raw_titles": [
+        "终末地联动流浪地球3前瞻预告"
+      ],
+      "rank": 16,
+      "movie_rank": 10
+    },
+    {
+      "title": "喜羊羊为何没成春晚吉祥物",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 342810,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%96%9C%E7%BE%8A%E7%BE%8A%E4%B8%BA%E4%BD%95%E6%B2%A1%E6%88%90%E6%98%A5%E6%99%9A%E5%90%89%E7%A5%A5%E7%89%A9"
+      },
+      "raw_titles": [
+        "喜羊羊为何没成春晚吉祥物"
+      ],
+      "rank": 17,
+      "movie_rank": 11
+    },
+    {
+      "title": "剧版哈利波特有哪些隐藏细节",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 336862,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%89%A7%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E6%9C%89%E5%93%AA%E4%BA%9B%E9%9A%90%E8%97%8F%E7%BB%86%E8%8A%82"
+      },
+      "raw_titles": [
+        "剧版哈利波特有哪些隐藏细节"
+      ],
+      "rank": 18,
+      "movie_rank": 12
+    },
+    {
+      "title": "假如沈腾进入复联6",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 325716,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E6%B2%88%E8%85%BE%E8%BF%9B%E5%85%A5%E5%A4%8D%E8%81%946"
+      },
+      "raw_titles": [
+        "假如沈腾进入复联6"
+      ],
+      "rank": 19,
+      "movie_rank": 13
+    },
+    {
+      "title": "NBA球星在B站演电影",
+      "category": "综合",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 316844,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=NBA%E7%90%83%E6%98%9F%E5%9C%A8B%E7%AB%99%E6%BC%94%E7%94%B5%E5%BD%B1"
+      },
+      "raw_titles": [
+        "NBA球星在B站演电影"
+      ],
+      "rank": 21,
+      "sports_rank": 8,
+      "movie_rank": 14
     },
     {
       "title": "熊出没我们定档大年初一",
@@ -949,79 +877,95 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 174355,
+      "hot_value": 257259,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%86%8A%E5%87%BA%E6%B2%A1%E6%88%91%E4%BB%AC%E5%AE%9A%E6%A1%A3%E5%A4%A7%E5%B9%B4%E5%88%9D%E4%B8%80"
       },
       "raw_titles": [
         "熊出没我们定档大年初一"
       ],
-      "rank": 27,
+      "rank": 22,
+      "movie_rank": 15
+    },
+    {
+      "title": "刘德华演唱会半个港圈都来了",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 252000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8D%8A%E4%B8%AA%E6%B8%AF%E5%9C%88%E9%83%BD%E6%9D%A5%E4%BA%86&sa=fyb_news"
+      },
+      "raw_titles": [
+        "刘德华演唱会半个港圈都来了"
+      ],
+      "rank": 24,
+      "movie_rank": 16
+    },
+    {
+      "title": "张凌赫跨年舞台唱玻璃",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 227064,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0%E5%94%B1%E7%8E%BB%E7%92%83"
+      },
+      "raw_titles": [
+        "张凌赫跨年舞台唱玻璃"
+      ],
+      "rank": 25,
       "movie_rank": 17
     },
     {
-      "title": "UP主自制影版哈利波特续集",
+      "title": "肖战迪丽热巴王一博年度红毯前三",
       "category": "影视",
       "sources": [
-        "哔哩哔哩"
+        "微博"
       ],
-      "hot_value": 167789,
+      "hot_value": 210367,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=UP%E4%B8%BB%E8%87%AA%E5%88%B6%E5%BD%B1%E7%89%88%E5%93%88%E5%88%A9%E6%B3%A2%E7%89%B9%E7%BB%AD%E9%9B%86"
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B4%E7%8E%8B%E4%B8%80%E5%8D%9A%E5%B9%B4%E5%BA%A6%E7%BA%A2%E6%AF%AF%E5%89%8D%E4%B8%89"
       },
       "raw_titles": [
-        "UP主自制影版哈利波特续集"
+        "肖战迪丽热巴王一博年度红毯前三"
       ],
-      "rank": 28,
+      "rank": 26,
       "movie_rank": 18
     },
     {
-      "title": "周深四个月把橘猫养成橘猪",
+      "title": "好多人对李现警校生羡慕嫉妒恨",
       "category": "影视",
       "sources": [
         "微博"
       ],
-      "hot_value": 163284,
+      "hot_value": 170092,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%B7%B1%E5%9B%9B%E4%B8%AA%E6%9C%88%E6%8A%8A%E6%A9%98%E7%8C%AB%E5%85%BB%E6%88%90%E6%A9%98%E7%8C%AA"
+        "微博": "https://s.weibo.com/weibo?q=%E5%A5%BD%E5%A4%9A%E4%BA%BA%E5%AF%B9%E6%9D%8E%E7%8E%B0%E8%AD%A6%E6%A0%A1%E7%94%9F%E7%BE%A1%E6%85%95%E5%AB%89%E5%A6%92%E6%81%A8"
       },
       "raw_titles": [
-        "周深四个月把橘猫养成橘猪"
+        "好多人对李现警校生羡慕嫉妒恨"
       ],
-      "rank": 29,
+      "rank": 28,
       "movie_rank": 19
     },
     {
-      "title": "张凌赫第一考虑的永远是粉丝",
+      "title": "赵露思爆款耳机品控引争议",
       "category": "影视",
       "sources": [
-        "微博"
+        "百度"
       ],
-      "hot_value": 115374,
+      "hot_value": 36000,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E7%AC%AC%E4%B8%80%E8%80%83%E8%99%91%E7%9A%84%E6%B0%B8%E8%BF%9C%E6%98%AF%E7%B2%89%E4%B8%9D"
+        "百度": "https://m.baidu.com/s?word=%E8%B5%B5%E9%9C%B2%E6%80%9D%E7%88%86%E6%AC%BE%E8%80%B3%E6%9C%BA%E5%93%81%E6%8E%A7%E5%BC%95%E4%BA%89%E8%AE%AE&sa=fyb_news"
       },
       "raw_titles": [
-        "张凌赫第一考虑的永远是粉丝"
+        "赵露思爆款耳机品控引争议"
       ],
-      "rank": 30,
+      "rank": 29,
       "movie_rank": 20
-    },
-    {
-      "title": "周杰伦单曲摇滚圣徒上线",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 106340,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%8D%95%E6%9B%B2%E6%91%87%E6%BB%9A%E5%9C%A3%E5%BE%92%E4%B8%8A%E7%BA%BF"
-      },
-      "raw_titles": [
-        "周杰伦单曲摇滚圣徒上线"
-      ],
-      "rank": 31,
-      "movie_rank": 21
     }
   ]
 }
