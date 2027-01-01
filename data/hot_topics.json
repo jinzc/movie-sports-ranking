@@ -1,56 +1,72 @@
 {
-  "update_time": "2027-01-01 07:01:03",
-  "total": 31,
-  "sports_count": 1,
-  "movie_count": 30,
+  "update_time": "2027-01-01 08:01:02",
+  "total": 27,
+  "sports_count": 3,
+  "movie_count": 24,
   "all": [
+    {
+      "title": "CBA新年大战广东大胜辽宁",
+      "category": "体育",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 8107487,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/CBA%E6%96%B0%E5%B9%B4%E5%A4%A7%E6%88%98%E5%B9%BF%E4%B8%9C%E5%A4%A7%E8%83%9C%E8%BE%BD%E5%AE%81"
+      },
+      "raw_titles": [
+        "CBA新年大战广东大胜辽宁"
+      ],
+      "rank": 1,
+      "sports_rank": 1
+    },
+    {
+      "title": "张杰一举拿下两项吉尼斯纪录",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7734528,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E4%B8%80%E4%B8%BE%E6%8B%BF%E4%B8%8B%E4%B8%A4%E9%A1%B9%E5%90%89%E5%B0%BC%E6%96%AF%E7%BA%AA%E5%BD%95"
+      },
+      "raw_titles": [
+        "张杰一举拿下两项吉尼斯纪录"
+      ],
+      "rank": 2,
+      "movie_rank": 1
+    },
     {
       "title": "雪中悍刀行第六集夯爆了",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7692637,
+      "hot_value": 7721698,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E7%AC%AC%E5%85%AD%E9%9B%86%E5%A4%AF%E7%88%86%E4%BA%86"
       },
       "raw_titles": [
         "雪中悍刀行第六集夯爆了"
       ],
-      "rank": 1,
-      "movie_rank": 1
-    },
-    {
-      "title": "杨紫东方跨年一会见",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 7679213,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E6%9D%A8%E7%B4%AB%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E4%B8%80%E4%BC%9A%E8%A7%81"
-      },
-      "raw_titles": [
-        "杨紫东方跨年一会见"
-      ],
-      "rank": 2,
+      "rank": 3,
       "movie_rank": 2
     },
     {
-      "title": "抖音纪录片携手上海民警聚焦电诈",
-      "category": "影视",
+      "title": "丁俊晖回顾2026",
+      "category": "体育",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7659957,
+      "hot_value": 7702206,
       "urls": {
-        "抖音": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%BA%AA%E5%BD%95%E7%89%87%E6%90%BA%E6%89%8B%E4%B8%8A%E6%B5%B7%E6%B0%91%E8%AD%A6%E8%81%9A%E7%84%A6%E7%94%B5%E8%AF%88"
+        "抖音": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%9B%9E%E9%A1%BE2026"
       },
       "raw_titles": [
-        "抖音纪录片携手上海民警聚焦电诈"
+        "丁俊晖回顾2026"
       ],
-      "rank": 3,
-      "movie_rank": 3
+      "rank": 4,
+      "sports_rank": 2
     },
     {
       "title": "完美世界帝关之战特别篇开播",
@@ -58,15 +74,15 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7650935,
+      "hot_value": 7668679,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%AE%8C%E7%BE%8E%E4%B8%96%E7%95%8C%E5%B8%9D%E5%85%B3%E4%B9%8B%E6%88%98%E7%89%B9%E5%88%AB%E7%AF%87%E5%BC%80%E6%92%AD"
       },
       "raw_titles": [
         "完美世界帝关之战特别篇开播"
       ],
-      "rank": 4,
-      "movie_rank": 4
+      "rank": 5,
+      "movie_rank": 3
     },
     {
       "title": "年度国漫混剪",
@@ -74,15 +90,79 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7645660,
+      "hot_value": 7652314,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%B9%B4%E5%BA%A6%E5%9B%BD%E6%BC%AB%E6%B7%B7%E5%89%AA"
       },
       "raw_titles": [
         "年度国漫混剪"
       ],
-      "rank": 5,
+      "rank": 6,
+      "movie_rank": 4
+    },
+    {
+      "title": "肖战让镜头",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 433690,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%AE%A9%E9%95%9C%E5%A4%B4"
+      },
+      "raw_titles": [
+        "肖战让镜头"
+      ],
+      "rank": 7,
       "movie_rank": 5
+    },
+    {
+      "title": "AI动画末日丧尸拍卖行",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 427871,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C"
+      },
+      "raw_titles": [
+        "AI动画末日丧尸拍卖行"
+      ],
+      "rank": 8,
+      "movie_rank": 6
+    },
+    {
+      "title": "张凌赫摘面纱已经成神了",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 423612,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86"
+      },
+      "raw_titles": [
+        "张凌赫摘面纱已经成神了"
+      ],
+      "rank": 9,
+      "movie_rank": 7
+    },
+    {
+      "title": "肖战陈伟霆于适站一起",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 412281,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E9%99%88%E4%BC%9F%E9%9C%86%E4%BA%8E%E9%80%82%E7%AB%99%E4%B8%80%E8%B5%B7"
+      },
+      "raw_titles": [
+        "肖战陈伟霆于适站一起"
+      ],
+      "rank": 10,
+      "movie_rank": 8
     },
     {
       "title": "湖南跨晚封神舞台来了",
@@ -97,120 +177,8 @@
       "raw_titles": [
         "湖南跨晚封神舞台来了"
       ],
-      "rank": 6,
-      "movie_rank": 6
-    },
-    {
-      "title": "AI动画末日丧尸拍卖行",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 376881,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C"
-      },
-      "raw_titles": [
-        "AI动画末日丧尸拍卖行"
-      ],
-      "rank": 7,
-      "movie_rank": 7
-    },
-    {
-      "title": "张凌赫戴个苹果网套就出场了",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 342000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86&sa=fyb_news"
-      },
-      "raw_titles": [
-        "张凌赫戴个苹果网套就出场了"
-      ],
-      "rank": 8,
-      "movie_rank": 8
-    },
-    {
-      "title": "沈腾贾玲cos动力火车",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 324000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2cos%E5%8A%A8%E5%8A%9B%E7%81%AB%E8%BD%A6&sa=fyb_news"
-      },
-      "raw_titles": [
-        "沈腾贾玲cos动力火车"
-      ],
-      "rank": 9,
-      "movie_rank": 9
-    },
-    {
-      "title": "肖战陈伟霆于适站一起",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 296930,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E9%99%88%E4%BC%9F%E9%9C%86%E4%BA%8E%E9%80%82%E7%AB%99%E4%B8%80%E8%B5%B7"
-      },
-      "raw_titles": [
-        "肖战陈伟霆于适站一起"
-      ],
-      "rank": 10,
-      "movie_rank": 10
-    },
-    {
-      "title": "张凌赫摘面纱已经成神了",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 289077,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86"
-      },
-      "raw_titles": [
-        "张凌赫摘面纱已经成神了"
-      ],
       "rank": 11,
-      "movie_rank": 11
-    },
-    {
-      "title": "火影阳之力鸣人技能二爆料",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 280120,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E4%BA%8C%E7%88%86%E6%96%99"
-      },
-      "raw_titles": [
-        "火影阳之力鸣人技能二爆料"
-      ],
-      "rank": 12,
-      "movie_rank": 12
-    },
-    {
-      "title": "杨幂包超长“饺子”摆2027字样",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 279000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E6%9D%A8%E5%B9%82%E5%8C%85%E8%B6%85%E9%95%BF%E2%80%9C%E9%A5%BA%E5%AD%90%E2%80%9D%E6%91%862027%E5%AD%97%E6%A0%B7&sa=fyb_news"
-      },
-      "raw_titles": [
-        "杨幂包超长“饺子”摆2027字样"
-      ],
-      "rank": 13,
-      "movie_rank": 13
+      "movie_rank": 9
     },
     {
       "title": "张凌赫耍帅忘了流程",
@@ -218,14 +186,78 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 277040,
+      "hot_value": 382486,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%80%8D%E5%B8%85%E5%BF%98%E4%BA%86%E6%B5%81%E7%A8%8B"
       },
       "raw_titles": [
         "张凌赫耍帅忘了流程"
       ],
+      "rank": 12,
+      "movie_rank": 10
+    },
+    {
+      "title": "火影阳之力鸣人技能二爆料",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 379055,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E4%BA%8C%E7%88%86%E6%96%99"
+      },
+      "raw_titles": [
+        "火影阳之力鸣人技能二爆料"
+      ],
+      "rank": 13,
+      "movie_rank": 11
+    },
+    {
+      "title": "范丞丞晒奔跑吧跨年合照",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 375661,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%8C%83%E4%B8%9E%E4%B8%9E%E6%99%92%E5%A5%94%E8%B7%91%E5%90%A7%E8%B7%A8%E5%B9%B4%E5%90%88%E7%85%A7"
+      },
+      "raw_titles": [
+        "范丞丞晒奔跑吧跨年合照"
+      ],
       "rank": 14,
+      "movie_rank": 12
+    },
+    {
+      "title": "迪丽热巴2027第一套造型",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 371920,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B42027%E7%AC%AC%E4%B8%80%E5%A5%97%E9%80%A0%E5%9E%8B"
+      },
+      "raw_titles": [
+        "迪丽热巴2027第一套造型"
+      ],
+      "rank": 15,
+      "movie_rank": 13
+    },
+    {
+      "title": "名侦探柯南",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 348763,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97"
+      },
+      "raw_titles": [
+        "名侦探柯南"
+      ],
+      "rank": 16,
       "movie_rank": 14
     },
     {
@@ -234,127 +266,95 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 274520,
+      "hot_value": 345654,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%B7%B1%E8%8A%B1%E5%BC%8F%E5%BC%80%E5%94%B1%E6%B4%97%E8%84%91%E7%A5%9E%E6%9B%B2"
       },
       "raw_titles": [
         "周深花式开唱洗脑神曲"
       ],
-      "rank": 15,
+      "rank": 17,
       "movie_rank": 15
     },
     {
-      "title": "肖战ending美成啥样了",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 268327,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98ending%E7%BE%8E%E6%88%90%E5%95%A5%E6%A0%B7%E4%BA%86"
-      },
-      "raw_titles": [
-        "肖战ending美成啥样了"
-      ],
-      "rank": 16,
-      "movie_rank": 16
-    },
-    {
-      "title": "杨紫唱歌怎么这么好听",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 253256,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E5%94%B1%E6%AD%8C%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%A5%BD%E5%90%AC"
-      },
-      "raw_titles": [
-        "杨紫唱歌怎么这么好听"
-      ],
-      "rank": 17,
-      "movie_rank": 17
-    },
-    {
-      "title": "华晨宇肋骨断了还唱成这样",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 251697,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%96%AD%E4%BA%86%E8%BF%98%E5%94%B1%E6%88%90%E8%BF%99%E6%A0%B7"
-      },
-      "raw_titles": [
-        "华晨宇肋骨断了还唱成这样"
-      ],
-      "rank": 18,
-      "movie_rank": 18
-    },
-    {
-      "title": "名侦探柯南",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 249283,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97"
-      },
-      "raw_titles": [
-        "名侦探柯南"
-      ],
-      "rank": 19,
-      "movie_rank": 19
-    },
-    {
-      "title": "哪个天才让张新成唱喜羊羊",
+      "title": "原神剧情PV不可追忆",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 248667,
+      "hot_value": 331876,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%93%AA%E4%B8%AA%E5%A4%A9%E6%89%8D%E8%AE%A9%E5%BC%A0%E6%96%B0%E6%88%90%E5%94%B1%E5%96%9C%E7%BE%8A%E7%BE%8A"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%89%A7%E6%83%85PV%E4%B8%8D%E5%8F%AF%E8%BF%BD%E5%BF%86"
       },
       "raw_titles": [
-        "哪个天才让张新成唱喜羊羊"
+        "原神剧情PV不可追忆"
+      ],
+      "rank": 18,
+      "movie_rank": 16
+    },
+    {
+      "title": "周深8年如约B站跨年",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 286274,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%B7%B18%E5%B9%B4%E5%A6%82%E7%BA%A6B%E7%AB%99%E8%B7%A8%E5%B9%B4"
+      },
+      "raw_titles": [
+        "周深8年如约B站跨年"
+      ],
+      "rank": 19,
+      "movie_rank": 17
+    },
+    {
+      "title": "沈腾贾玲cos动力火车",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 279000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2cos%E5%8A%A8%E5%8A%9B%E7%81%AB%E8%BD%A6&sa=fyb_news"
+      },
+      "raw_titles": [
+        "沈腾贾玲cos动力火车"
       ],
       "rank": 20,
-      "movie_rank": 20
+      "movie_rank": 18
     },
     {
-      "title": "张杰吉尼斯世界纪录",
+      "title": "张凌赫戴个苹果网套就出场了",
       "category": "影视",
       "sources": [
-        "微博"
+        "百度"
       ],
-      "hot_value": 246280,
+      "hot_value": 270000,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%9D%B0%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95"
+        "百度": "https://m.baidu.com/s?word=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86&sa=fyb_news"
       },
       "raw_titles": [
-        "张杰吉尼斯世界纪录"
+        "张凌赫戴个苹果网套就出场了"
       ],
       "rank": 21,
-      "movie_rank": 21
+      "movie_rank": 19
     },
     {
-      "title": "薛之谦把万兽之王搬上跨年舞台",
+      "title": "五月天阿信BLG战队跨晚惊喜互动",
       "category": "影视",
       "sources": [
-        "微博"
+        "哔哩哔哩"
       ],
-      "hot_value": 237493,
+      "hot_value": 266970,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%8A%8A%E4%B8%87%E5%85%BD%E4%B9%8B%E7%8E%8B%E6%90%AC%E4%B8%8A%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1BLG%E6%88%98%E9%98%9F%E8%B7%A8%E6%99%9A%E6%83%8A%E5%96%9C%E4%BA%92%E5%8A%A8"
       },
       "raw_titles": [
-        "薛之谦把万兽之王搬上跨年舞台"
+        "五月天阿信BLG战队跨晚惊喜互动"
       ],
       "rank": 22,
-      "movie_rank": 22
+      "movie_rank": 20
     },
     {
       "title": "6代铠甲勇士齐聚B站跨年",
@@ -362,7 +362,7 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 236201,
+      "hot_value": 262845,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=6%E4%BB%A3%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB%E9%BD%90%E8%81%9AB%E7%AB%99%E8%B7%A8%E5%B9%B4"
       },
@@ -370,7 +370,39 @@
         "6代铠甲勇士齐聚B站跨年"
       ],
       "rank": 23,
-      "sports_rank": 1
+      "sports_rank": 3
+    },
+    {
+      "title": "五月天阿信连唱四首金曲",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 255410,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E8%BF%9E%E5%94%B1%E5%9B%9B%E9%A6%96%E9%87%91%E6%9B%B2"
+      },
+      "raw_titles": [
+        "五月天阿信连唱四首金曲"
+      ],
+      "rank": 24,
+      "movie_rank": 21
+    },
+    {
+      "title": "杨幂包超长“饺子”摆2027字样",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 216000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E6%9D%A8%E5%B9%82%E5%8C%85%E8%B6%85%E9%95%BF%E2%80%9C%E9%A5%BA%E5%AD%90%E2%80%9D%E6%91%862027%E5%AD%97%E6%A0%B7&sa=fyb_news"
+      },
+      "raw_titles": [
+        "杨幂包超长“饺子”摆2027字样"
+      ],
+      "rank": 25,
+      "movie_rank": 22
     },
     {
       "title": "张凌赫抱沈梦辰绅士手",
@@ -378,14 +410,14 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 234000,
+      "hot_value": 144000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%8A%B1%E6%B2%88%E6%A2%A6%E8%BE%B0%E7%BB%85%E5%A3%AB%E6%89%8B&sa=fyb_news"
       },
       "raw_titles": [
         "张凌赫抱沈梦辰绅士手"
       ],
-      "rank": 24,
+      "rank": 26,
       "movie_rank": 23
     },
     {
@@ -394,121 +426,57 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 225000,
+      "hot_value": 99000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E6%9D%A8%E7%B4%AB%E9%8E%8F%E9%87%91%E8%A3%99%E9%80%A0%E5%9E%8B%E5%A5%BD%E8%B4%B5&sa=fyb_news"
       },
       "raw_titles": [
         "杨紫鎏金裙造型好贵"
       ],
-      "rank": 25,
-      "movie_rank": 24
-    },
-    {
-      "title": "五月天阿信BLG战队跨晚惊喜互动",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 218886,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1BLG%E6%88%98%E9%98%9F%E8%B7%A8%E6%99%9A%E6%83%8A%E5%96%9C%E4%BA%92%E5%8A%A8"
-      },
-      "raw_titles": [
-        "五月天阿信BLG战队跨晚惊喜互动"
-      ],
-      "rank": 26,
-      "movie_rank": 25
-    },
-    {
-      "title": "原神剧情PV不可追忆",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 212395,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%89%A7%E6%83%85PV%E4%B8%8D%E5%8F%AF%E8%BF%BD%E5%BF%86"
-      },
-      "raw_titles": [
-        "原神剧情PV不可追忆"
-      ],
       "rank": 27,
-      "movie_rank": 26
-    },
-    {
-      "title": "五月天阿信开嗓即炸场",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 198669,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E5%BC%80%E5%97%93%E5%8D%B3%E7%82%B8%E5%9C%BA"
-      },
-      "raw_titles": [
-        "五月天阿信开嗓即炸场"
-      ],
-      "rank": 28,
-      "movie_rank": 27
-    },
-    {
-      "title": "让张新成唱喜羊羊的简直是个天才",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 189000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E8%AE%A9%E5%BC%A0%E6%96%B0%E6%88%90%E5%94%B1%E5%96%9C%E7%BE%8A%E7%BE%8A%E7%9A%84%E7%AE%80%E7%9B%B4%E6%98%AF%E4%B8%AA%E5%A4%A9%E6%89%8D&sa=fyb_news"
-      },
-      "raw_titles": [
-        "让张新成唱喜羊羊的简直是个天才"
-      ],
-      "rank": 29,
-      "movie_rank": 28
-    },
-    {
-      "title": "五月天阿信连唱四首金曲",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 179281,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E8%BF%9E%E5%94%B1%E5%9B%9B%E9%A6%96%E9%87%91%E6%9B%B2"
-      },
-      "raw_titles": [
-        "五月天阿信连唱四首金曲"
-      ],
-      "rank": 30,
-      "movie_rank": 29
-    },
-    {
-      "title": "周深8年如约B站跨年",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 162098,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%B7%B18%E5%B9%B4%E5%A6%82%E7%BA%A6B%E7%AB%99%E8%B7%A8%E5%B9%B4"
-      },
-      "raw_titles": [
-        "周深8年如约B站跨年"
-      ],
-      "rank": 31,
-      "movie_rank": 30
+      "movie_rank": 24
     }
   ],
   "sports": [
     {
+      "title": "CBA新年大战广东大胜辽宁",
+      "category": "体育",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 8107487,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/CBA%E6%96%B0%E5%B9%B4%E5%A4%A7%E6%88%98%E5%B9%BF%E4%B8%9C%E5%A4%A7%E8%83%9C%E8%BE%BD%E5%AE%81"
+      },
+      "raw_titles": [
+        "CBA新年大战广东大胜辽宁"
+      ],
+      "rank": 1,
+      "sports_rank": 1
+    },
+    {
+      "title": "丁俊晖回顾2026",
+      "category": "体育",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7702206,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%9B%9E%E9%A1%BE2026"
+      },
+      "raw_titles": [
+        "丁俊晖回顾2026"
+      ],
+      "rank": 4,
+      "sports_rank": 2
+    },
+    {
       "title": "6代铠甲勇士齐聚B站跨年",
       "category": "体育",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 236201,
+      "hot_value": 262845,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=6%E4%BB%A3%E9%93%A0%E7%94%B2%E5%8B%87%E5%A3%AB%E9%BD%90%E8%81%9AB%E7%AB%99%E8%B7%A8%E5%B9%B4"
       },
@@ -516,57 +484,41 @@
         "6代铠甲勇士齐聚B站跨年"
       ],
       "rank": 23,
-      "sports_rank": 1
+      "sports_rank": 3
     }
   ],
   "movies": [
+    {
+      "title": "张杰一举拿下两项吉尼斯纪录",
+      "category": "影视",
+      "sources": [
+        "抖音"
+      ],
+      "hot_value": 7734528,
+      "urls": {
+        "抖音": "https://www.douyin.com/search/%E5%BC%A0%E6%9D%B0%E4%B8%80%E4%B8%BE%E6%8B%BF%E4%B8%8B%E4%B8%A4%E9%A1%B9%E5%90%89%E5%B0%BC%E6%96%AF%E7%BA%AA%E5%BD%95"
+      },
+      "raw_titles": [
+        "张杰一举拿下两项吉尼斯纪录"
+      ],
+      "rank": 2,
+      "movie_rank": 1
+    },
     {
       "title": "雪中悍刀行第六集夯爆了",
       "category": "影视",
       "sources": [
         "抖音"
       ],
-      "hot_value": 7692637,
+      "hot_value": 7721698,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E6%82%8D%E5%88%80%E8%A1%8C%E7%AC%AC%E5%85%AD%E9%9B%86%E5%A4%AF%E7%88%86%E4%BA%86"
       },
       "raw_titles": [
         "雪中悍刀行第六集夯爆了"
       ],
-      "rank": 1,
-      "movie_rank": 1
-    },
-    {
-      "title": "杨紫东方跨年一会见",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 7679213,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E6%9D%A8%E7%B4%AB%E4%B8%9C%E6%96%B9%E8%B7%A8%E5%B9%B4%E4%B8%80%E4%BC%9A%E8%A7%81"
-      },
-      "raw_titles": [
-        "杨紫东方跨年一会见"
-      ],
-      "rank": 2,
-      "movie_rank": 2
-    },
-    {
-      "title": "抖音纪录片携手上海民警聚焦电诈",
-      "category": "影视",
-      "sources": [
-        "抖音"
-      ],
-      "hot_value": 7659957,
-      "urls": {
-        "抖音": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E7%BA%AA%E5%BD%95%E7%89%87%E6%90%BA%E6%89%8B%E4%B8%8A%E6%B5%B7%E6%B0%91%E8%AD%A6%E8%81%9A%E7%84%A6%E7%94%B5%E8%AF%88"
-      },
-      "raw_titles": [
-        "抖音纪录片携手上海民警聚焦电诈"
-      ],
       "rank": 3,
-      "movie_rank": 3
+      "movie_rank": 2
     },
     {
       "title": "完美世界帝关之战特别篇开播",
@@ -574,15 +526,15 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7650935,
+      "hot_value": 7668679,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%AE%8C%E7%BE%8E%E4%B8%96%E7%95%8C%E5%B8%9D%E5%85%B3%E4%B9%8B%E6%88%98%E7%89%B9%E5%88%AB%E7%AF%87%E5%BC%80%E6%92%AD"
       },
       "raw_titles": [
         "完美世界帝关之战特别篇开播"
       ],
-      "rank": 4,
-      "movie_rank": 4
+      "rank": 5,
+      "movie_rank": 3
     },
     {
       "title": "年度国漫混剪",
@@ -590,15 +542,79 @@
       "sources": [
         "抖音"
       ],
-      "hot_value": 7645660,
+      "hot_value": 7652314,
       "urls": {
         "抖音": "https://www.douyin.com/search/%E5%B9%B4%E5%BA%A6%E5%9B%BD%E6%BC%AB%E6%B7%B7%E5%89%AA"
       },
       "raw_titles": [
         "年度国漫混剪"
       ],
-      "rank": 5,
+      "rank": 6,
+      "movie_rank": 4
+    },
+    {
+      "title": "肖战让镜头",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 433690,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E8%AE%A9%E9%95%9C%E5%A4%B4"
+      },
+      "raw_titles": [
+        "肖战让镜头"
+      ],
+      "rank": 7,
       "movie_rank": 5
+    },
+    {
+      "title": "AI动画末日丧尸拍卖行",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 427871,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C"
+      },
+      "raw_titles": [
+        "AI动画末日丧尸拍卖行"
+      ],
+      "rank": 8,
+      "movie_rank": 6
+    },
+    {
+      "title": "张凌赫摘面纱已经成神了",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 423612,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86"
+      },
+      "raw_titles": [
+        "张凌赫摘面纱已经成神了"
+      ],
+      "rank": 9,
+      "movie_rank": 7
+    },
+    {
+      "title": "肖战陈伟霆于适站一起",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 412281,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E9%99%88%E4%BC%9F%E9%9C%86%E4%BA%8E%E9%80%82%E7%AB%99%E4%B8%80%E8%B5%B7"
+      },
+      "raw_titles": [
+        "肖战陈伟霆于适站一起"
+      ],
+      "rank": 10,
+      "movie_rank": 8
     },
     {
       "title": "湖南跨晚封神舞台来了",
@@ -613,120 +629,8 @@
       "raw_titles": [
         "湖南跨晚封神舞台来了"
       ],
-      "rank": 6,
-      "movie_rank": 6
-    },
-    {
-      "title": "AI动画末日丧尸拍卖行",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 376881,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=AI%E5%8A%A8%E7%94%BB%E6%9C%AB%E6%97%A5%E4%B8%A7%E5%B0%B8%E6%8B%8D%E5%8D%96%E8%A1%8C"
-      },
-      "raw_titles": [
-        "AI动画末日丧尸拍卖行"
-      ],
-      "rank": 7,
-      "movie_rank": 7
-    },
-    {
-      "title": "张凌赫戴个苹果网套就出场了",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 342000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86&sa=fyb_news"
-      },
-      "raw_titles": [
-        "张凌赫戴个苹果网套就出场了"
-      ],
-      "rank": 8,
-      "movie_rank": 8
-    },
-    {
-      "title": "沈腾贾玲cos动力火车",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 324000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2cos%E5%8A%A8%E5%8A%9B%E7%81%AB%E8%BD%A6&sa=fyb_news"
-      },
-      "raw_titles": [
-        "沈腾贾玲cos动力火车"
-      ],
-      "rank": 9,
-      "movie_rank": 9
-    },
-    {
-      "title": "肖战陈伟霆于适站一起",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 296930,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98%E9%99%88%E4%BC%9F%E9%9C%86%E4%BA%8E%E9%80%82%E7%AB%99%E4%B8%80%E8%B5%B7"
-      },
-      "raw_titles": [
-        "肖战陈伟霆于适站一起"
-      ],
-      "rank": 10,
-      "movie_rank": 10
-    },
-    {
-      "title": "张凌赫摘面纱已经成神了",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 289077,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86"
-      },
-      "raw_titles": [
-        "张凌赫摘面纱已经成神了"
-      ],
       "rank": 11,
-      "movie_rank": 11
-    },
-    {
-      "title": "火影阳之力鸣人技能二爆料",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 280120,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E4%BA%8C%E7%88%86%E6%96%99"
-      },
-      "raw_titles": [
-        "火影阳之力鸣人技能二爆料"
-      ],
-      "rank": 12,
-      "movie_rank": 12
-    },
-    {
-      "title": "杨幂包超长“饺子”摆2027字样",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 279000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E6%9D%A8%E5%B9%82%E5%8C%85%E8%B6%85%E9%95%BF%E2%80%9C%E9%A5%BA%E5%AD%90%E2%80%9D%E6%91%862027%E5%AD%97%E6%A0%B7&sa=fyb_news"
-      },
-      "raw_titles": [
-        "杨幂包超长“饺子”摆2027字样"
-      ],
-      "rank": 13,
-      "movie_rank": 13
+      "movie_rank": 9
     },
     {
       "title": "张凌赫耍帅忘了流程",
@@ -734,14 +638,78 @@
       "sources": [
         "微博"
       ],
-      "hot_value": 277040,
+      "hot_value": 382486,
       "urls": {
         "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E8%80%8D%E5%B8%85%E5%BF%98%E4%BA%86%E6%B5%81%E7%A8%8B"
       },
       "raw_titles": [
         "张凌赫耍帅忘了流程"
       ],
+      "rank": 12,
+      "movie_rank": 10
+    },
+    {
+      "title": "火影阳之力鸣人技能二爆料",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 379055,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E7%81%AB%E5%BD%B1%E9%98%B3%E4%B9%8B%E5%8A%9B%E9%B8%A3%E4%BA%BA%E6%8A%80%E8%83%BD%E4%BA%8C%E7%88%86%E6%96%99"
+      },
+      "raw_titles": [
+        "火影阳之力鸣人技能二爆料"
+      ],
+      "rank": 13,
+      "movie_rank": 11
+    },
+    {
+      "title": "范丞丞晒奔跑吧跨年合照",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 375661,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%8C%83%E4%B8%9E%E4%B8%9E%E6%99%92%E5%A5%94%E8%B7%91%E5%90%A7%E8%B7%A8%E5%B9%B4%E5%90%88%E7%85%A7"
+      },
+      "raw_titles": [
+        "范丞丞晒奔跑吧跨年合照"
+      ],
       "rank": 14,
+      "movie_rank": 12
+    },
+    {
+      "title": "迪丽热巴2027第一套造型",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 371920,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E8%BF%AA%E4%B8%BD%E7%83%AD%E5%B7%B42027%E7%AC%AC%E4%B8%80%E5%A5%97%E9%80%A0%E5%9E%8B"
+      },
+      "raw_titles": [
+        "迪丽热巴2027第一套造型"
+      ],
+      "rank": 15,
+      "movie_rank": 13
+    },
+    {
+      "title": "名侦探柯南",
+      "category": "影视",
+      "sources": [
+        "微博"
+      ],
+      "hot_value": 348763,
+      "urls": {
+        "微博": "https://s.weibo.com/weibo?q=%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97"
+      },
+      "raw_titles": [
+        "名侦探柯南"
+      ],
+      "rank": 16,
       "movie_rank": 14
     },
     {
@@ -750,126 +718,126 @@
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 274520,
+      "hot_value": 345654,
       "urls": {
         "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%B7%B1%E8%8A%B1%E5%BC%8F%E5%BC%80%E5%94%B1%E6%B4%97%E8%84%91%E7%A5%9E%E6%9B%B2"
       },
       "raw_titles": [
         "周深花式开唱洗脑神曲"
       ],
-      "rank": 15,
+      "rank": 17,
       "movie_rank": 15
     },
     {
-      "title": "肖战ending美成啥样了",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 268327,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%82%96%E6%88%98ending%E7%BE%8E%E6%88%90%E5%95%A5%E6%A0%B7%E4%BA%86"
-      },
-      "raw_titles": [
-        "肖战ending美成啥样了"
-      ],
-      "rank": 16,
-      "movie_rank": 16
-    },
-    {
-      "title": "杨紫唱歌怎么这么好听",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 253256,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E6%9D%A8%E7%B4%AB%E5%94%B1%E6%AD%8C%E6%80%8E%E4%B9%88%E8%BF%99%E4%B9%88%E5%A5%BD%E5%90%AC"
-      },
-      "raw_titles": [
-        "杨紫唱歌怎么这么好听"
-      ],
-      "rank": 17,
-      "movie_rank": 17
-    },
-    {
-      "title": "华晨宇肋骨断了还唱成这样",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 251697,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%8D%8E%E6%99%A8%E5%AE%87%E8%82%8B%E9%AA%A8%E6%96%AD%E4%BA%86%E8%BF%98%E5%94%B1%E6%88%90%E8%BF%99%E6%A0%B7"
-      },
-      "raw_titles": [
-        "华晨宇肋骨断了还唱成这样"
-      ],
-      "rank": 18,
-      "movie_rank": 18
-    },
-    {
-      "title": "名侦探柯南",
-      "category": "影视",
-      "sources": [
-        "微博"
-      ],
-      "hot_value": 249283,
-      "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%90%8D%E4%BE%A6%E6%8E%A2%E6%9F%AF%E5%8D%97"
-      },
-      "raw_titles": [
-        "名侦探柯南"
-      ],
-      "rank": 19,
-      "movie_rank": 19
-    },
-    {
-      "title": "哪个天才让张新成唱喜羊羊",
+      "title": "原神剧情PV不可追忆",
       "category": "影视",
       "sources": [
         "哔哩哔哩"
       ],
-      "hot_value": 248667,
+      "hot_value": 331876,
       "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%93%AA%E4%B8%AA%E5%A4%A9%E6%89%8D%E8%AE%A9%E5%BC%A0%E6%96%B0%E6%88%90%E5%94%B1%E5%96%9C%E7%BE%8A%E7%BE%8A"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%89%A7%E6%83%85PV%E4%B8%8D%E5%8F%AF%E8%BF%BD%E5%BF%86"
       },
       "raw_titles": [
-        "哪个天才让张新成唱喜羊羊"
+        "原神剧情PV不可追忆"
+      ],
+      "rank": 18,
+      "movie_rank": 16
+    },
+    {
+      "title": "周深8年如约B站跨年",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 286274,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%B7%B18%E5%B9%B4%E5%A6%82%E7%BA%A6B%E7%AB%99%E8%B7%A8%E5%B9%B4"
+      },
+      "raw_titles": [
+        "周深8年如约B站跨年"
+      ],
+      "rank": 19,
+      "movie_rank": 17
+    },
+    {
+      "title": "沈腾贾玲cos动力火车",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 279000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2cos%E5%8A%A8%E5%8A%9B%E7%81%AB%E8%BD%A6&sa=fyb_news"
+      },
+      "raw_titles": [
+        "沈腾贾玲cos动力火车"
       ],
       "rank": 20,
+      "movie_rank": 18
+    },
+    {
+      "title": "张凌赫戴个苹果网套就出场了",
+      "category": "影视",
+      "sources": [
+        "百度"
+      ],
+      "hot_value": 270000,
+      "urls": {
+        "百度": "https://m.baidu.com/s?word=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%88%B4%E4%B8%AA%E8%8B%B9%E6%9E%9C%E7%BD%91%E5%A5%97%E5%B0%B1%E5%87%BA%E5%9C%BA%E4%BA%86&sa=fyb_news"
+      },
+      "raw_titles": [
+        "张凌赫戴个苹果网套就出场了"
+      ],
+      "rank": 21,
+      "movie_rank": 19
+    },
+    {
+      "title": "五月天阿信BLG战队跨晚惊喜互动",
+      "category": "影视",
+      "sources": [
+        "哔哩哔哩"
+      ],
+      "hot_value": 266970,
+      "urls": {
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1BLG%E6%88%98%E9%98%9F%E8%B7%A8%E6%99%9A%E6%83%8A%E5%96%9C%E4%BA%92%E5%8A%A8"
+      },
+      "raw_titles": [
+        "五月天阿信BLG战队跨晚惊喜互动"
+      ],
+      "rank": 22,
       "movie_rank": 20
     },
     {
-      "title": "张杰吉尼斯世界纪录",
+      "title": "五月天阿信连唱四首金曲",
       "category": "影视",
       "sources": [
-        "微博"
+        "哔哩哔哩"
       ],
-      "hot_value": 246280,
+      "hot_value": 255410,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E5%BC%A0%E6%9D%B0%E5%90%89%E5%B0%BC%E6%96%AF%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95"
+        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E8%BF%9E%E5%94%B1%E5%9B%9B%E9%A6%96%E9%87%91%E6%9B%B2"
       },
       "raw_titles": [
-        "张杰吉尼斯世界纪录"
+        "五月天阿信连唱四首金曲"
       ],
-      "rank": 21,
+      "rank": 24,
       "movie_rank": 21
     },
     {
-      "title": "薛之谦把万兽之王搬上跨年舞台",
+      "title": "杨幂包超长“饺子”摆2027字样",
       "category": "影视",
       "sources": [
-        "微博"
+        "百度"
       ],
-      "hot_value": 237493,
+      "hot_value": 216000,
       "urls": {
-        "微博": "https://s.weibo.com/weibo?q=%E8%96%9B%E4%B9%8B%E8%B0%A6%E6%8A%8A%E4%B8%87%E5%85%BD%E4%B9%8B%E7%8E%8B%E6%90%AC%E4%B8%8A%E8%B7%A8%E5%B9%B4%E8%88%9E%E5%8F%B0"
+        "百度": "https://m.baidu.com/s?word=%E6%9D%A8%E5%B9%82%E5%8C%85%E8%B6%85%E9%95%BF%E2%80%9C%E9%A5%BA%E5%AD%90%E2%80%9D%E6%91%862027%E5%AD%97%E6%A0%B7&sa=fyb_news"
       },
       "raw_titles": [
-        "薛之谦把万兽之王搬上跨年舞台"
+        "杨幂包超长“饺子”摆2027字样"
       ],
-      "rank": 22,
+      "rank": 25,
       "movie_rank": 22
     },
     {
@@ -878,14 +846,14 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 234000,
+      "hot_value": 144000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%8A%B1%E6%B2%88%E6%A2%A6%E8%BE%B0%E7%BB%85%E5%A3%AB%E6%89%8B&sa=fyb_news"
       },
       "raw_titles": [
         "张凌赫抱沈梦辰绅士手"
       ],
-      "rank": 24,
+      "rank": 26,
       "movie_rank": 23
     },
     {
@@ -894,111 +862,15 @@
       "sources": [
         "百度"
       ],
-      "hot_value": 225000,
+      "hot_value": 99000,
       "urls": {
         "百度": "https://m.baidu.com/s?word=%E6%9D%A8%E7%B4%AB%E9%8E%8F%E9%87%91%E8%A3%99%E9%80%A0%E5%9E%8B%E5%A5%BD%E8%B4%B5&sa=fyb_news"
       },
       "raw_titles": [
         "杨紫鎏金裙造型好贵"
       ],
-      "rank": 25,
-      "movie_rank": 24
-    },
-    {
-      "title": "五月天阿信BLG战队跨晚惊喜互动",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 218886,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1BLG%E6%88%98%E9%98%9F%E8%B7%A8%E6%99%9A%E6%83%8A%E5%96%9C%E4%BA%92%E5%8A%A8"
-      },
-      "raw_titles": [
-        "五月天阿信BLG战队跨晚惊喜互动"
-      ],
-      "rank": 26,
-      "movie_rank": 25
-    },
-    {
-      "title": "原神剧情PV不可追忆",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 212395,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%8E%9F%E7%A5%9E%E5%89%A7%E6%83%85PV%E4%B8%8D%E5%8F%AF%E8%BF%BD%E5%BF%86"
-      },
-      "raw_titles": [
-        "原神剧情PV不可追忆"
-      ],
       "rank": 27,
-      "movie_rank": 26
-    },
-    {
-      "title": "五月天阿信开嗓即炸场",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 198669,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E5%BC%80%E5%97%93%E5%8D%B3%E7%82%B8%E5%9C%BA"
-      },
-      "raw_titles": [
-        "五月天阿信开嗓即炸场"
-      ],
-      "rank": 28,
-      "movie_rank": 27
-    },
-    {
-      "title": "让张新成唱喜羊羊的简直是个天才",
-      "category": "影视",
-      "sources": [
-        "百度"
-      ],
-      "hot_value": 189000,
-      "urls": {
-        "百度": "https://m.baidu.com/s?word=%E8%AE%A9%E5%BC%A0%E6%96%B0%E6%88%90%E5%94%B1%E5%96%9C%E7%BE%8A%E7%BE%8A%E7%9A%84%E7%AE%80%E7%9B%B4%E6%98%AF%E4%B8%AA%E5%A4%A9%E6%89%8D&sa=fyb_news"
-      },
-      "raw_titles": [
-        "让张新成唱喜羊羊的简直是个天才"
-      ],
-      "rank": 29,
-      "movie_rank": 28
-    },
-    {
-      "title": "五月天阿信连唱四首金曲",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 179281,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E4%BA%94%E6%9C%88%E5%A4%A9%E9%98%BF%E4%BF%A1%E8%BF%9E%E5%94%B1%E5%9B%9B%E9%A6%96%E9%87%91%E6%9B%B2"
-      },
-      "raw_titles": [
-        "五月天阿信连唱四首金曲"
-      ],
-      "rank": 30,
-      "movie_rank": 29
-    },
-    {
-      "title": "周深8年如约B站跨年",
-      "category": "影视",
-      "sources": [
-        "哔哩哔哩"
-      ],
-      "hot_value": 162098,
-      "urls": {
-        "哔哩哔哩": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%B7%B18%E5%B9%B4%E5%A6%82%E7%BA%A6B%E7%AB%99%E8%B7%A8%E5%B9%B4"
-      },
-      "raw_titles": [
-        "周深8年如约B站跨年"
-      ],
-      "rank": 31,
-      "movie_rank": 30
+      "movie_rank": 24
     }
   ]
 }
